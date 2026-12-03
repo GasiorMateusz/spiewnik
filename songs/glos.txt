@@ -1,0 +1,55 @@
+---
+title: Głos
+artist: Oreada
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em
+Po coś ty dzieweczko z domu wychodziła,
+C D
+Po coś śliczne lica malunkiem szpeciła,
+Em
+Miała byś ty chłopca, piękną białą suknię
+C D
+Gromadkę dzieciaków i śliczną chałupkę
+@end
+Miała byś ty chłopca, piękną białą suknię
+Gromadkę dzieciaków i śliczną chałupkę
+Em D Em D
+G Am
+Em D Em D
+Am Hm
+[zwr]
+@repeat verse
+Po coś ty dzieweczko nad rzeczkę chodziła,
+Czemuś ty warkocza nigdy nie nosiła
+Miała byś ty chłopca, boć w tradycji siła
+Skrzynia twoja wianna w słońcu by się skrzyła
+@end
+Miała byś ty chłopca, boć w tradycji siła
+Skrzynia twoja wianna w słońcu by się skrzyła
+Em D Em D
+G Am
+Em D Em D
+Am Hm
+[ref]
+Am Hm Em C
+A ja słyszę głos, chcę byc wolna jak w lesie kos
+Am Hm Em C
+A ja słyszę głos, biec po horyzont, kuć własny los
+[zwr]
+@repeat verse
+Po coś ty dzieweczko w noc pod dębem stała,
+Iluś ty kochanków cierpliwie czekała
+Miała byś ty chłopca, poczciwego Janka
+Co by cię pilnował, przyniósł coś do garnka
+@end
+Miała byś ty chłopca, poczciwego Janka
+Co by cię pilnował, przyniósł coś do garnka
+Em D Em D
+G Am
+Em D Em D
+Am Hm
+[^ref]

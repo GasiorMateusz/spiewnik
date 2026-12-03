@@ -1,0 +1,59 @@
+---
+title: Cztery piwka
+artist: Jerzy Porębski
+key: Gm
+tags: [Szanty]
+---
+[zwr]
+Gm
+Ze Świnoujścia do Walvis Bay droga nie była krótka,
+A po dwóch dobach, albo mniej, już się skończyła wódka.
+"Do brydża!"- krzyknął Siwy Flak i z miejsca rzekł - "Dwa piki",
+D7
+A ochmistrz w telewizor wlał nie byle jakie siki.
+[ref]
+@pattern chorus
+G C
+Cztery piwka na stół, w popielniczkę pet,
+D7 G
+Jakąś damę roześmianą król przytuli wnet.
+G G7 C
+Gdzieś między palcami sennie płynie czas.
+D7 Gm
+"...czwarta ręka, króla bije as..."
+[zwr]
+Gm
+A w karcie tylko jeden as i nic poza tym nie ma,
+Ale nie powiem przecie - "Pas", może zagrają szlema?
+"Kontra"- mu rzekłem, taki bluff, by nieco spuścił z tonu,
+D7
+A Fred mu na to - "Cztery trefl!"przywalił bez pardonu.
+[zwr]
+Gm
+A "mój"w dwa palce obtarł nos, to znaczy: nie ma nic...
+I wtedy Flak, podnosząc głos, powiedział - "Cztery pik!"
+I kiedy jeszcze cztery Króle pokazał mu jak trza,
+D7
+To Fred, z renonsem - "Siedem pik"- powiedział - "Niech gra Flak!"
+[zwr]
+Gm
+A ja mu - "Kontra", on mi - "Re", ja czuję pełen luz,
+Bo widzę w moich kartach, że jest atutowy tuz.
+Więc strzelam! Kiedy karty Fred wyłożył mu na blat,
+D7
+To każdy mógł zobaczyć, jak Siwego Flaka trafia szlag.
+[zwr]
+Gm
+Już nie pamiętam, ile dni w miesiące złożył czas,
+Morszczuki dosyć dobrze szły i grało się nie raz,
+Lecz nigdy więcej Siwy Flak, klnę na jumprowe wszy,
+D7
+Choćbyś go prosił tak, czy siak, nie zasiadł już do gry!
+[ref]
+@repeat chorus
+W popielniczkę pet, cztery piwka na stół,
+Już tej Damy roześmianej nie przytuli Król.
+Gdzieś nam się zapodział atutowy As,
+Tego Szlema z nami wygrał czas.
+@end
+[^ref]

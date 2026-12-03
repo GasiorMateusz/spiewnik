@@ -1,0 +1,72 @@
+---
+title: A my nie chcemy uciekać stąd
+artist: Jacek Kaczmarski, Przemysław Gintrowski
+key: Dm
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+Dm
+Stanął w ogniu nasz wielki dom
+Dym w korytarzach kręci sznury
+Jest głęboka, naprawdę czarna noc
+Z piwnic płonące uciekają szczury
+[zwr]
+@pattern verse
+A B
+Krzyczę przez okno, czoło w szybę wgniatam
+C Dm
+Haustem powietrza robię w żarze wyłom
+A B
+Ten co mnie widzi ma mnie za wariata
+C Dm
+Woła: co jeszcze świrze ci się śniło?!
+[zwr]
+@repeat verse
+Więc chwytam kraty rozgrzane do białości
+Twarz swoją widzę – twarz przekleństwa
+A obok sąsiad patrzy z ciekawością
+Jak płonie na nim kaftan bezpieczeństwa
+@end
+[zwr]
+@repeat verse
+Dym w dziurce od klucza a drzwi bez klamek
+Pękają tynki wzdłuż spoconej ściany
+Wsuwam swój język w rozpalony zamek
+Śmieje się za mną ktoś jak obłąkany
+@end
+[ref]
+Dm Am Dm
+Lecz większość śpi, przez sen się uśmiecha
+Dm B Am Dm
+A kto się zbudzi nie wierzy w przebudzenie
+Dm Am Dm
+Krzyk w wytłumionych salach nie zna echa
+Dm B Am Dm
+Na rusztach łóżek milczy przerażenie
+[zwr]
+Dm Am C Dm
+Ci przywiązani dymem materaców
+Dm B Am Dm
+Przepowiadają życia swego słowa
+Dm Am C Dm
+Nam pod nogami żarzą się posadzki
+Dm B Am Dm
+Deszcz iskier czerwonych osiada na głowach
+[zwr]
+Dm Am C Dm
+Dym coraz gęstszy, obcy ktoś się wdziera
+Dm B Am Dm
+A my wciśnięci w najdalszy sali kąt
+Dm Am C Dm
+Tędy! – wrzeszczy – niech was jasna cholera!
+Dm B Am Dm
+A my nie chcemy uciekać stąd
+[zwr]
+Dm Am C Dm
+A my nie chcemy uciekać stąd!
+Dm B Am Dm
+Krzyczymy w szale wściekłości i pokory
+Dm Am C Dm
+Stanął w ogniu nasz wielki dom
+Dm B Am Dm
+Dom dla psychicznie i nerwowo chorych

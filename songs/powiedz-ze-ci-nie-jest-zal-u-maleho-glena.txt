@@ -1,0 +1,65 @@
+---
+title: Powiedz, że ci nie jest żal („U Maleho Glena”)
+artist: "muz., sł.: K. Jurkiewicz"
+key: C
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C Gm
+Zakochałem się w barmance
+C Gm C Gm
+„U Maleho Glena”
+C Gm
+Byłem pewien, drugiej takiej
+C Gm C Gm
+W całym świecie nie ma
+Am
+Już nad ranem się kochałem
+F C Gm
+W całej Malej Stranie
+C Gm
+Pierwszy tramwaj cud ogłosił:
+C Gm C
+Nowe z – baru – wstanie
+[ref]
+F G
+A z dachów Pragi wiatr
+C Am
+Zdmuchiwał pianę obłoków
+F G
+I strącał letni deszcz
+C Am
+Na wspomnienia i wstążki mostów
+F G
+Kiedy już sierpniowa noc
+C F
+Zasypiała w strachowskich ogrodach
+Em Dm7
+Powiedz, że ci nie było żal
+G C
+Powiedz, że ci nie szkoda
+[zwr]
+@repeat verse
+Zakochałem się w muzyce
+Od pierwszego słyszenia
+Byłem pewien, że wdzięczniejszej pani
+W całym świecie nie ma
+Prowadzałem po piwnicach
+Najpiękniejsze pieśni
+Ciemnej nocy powierzyłem
+Smutne opowieści
+@end
+[^ref]
+[zwr]
+@repeat verse
+Moja głowa pełna wiatru
+Buty zakurzone
+Z Gdańska- Wrocław, Nahod, Praga
+I w odwrotną stronę
+Albo: Piwna bladym świtem,
+My i nasze pieśni...
+Komisariat nas wysłucha,
+Komisariat nie śpi.
+@end
+[^ref]

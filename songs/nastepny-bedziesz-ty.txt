@@ -1,0 +1,58 @@
+---
+title: Następny będziesz ty
+artist: Marcin Rozynek
+key: Hm
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Hm
+Chciałbym jeszcze raz siłę zdobyć by
+Em G
+W gruzach naszych dni znaleść kilka chwil
+Hm
+Tych przy których ty miałaś tyle sił
+Em G
+Żeby jeszcze chcieć gardzić byle czym
+[zwr]
+@repeat verse
+Jeszcze jeden rok , jeszcze czegoś chcę
+W bluszcz obrasta dom , w zwidy bawisz się
+Głód jest tym co wciąż może dać nam sił
+Powiedz czego chcesz, choć chyba nie chcesz nic
+@end
+[ref]
+@pattern chorus
+A Em
+A tam bezsenny kipi świat
+A Em
+Wybucha  gdy , drzemiesz w swoich snach
+A Em
+Rozrywa  wciąż kręgi ciasnych dni
+A Em
+Zapieram  dech, a następny będziesz ty
+[^ref]
+[zwr]
+@repeat verse
+Kiedy znowu sztorm przemyje oczy nam
+A miast portowych lud, wyliże się już z ran
+Transport świeżych słów i galanteri scen
+Zapełni rynek znów, stragany ugną się
+@end
+[ref]
+@repeat chorus
+A tam bezsenny kipi świat
+Wybucha  gdy , drzemiesz w swoich snach
+Rozrywa  wciąż kręgi ciasnych dni
+Zapieram  dech, a następny będziesz ty
+@end
+D Am
+[ref]
+D Am
+A tam bezsenny kipi świat
+D Am
+Wybucha  gdy , drzemiesz w swoich snach
+D Em
+Rozrywa  wciąż kręgi ciasnych dni
+D Am
+Zapieram  dech, a następny będziesz ty

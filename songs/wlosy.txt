@@ -1,0 +1,67 @@
+---
+title: Włosy
+artist: Elektryczne Gitary
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am C D E
+Kiedy jesteś piękny i młody
+Am C D E
+Nie, nie, nie, nie zapuszczaj wąsów ani brody,
+Am C D E Am G F E
+Tylko noś, noś, noś długie włosy Jak my.
+[zwr]
+@repeat verse
+Kiedy jesteś stary i brzydki
+Nie, nie, nie, nie używaj maszynki ani brzytwy,
+Tylko noś, noś, noś długie włosy, Jak my
+@end
+[zwr]
+@repeat verse
+Bo najlepszy sposób na dziewczynę
+Zrobić sobie z włosów pelerynę,
+A ty noś, noś, noś długie włosy, Jak my.
+@end
+[ref]
+Am C D E
+Już cię rodzina z domu wygania
+Am C D E
+Już cię fryzjer z nożycami gania,
+Am C D E Am G F E
+A ty noś, noś, noś długie włosy, Jak my.
+[zwr]
+@repeat verse
+Idzie hippis z długimi włosami
+skręcił z kruczej idzie alejami
+a ty noś noś noś długie włosy jak my
+@end
+[zwr]
+@repeat verse
+Idzie żołnierz z długimi włosami
+WSW go goni alejami
+a ty noś noś noś długie włosy jak my
+@end
+[zwr]
+@repeat verse
+Bo najlepszy sposób na kobietę
+Zrobić sobie z włosów bransoletę,
+A ty noś, noś, noś długie włosy, Jak my.
+@end
+[ref]
+Znów cię rodzina z domu wygania...
+[zwr]
+@repeat verse
+Idzie ojciec niesie nowe szachy
+Długie włosy wiszą mu spod pachy,
+A ty noś, noś, noś długie włosy, Jak my.
+@end
+[zwr]
+@repeat verse
+Idzie ciotka, idzie całkiem bosa
+Długie włosy wiszą jej u nosa,
+A ty noś, noś, noś długie włosy Jak my
+@end
+[ref]
+I niech cię rodzina z domu wygania...

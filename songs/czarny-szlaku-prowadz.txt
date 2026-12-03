@@ -1,0 +1,48 @@
+---
+title: Czarny szlaku prowadź
+artist: Jagoda Ciszewska
+key: "F#m"
+tags: [Autorskie]
+---
+[ref]
+F#m
+Droga
+C#m
+Kilometry w nogach
+G#7
+Wciąż do góry
+C#m
+Tam jest nasz cel
+F#m
+Prowadź
+C#m
+Czarny szlaku prowadź
+H
+Ponad chmury
+F# C#m
+I korony drzew
+[zwr]
+@pattern verse
+C#m
+Potok wskaże drogę
+E
+I ugasi pragnienie
+A E G#
+On przewodnikiem i najlepszym przyjacielem
+F#m H
+Brudny trud wędrówki
+C#m
+Zmyje z naszych stóp
+A H G#
+I zmęczenie porwie w rzeki nurt
+[^ref]
+[zwr]
+@repeat verse
+Skała poda rękę
+Pomóc zawsze gotowa
+Drzewa wsparciem, wyciągają swe ramiona
+Gubią liście, my krokiem
+Gramy ich muzykę
+Odkrywając szlaku tajemnice
+@end
+[^ref]

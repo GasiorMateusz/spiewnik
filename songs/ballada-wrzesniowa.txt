@@ -1,0 +1,87 @@
+---
+title: Ballada wrześniowa
+artist: Jacek Kaczmarski
+key: Em
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+Em
+Długośmy na ten dzień czekali
+Am
+Z nadzieją niecierpliwą w duszy,
+F#
+Kiedy bez słów Towarzysz Stalin
+H7
+Na mapie fajką strzałki ruszy.
+[zwr]
+@repeat verse
+Krzyk jeden pomknął wzdłuż granicy
+I zanim zmilkł, zagrzmiały działa
+To w bój z szybkością nawałnicy
+Armia Czerwona wyruszała.
+@end
+[ref]
+@pattern chorus
+Em
+A cóż to za historia nowa?
+G
+Zdumiona spyta Europa
+Am Em
+Jak to? To chłopcy Mołotowa
+H7 Em E7
+I sojusznicy Ribbentropa
+Am Em
+Jak to? To chłopcy Mołotowa
+H7 Em Am Em H7
+I sojusznicy Ribbentropa
+[zwr]
+@repeat verse
+Zwycięstw się szlak ich serią znaczy,
+Sztandar wolności okrył chwałą;
+Głowami polskich posiadaczy
+Brukują Ukrainę całą.
+@end
+[zwr]
+@repeat verse
+Pada Podole, w hołdach Wołyń,
+Lud pieśnią wita ustrój nowy,
+Płoną majątki i kościoły
+I Chrystus – z kulą w tyle głowy.
+@end
+[ref]
+@repeat chorus
+Nad polem bitwy dłonie wzniosą
+We wspólną pięść, co dech zapiera
+Nieprzeliczone dzieci Soso,
+Niezwyciężony miot Hitlera.
+Nieprzeliczone dzieci Soso,
+Niezwyciężony miot Hitlera.
+@end
+[zwr]
+@repeat verse
+Już starty z map wersalski bękart,
+Już wolny Żyd i Białorusin,
+Już nigdy więcej polska ręka
+Ich do niczego nie przymusi.
+@end
+[zwr]
+@repeat verse
+Nową im wolność głosi „Prawda”,
+Świat cały wieść obiega w lot,
+Że jeden odtąd łączy sztandar
+Gwiazdę, sierp, hakenkreuz i młot.
+@end
+[ref]
+Em
+Tych dni historia nie zapomni,
+G
+Gdy stary ląd w zdumieniu zastygł
+Am Em
+I święcić będą nam potomni
+H7 Em E7
+Po pierwszym września – siedemnasty.
+Am Em
+I święcić będą nam potomni
+H7 Em Am Em
+Po pierwszym – siedemnasty

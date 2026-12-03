@@ -1,0 +1,57 @@
+---
+title: Ballada o krzyżowcu
+artist: Stanisław Wawrykiewicz, Mirosław Hrynkiewicz
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em
+Wolniej, wolniej, wstrzymaj konia
+A
+Dokąd pędzisz w stal odziany
+C
+Pewnie tam, gdzie błyszczą w dali
+D
+Jeruzalem białe ściany
+Em
+Pewnie myślisz, że w świątyni
+A
+Zniewolony pan twój czeka
+C
+Żebyś przyszedł go ocalić
+D
+Żebyś przybył doń z daleka
+[zwr]
+@repeat verse
+Wolniej, wolniej, wstrzymaj konia
+Byłem dzisiaj w Jeruzalem
+Przemierzałem puste sale
+Pana twego nie widziałem
+Pan opuścił Święte Miasto
+Przed minutą, przed godziną
+W chłodnym gaju na pustyni
+Z Mahometem pije wino
+@end
+[zwr]
+@repeat verse
+Wolniej, wolniej, wstrzymaj konia
+Chcesz oblegać Jeruzalem
+Strzegą go wysokie wieże
+Strzegą go Mahometanie
+Pan opuścił Święte Miasto
+Na nic poświęcenie twoje
+Po cóż niszczyć białe wieże
+Po cóż ludzi niepokoić
+@end
+[zwr]
+@repeat verse
+Wolniej, wolniej, wstrzymaj konia
+Porzuć walkę niepotrzebną
+Porzuć miecz i włócznię swoją
+I jedź ze mną, i jedź ze mną
+Bo gdy szlakiem ku północy
+Podążają hufce ludne
+Ja podnoszę dumnie głowę
+I odjeżdżam na południe
+@end

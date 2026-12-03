@@ -1,0 +1,58 @@
+---
+title: Kiedy powiem sobie dość
+artist: O.N.A.
+key: Hm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Hm A D
+Kiedy powiem sobie dość
+G D A
+A ja wiem że to już niedługo
+Hm A D
+Kiedy odejść zechcę stąd
+G D A
+Wtedy wiem że oczy mi nie mrugną nie
+[zwr]
+@repeat verse
+Odejdę cicho bo tak chcę
+I ja wiem że będę wtedy sama
+Nikt nawet nie obejrzy się
+I ja wiem że będzie wtedy cicho
+@end
+[zwr]
+Em D C D
+I tylko w Twoje oczy spojrzę
+Em D C D
+Tę jedną prawdę będę chciała znać
+C D C H
+Nim sama zgasnę sama zniknę
+C D E
+Usłyszę w końcu to co chcę
+[ref]
+Abus2 Em Hm D
+Czy warto było szaleć tak przez całe życie
+Abus2 Em Hm A
+Czy warto było spalać się jak ja
+Abus2 Em Hm D
+Czy warto było kochać tak aż do bólu
+Abus2 Em Hm A
+Czy mogę odejść sobie już
+[zwr]
+@repeat verse
+Nie chcę żałować żadnych chwil
+Chociaż wiem że nie było kolorowo
+Nie chcę zostawić żadnych łez
+Chociaż wiem że czasem bolało
+@end
+[zwr]
+Em D C D
+Uśmiechnę się do swoich myśli
+Em D C D
+Zcałuję z Ciebie cały blask o tak
+C D C H
+Powoli zamknę w sobie przyszłość
+C D E
+Pytając siebie raz po raz o nie
+[^ref]

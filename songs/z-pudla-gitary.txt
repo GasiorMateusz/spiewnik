@@ -1,0 +1,45 @@
+---
+title: Z pudła gitary
+artist: sł. Krzysztof Kasperczyk, muz. Maciej Rzeźnikowski
+key: D
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+D
+Coś u mnie dźwięczy, coś u mnie straszy
+D Hm
+A to gitara woła mnie z szafy
+Em
+I mówi do mnie to stare pudło
+A
+Że grać znów chce, że w szafie nudno
+D A
+A ja, żem grajek – gitarzysta,
+Hm G
+Melodię w głowie mam
+Em Hm
+Okazję chętnie wykorzystam,
+G A
+Siadam w fotelu – gram
+[ref]
+D G
+Za kilka dźwięków, za nutek parę
+D A
+Oddałbym serce, oddałbym duszę,
+Hm G
+Melodię biorę z pudła gitary,
+D A
+Śpiewam bo chcę, śpiewam bo muszę
+[zwr]
+@repeat verse
+fotel jak okręt w dal ze mną płynie
+Po falach z nutek i pięciolinii
+Tylko czasami wpływa do portów
+Znajomych chwytów, znanych akordów;
+A ja, żem grajek – gitarzysta,
+Melodię w głowie mam
+Zapadam się w bezpieczną przystań,
+Siedzę w fotelu – gram
+@end
+[^ref]

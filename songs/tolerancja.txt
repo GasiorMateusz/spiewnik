@@ -1,0 +1,33 @@
+---
+title: Tolerancja
+artist: Stanisław Sojka
+key: D
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+D A
+Dlaczego nie mówimy o tym co nas boli otwarcie
+A D
+Budować ściany wokół siebie marna sztuka
+D A
+Wrażliwe słowo czuły dotyk wystarczą
+D A D A D
+Czasami tylko tego pragnę tego szukam
+[ref]
+A
+Na miły Bóg
+D G A
+Życie nie tylko po to jest by brać
+D G A
+Życie nie po to by bezczynnie trwać
+D G A
+I aby żyć siebie samego trzeba dać
+[zwr]
+@repeat verse
+Problemy twoje, moje, nasze boje, polityka
+A przecież każdy włos jak nasze lata policzony
+Kto jest bez winy niechaj pierwszy rzuci kamień, niech rzuci
+Daleko raj gdy na człowieka się zamykam
+@end
+[^ref]

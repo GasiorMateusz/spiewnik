@@ -1,0 +1,55 @@
+---
+title: Sarajewo
+artist: Jaromir Nohavica, tłum. Renata Putzlacher
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em Am
+Po błoniach Galicji hula zimny wiatr
+H7 Em
+wszystko co mieliśmy nam zabrał podły świat
+Em Am
+jak przelotne ptaki gdy zmieniają ląd
+H7 Em
+jak bezdomne listy odfruniemy stąd
+[ref]
+@pattern chorus
+Em Am
+Jeszcze płonie ogień i szumi drzewo
+D7 G H7
+a przed nami noc i sen
+Em Am
+za najbliższym wzgórzem jest Sarajewo
+H7 Em
+tam jutro miła pobierzemy się
+[zwr]
+@repeat verse
+Ksiądz na wieki zwiąże nam przeguby rąk
+Wieniec tamaryszku porwie rzeki prąd
+I odpłynie z wodą, w morzu znajdzie cel
+My tam w dole a nad nami nieba biel
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wybuduję ci z kamieni biały dom
+dach z dębowych belek będzie wieńczył go
+tam miłosny azyl znajdzie dwoje ciał
+my miniemy a on wiecznie będzie stał
+@end
+[ref]
+@repeat chorus
+Jeszcze tańczy ogień i trzaska drzewo
+a już wzrok zachodzi mgłą,
+Tam za górą, tam jest Sarajewo
+tam wyznamy Bogu miłość swą.
+@end
+[ref]
+@repeat chorus
+Ještě hoří oheň a praská dřevo
+ale už je čas jít spát
+tamhle za kopcem je Sarajevo
+tam budeme se zítra ráno brát
+@end

@@ -1,0 +1,108 @@
+---
+title: Photograph
+artist: Ed Sheeran
+key: E
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+E C#m7
+Loving can hurt, loving can hurt sometimes
+H4 A9
+But it's the only thing that I know
+E C#m7
+When it gets hard, you know it can get hard sometimes
+H4 A9
+It is the only thing makes us feel alive
+[ref]
+@pattern chorus
+C#m7 A9
+We keep this love in a photograph
+E H4
+We made these memories for ourselves
+C#m7
+Where our eyes are never closing
+A9
+Hearts are never broken
+E H4
+And time's forever frozen, still
+[ref]
+E
+So you can keep me
+B4
+Inside the pocket of your ripped jeans
+C#m7
+Holding me closer 'til our eyes meet
+A9
+You won't ever be alone, wait for me to come home
+[zwr]
+E C#m7
+Loving can heal, loving can mend your soul
+H4 A9
+And it's the only thing that I know
+E
+I swear it will get easier
+C#m7
+Remember that with every piece of ya
+H4 A9
+And it's the only thing we take with us when we die
+[ref]
+@repeat chorus
+We keep this love in a photograph
+We made these memories for ourselves
+Where our eyes are never closing
+Hearts were never broken
+And time's forever frozen, still
+@end
+[ref]
+E
+So you can keep me inside the pocket
+H4
+Of your ripped jeans
+C#m7
+Holding me closer 'til our eyes meet
+A9
+You won't ever be alone
+[zwr]
+E
+And if you hurt me
+H4
+That's okay, baby, only words bleed
+C#m7
+Inside these pages, you just hold me
+A9
+And I won't ever let you go
+C#m7
+Wait for me to come home
+A9
+Wait for me to come home
+E
+Wait for me to come home
+H4
+Wait for me to come home
+[ref]
+E
+So you could fit me
+H4
+Inside the necklace you got when you were sixteen
+C#m7
+Next to your heartbeat where I should be
+A9
+Keep it deep within your soul
+[ref]
+E
+And if you hurt me
+H4
+Well, that's okay, baby, only words bleed
+C#m7
+Inside these pages, you just hold me
+A9
+And I won't ever let you go
+[zwr]
+E
+When I'm away, I will remember how you
+B4
+Kissed me, under the lamppost back on
+C#m7
+Sixth street, hearing you whisper through the phone
+A9
+"Wait for me to come home"

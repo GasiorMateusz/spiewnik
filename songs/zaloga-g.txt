@@ -1,0 +1,60 @@
+---
+title: Załoga G
+artist: Hurt
+key: Hm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Hm
+Bywa że nie jestem szczery
+Hm7
+Czasem zwyczajnie kłamię
+A
+Jestem próżny pazerny
+E G
+Dbam tylko o swoje cztery litery
+Hm
+Bywam małostkowy
+Hm7
+Cyniczny i bezduszny
+A
+Osądzam bez litości
+E G
+Bez serca i miłości
+[ref]
+E7
+Chciałbym być zawsze niewinny i prawdziwy
+G7 A
+Chciałbym być zawsze pełen wiary i nadziei
+[ref]
+Hm
+Tak jak Bolek i Lolek
+Hm7
+Tytus, Romek i Atomek
+A
+Dzieci z Bullerbyn
+E G
+Tomek na tropach yeti
+Hm
+Tak jak król Maciuś pierwszy
+Hm7
+Asterix i Obelix
+A
+Jak załoga G
+E G
+MacGyver i Pipi
+[zwr]
+@repeat verse
+Miewam nieczyste intencje
+Łamię własne zasady
+Jestem niekonsekwentny
+Drażliwy i nieznośny
+Nie potrafię słuchać
+A sam bez przerwy gadam
+Jak bym istniał tylko ja
+A światem rządził szatan
+@end
+[^ref]
+[ref]
+Tak jak Bolek i Lolek...

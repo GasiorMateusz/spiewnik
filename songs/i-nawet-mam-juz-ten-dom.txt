@@ -1,0 +1,59 @@
+---
+title: I nawet mam już ten dom
+artist: Piotr Bukartyk
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+G C
+I nawet mam już ten dom
+Em
+A że nie mój to był sen
+C G D C
+Trochę brak cię kolego, gdy gości rozlega się śpiew
+G C
+Więc może zajrzysz w tę noc
+Em
+Może chwilę zostaniesz
+C G D C
+Jeden z cieni na ścianie, gdy do ognia dołoży się drew
+[zwr]
+@pattern verse
+Am C G
+Okoliczność jak ta w żadnym razie nie zdarza się co dzień
+Am C G
+Dwie gitary, litr wódki i noc przegadana do świtu
+Em Hm C G
+Ty – poznałem po lasce i brodzie – wędrowny czarodziej
+Am C D G
+No i ja – skrzyżowanie krasnala z Hobbitem
+[zwr]
+@repeat verse
+Twoich wypraw w historie, co z trudem mieściły się w głowie
+Kiedy tu skuty lodem kraj cały zamknięty na klucz
+Znakomite toasty, co wyjść mogą tylko na zdrowie
+Chociaż gdzieś tam się wie, że taka noc nie powtórzy się już
+@end
+[ref]
+Choć nawet mam już ten dom...
+[zwr]
+@repeat verse
+Dziś ten starszy to ja, choć i tak w sumie mało się zmieniam
+Ciągle trzymam się z dala od gór – mogą szkodzić, sam wiesz
+Chociaż gdybyś tu wpadł, nawet bez uprzedzenia
+To do picia, jedzenia, kurzenia coś tam znajdzie się też
+@end
+[zwr]
+@repeat verse
+Za to w kraju tych zmian, choć czy zawsze na lepsze, to nie wiem
+Nawet pije się mniej – teraz w modzie piguły na stres
+Opowiadać by długo, więc pewnie dokończę u ciebie
+Gdy już dowiem się gdzie to jest, jeśli w ogóle jest
+@end
+[zwr]
+Em Hm C G
+Opowiadać by długo, więc pewnie dokończę u ciebie
+Am C D G
+Gdy już dowiem się gdzie to jest, jeśli w ogóle jest
+[ref]
+I nawet mam już ten dom...

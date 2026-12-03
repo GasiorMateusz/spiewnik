@@ -1,0 +1,64 @@
+---
+title: Imagine
+artist: Jonh Lennon
+key: C
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+C Cmaj7 F
+Imagine there's no heaven
+C Cmaj7 F
+It's easy if you try
+C Cmaj7 F
+No hell below us
+C Cmaj7 F
+Above us only sky
+[ref]
+@pattern chorus
+F Am/E Dm7 F/C
+Imagine all the people
+G C/G G7
+Living for today a-hah
+[zwr]
+@repeat verse
+Imagine there's no countries
+It isn't hard to do
+Nothing to kill or die for
+And no religion too
+@end
+[ref]
+@repeat chorus
+Imagine all the people
+Living life in peace - you-hou-hou-ou-ou
+@end
+[ref]
+F G C Cmaj7 E E7
+You may say I'm a dreamer
+F G C Cmaj7 E E7
+But I'm not the only one
+F G C Cmaj7 E E7
+I hope some day you'll join us
+F G C
+And the world will be as one
+[zwr]
+@repeat verse
+Imagine no possessions
+I wonder if you can
+No need for greed or hunger
+A brotherhood of man
+@end
+[ref]
+@repeat chorus
+Imagine all the people
+Sharing all the world - you-hou-hou-ou
+@end
+[ref]
+F G C Cmaj7 E E7
+You may say I'm a dreamer
+F G C Cmaj7 E E7
+But I'm not the only one
+F G C Cmaj7 E E7
+I hope some day you'll join us
+F G C
+And the world will live as one

@@ -1,0 +1,30 @@
+---
+title: Wędrowiec
+artist: sł. Adam Szarek, muz. Skorpió
+key: Em
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Em G
+Nie oglądaj się za siebie, kiedy wstaje brzask
+D Am Em
+Ruszaj dalej w świat, nie zatrzymuj się
+Em G
+Sam wybierasz swoją drogę, z wiatrem czy pod wiatr
+D Am Em
+Znasz tu każdy szlak, przestrzeń woła cię.
+[ref]
+G D Am Em
+Przecież wiesz, że dla ciebie każdy nowy dzień
+Przecież wiesz, że dla ciebie chłodny nocy cień
+Przecież wiesz, jak upalna bywa letnia noc
+Przecież wiesz, że wędrowca los to jest twój los.
+[zwr]
+@repeat verse
+Lśni w oddali toń jeziora, słyszysz ptaków krzyk
+Tu odpoczniesz dziś i nabierzesz sił
+Ale jutro znów wyruszysz na swój stary szlak
+Będziesz dalej szedł tam, gdzie pędzi wiatr.
+@end
+[^ref]

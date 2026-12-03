@@ -1,0 +1,72 @@
+---
+title: Piosenka pisana nocą
+artist: Piotr Rogucki
+key: F
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+F Am
+Zapomniałem nakręcić czas
+G D
+I zapomniałem rozpocząć nowy dzień
+F Am
+W zagubionej przestrzeni trwam
+G D
+Cały świat płynie obok gdzieś
+[ref]
+F Am
+A może ja jestem opowieść
+G D
+Zmęczonych ust
+F Am
+Znudziłem się Bogu
+G D
+W połowie, w połowie
+[ref]
+@pattern chorus
+C Em
+Nie ma już nic, nie ma już nic
+G D
+Nie ma już nic po tamtej stronie
+C Em
+Nie ma już nic, nie ma już nic
+G D
+Nie ma już nic za ścianą powiek
+[zwr]
+@repeat verse
+Nie potrafię dokończyć spraw
+I nie potrafię wypełnić własnych słów
+Jutro zginie ostatni ślad
+Zapomnicie że byłem tu
+@end
+[^ref]
+[ref]
+@repeat chorus
+Nie ma już nic, nie ma już nic
+Nie ma już nic po tamtej stronie
+Nie ma już nic, nie ma już nic
+Nie ma już nic za ścianą powiek
+@end
+[zwr]
+Em D Em D
+Jeszcze raz mógłbym zmienić kształt
+Em D Em D
+Rozpiąć skrzydła i frunąć nie zważając na strach
+Em D Em D
+Jeszcze raz, przecież sposób znam
+Em D
+Tylko nie mam już siły
+Em D
+Tylko nie wiem jak
+F Am
+G D
+F Am
+G D
+[ref]
+@repeat chorus
+Nie ma już nic, nie ma już nic
+Nie ma już nic po tamtej stronie
+Nie ma już nic, nie ma już nic
+Nie ma już nic za ścianą powiek
+@end

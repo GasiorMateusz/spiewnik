@@ -1,0 +1,57 @@
+---
+title: Wracam
+artist: Lasery
+key: A
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+A
+Droga zostaje w tyle
+A
+I światła, miasta
+A
+Wyłączam się na chwilę
+A
+Do siebie wracam
+F#m D A
+Zostanę dzisiaj tu
+F#m D A
+Nie potrzebuję słów
+[ref]
+F#m D
+Wracam do domu
+A E
+Dom to tam, gdzie jesteś Ty
+F#m D
+To takie proste
+A E
+Tylko tam chcę teraz być
+F#m D A
+Zostanę dzisiaj tu
+F#m D A E
+Nie potrzebuje słów
+[zwr]
+@repeat verse
+Gdzie byłaś, gdy nie było
+Wokół nikogo?
+Nie mów mi tego nigdy
+Bądź dla mnie sobą
+Zostanę dzisiaj tu
+Nie potrzebuję słów
+@end
+[^ref]
+[zwr]
+F#m D A E
+Znasz mnie tak, jak nikt inny nie zna
+F#m D A E
+Już nie będzie tak łatwo przestać
+F#m D A E
+Za późno Za późno
+F#m D A E
+Za późno
+F#m D A E
+Za późno Za późno
+F#m D A E
+Za późno
+[^ref]

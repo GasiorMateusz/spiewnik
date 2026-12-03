@@ -1,0 +1,60 @@
+---
+title: Hahahaczyk
+artist: Akurat
+key: E5
+tags: [Polski rock]
+---
+[ref]
+E5 A Hm
+Dyskoteka gra
+E5 A Hm
+Dyskoteka gra
+E5 A Hm
+Dyskoteka gra
+[zwr]
+@pattern verse
+E5 A
+On wypatrzył dawno ją
+Hm
+Stała za filarem
+D5 E5
+Miała spodnie, bluzę modną
+A Hm
+I modny zegarek
+D5 E5 A
+Podszedł bliżej, przyjrzał się
+Hm
+Tak, to będzie ona
+D5 E5
+Wymarzona cud - kobieta
+A Hm
+Może nawet żona
+[zwr]
+@repeat verse
+Chłopak zdobył się na gest
+Skoczył po dwa drinki
+Jak to cudo rusza się!
+Jaki kolor szminki!
+Teraz albo nigdy - myśli
+Chłopak już nie może
+You know babe
+Trzymaj drinka
+@end
+Czekam na danceflorze
+A na płycie w reflektorach
+Big rozczarowanie
+Bo bez listka był zegarek
+Bez pasków ubranie
+[^ref]
+[zwr]
+@repeat verse
+Kto z paskami spodnie nosi
+Ha, ha, haczyk na bluzie
+Robi często smutne oczy
+I smutną ma buzię
+O czym myśli tajemnicza
+Smutnooka młodzież?
+Czy z haczykiem ma obuwie
+I z paskami odzież
+@end
+[^ref]

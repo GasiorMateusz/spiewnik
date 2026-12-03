@@ -1,0 +1,47 @@
+---
+title: Rozmowy
+artist: Dom o Zielonych Progach
+key: C
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+C G Dm G
+Są modlitwy jak ptaki niewidome, które bezkres celu przeraża
+C G Dm G
+Są twarze pozornie znajome i zdarzenia, w których się zdarzasz
+C G Dm G
+Są modlitwy które zetrze pierwszy podmuch ciała
+[ref]
+@pattern chorus
+C Em F G
+Chyba płakałaś, Chyba płakałaś
+C Em F G
+Chyba płakałaś, Chyba płakałaś
+[zwr]
+C G Dm G
+Są modlitwy, których nikt nie wysłucha - to nieprawda, to nieprawda
+C G Dm G
+I te z których niebieskość czytasz, dopiero dziś się pytasz...
+[ref]
+@repeat chorus
+Dopiero sie pytasz, dopiero sie pytasz
+Dopiero sie pytasz, dopiero sie pytasz
+@end
+[zwr]
+@repeat verse
+Są modlitwy jak ptaki niewidome, które bezkres celu przeraża
+Są twarze pozornie znajome i zdarzenia, w których się zdarzasz
+Są modlitwy, które zetrze pierwszy podmuch ciała
+@end
+[^ref]
+[zwr]
+C G Dm G
+Są modlitwy, których nikt nie wysłucha - to nieprawda, to nieprawda
+C G Dm G
+I te z których niebieskość czytasz, dopiero dziś się pytasz...
+[ref]
+@repeat chorus
+Dopiero sie pytasz, dopiero sie pytasz
+Dopiero sie pytasz, dopiero sie pytasz
+@end

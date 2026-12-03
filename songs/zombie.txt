@@ -1,0 +1,65 @@
+---
+title: Zombie
+artist: Cranberries
+key: Em
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Em C
+Another head hangs lowly
+G D
+Child is slowly taken
+@end
+And the violence causes silence
+Who are we mistaken?
+[zwr]
+@repeat verse
+But you see, it's not me
+It's not my family
+@end
+In your head, in your head, they are fighting
+With their tanks, and their bombs,
+and their bombs, and their guns
+In your head, in your head, they are crying
+[ref]
+@pattern chorus
+Em C
+What's in your head, in your head?
+G D
+Zombie, zombie, zombie-ie-ie
+@end
+What's in your head, in your head?
+Zombie, zombie, zombie-ie-ie, oh
+[zwr]
+@repeat verse
+Another mother's breakin'
+Heart is takin' over
+@end
+When the violence causes silence
+We must be mistaken
+[zwr]
+@repeat verse
+It's the same old theme
+In two thousand eighteen
+@end
+In your head, in your head, they're still fightin'
+With their tanks, and their bombs
+And their guns, and their drones
+In your head, in your head, they are dyin'
+[ref]
+@repeat chorus
+What's in your head, in your head?
+Zombie, zombie, zombie-ie-ie
+@end
+What's in your head, in your head?
+Zombie, zombie, zombie-ie-ie, oh
+It's the same old theme
+In two thousand eight-teen
+In your head, in your head, they're dyin'
+What's in your head, in your head?
+Zombie, zombie, zombie-ie-ie
+What's in your head, in your head?
+Zombie, zombie, zombie-ie-ie
+Oh oh oh oh
+Ie-ie, oh

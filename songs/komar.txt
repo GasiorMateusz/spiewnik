@@ -1,0 +1,44 @@
+---
+title: Komar
+artist: Nieznany wykonawca
+key: D
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+D
+Komar to jest zwierzę, kurwa jego mać,
+D
+Jak cię nie ujebie to nie może spać,
+G
+Hej czy widzisz komara jak mu dupa świeci
+D A D
+Przypierdol mu gazetą, on wyżej nie poleci.
+[zwr]
+@repeat verse
+Mówi do mnie ojciec, synu nie masz racji
+Komar szuka dupy do-o kopulacji.
+Hej czy widzisz komara jak mu dupa świeci
+Przypierdol mu gazetą, on wyżej nie poleci.
+@end
+[zwr]
+@repeat verse
+Lata komar w nocy, lata komar w dzień
+Ciągle widzę jego pierdolony cień,
+Hej czy widzisz komara jak mu dupa świeci
+Przypierdol mu gazetą, on wyżej nie poleci.
+@end
+[zwr]
+@repeat verse
+Lata komar lata i szuka kobiety
+Patrzy, czy jakaś dupa nie wystaje zza tapety
+Hej czy widzisz komara jak mu dupa świeci
+Przypierdol mu gazetą, on wyżej nie poleci
+@end
+[zwr]
+@repeat verse
+Przyleciała mucha komara dziewucha,
+Lata koło brzucha, a komar ją rucha
+Hej czy widzisz komara jak mu dupa świeci
+Przypierdol mu gazetą, on wyżej nie poleci.
+@end

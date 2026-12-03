@@ -1,0 +1,40 @@
+---
+title: Orawa
+artist: Andrzej Wierzbicki
+key: Am
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Am C Dm E
+Z mego okna widać chmury na skalistych grzędach
+Am C Dm E
+Przetrę szybę ciepłą dłonią razem z nimi siędę
+F C Dm E
+I będą mi grały wiatry na organach turni
+Am C Dm E
+Kiedy pójdę zbójnikować nad dachami równin
+[zwr]
+@repeat verse
+Z mego okna widać potok doliną doliną
+Dumnych smreków las szeroki mgłę w kosodrzewinach
+I będą mi grały wiatry w zaklętych kolebach
+Noc krzesanym się roztańczy po niebach po niebach
+@end
+[ref]
+F C Dm E
+Orawo wiatrem malowany dach
+C G H7 E
+Ciupagami wysrebrzony na smrekowych pniach
+F C Dm E
+Orawo wiatrem malowany dom
+F E
+Gdzie zbójnickie śpiewogrania po kolebach śpią
+[zwr]
+@repeat verse
+Z mego okna widać chmury na skalistych grzędach
+Przetrę szybę ciepłą dłonią razem z nimi siędę
+I będą mi grały wiatry na organach turni
+Moje życie tylko w górach nad dachami równin
+@end
+[^ref]

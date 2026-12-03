@@ -1,0 +1,79 @@
+---
+title: Struna za struną
+artist: Andrzej Korycki
+key: Em
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Em
+Nie kazała mi przysięgać
+Hm
+Na kolanach, że nie zdradzę,
+A A7 D H7
+Dotąd zawsze tego chciała, teraz nie.
+Em
+Tylko tajemniczym szeptem
+Hm
+Rozkazała coś gitarze
+C#7 F# Hm F#7 Hm
+I odchodząc rzekła: "...No to - trzymaj się."
+[ref]
+F# Hm
+Struna za struną wciąż się rwie,
+F# F#7 Hm H7
+Już pękła "H", a wcześniej "E".
+Em Hm
+Pewnie klasyczna wada fabryczna,
+C#7 F# Hm F# Hm
+Albo korozja mi je żre.
+[zwr]
+@repeat verse
+Minął tydzień i już porcik,
+Bar i piwo słodko niańczy,
+Ech, Hiszpance jakiejś dałem porwać się.
+A wieczorem przy kolacji,
+Chłopcy śpiewać chcą, potańczyć,
+Ja gitarę biorę, patrzę - pękła struna "G".
+@end
+[^ref]
+[zwr]
+@repeat verse
+A w Lizbonie prosi Zdzichu,
+Że turystkę spotkał - Szwedkę,
+Ale ta ze sobą koleżankę ma.
+Trudno - idę - przecież w biedzie,
+Żeglarz kumpla nie zawiedzie,
+Gdy wróciłem pękła cicho struna "A".
+@end
+[^ref]
+[zwr]
+@repeat verse
+No i wreszcie w Neapolu
+Były tańce i dziewczyny,
+Tam żeglarzy lubią, tam się o nas dba.
+A gdy rano powróciłem,
+To nie mogłem dojść przyczyny,
+Czemu pękły obie "E"i "D", i "A".
+@end
+[^ref]
+[zwr]
+@repeat verse
+Cały czas w powrotnej drodze
+Zakładałem nowe struny,
+Lecz pękały - jakże dziwny to przypadek.
+A tak chciałem móc na powitanie,
+Zagrać i zaśpiewać mojej żonie
+Ulubioną jej lambadę.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Staję w drzwiach, zaczynam śpiewać,
+A to, co się później stało,
+Było gorsze niźli sztorm, czy salmonella.
+Teraz drapiąc się po gipsie,
+Dam wam radę taką małą,
+Nie śpiewajcie nigdy żonom a cappella.
+@end
+[^ref]

@@ -1,0 +1,56 @@
+---
+title: Oh, Pretty Woman
+artist: Ray Orbison
+key: A
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+A F#m
+Pretty woman, walkin' down the street
+A F#m
+Pretty woman the kind I like to meet
+D E
+Pretty woman I don't believe you, you're not the truth
+E7
+No one could look as good as you (mercy)
+[zwr]
+@repeat verse
+Pretty woman won't you pardon me
+Pretty woman I couldn't help but see
+Pretty woman that you look lovely as can be
+Are you lonely just like me
+@end
+[ref]
+Dm G
+Pretty woman stop awhile
+C Am
+Pretty woman talk awhile
+Dm G7 C
+Pretty woman give your smile to me
+Dm G
+Pretty woman yeah, yeah, yeah
+C Am
+Pretty woman look my way
+Dm G7 C A
+Pretty woman say you'll stay with me
+[ref]
+F#m Dm E A
+'Cause I need you, I'll treat you right
+F#m Dm E7
+Come with me baby, be mine tonight
+[zwr]
+A F#m
+Pretty woman don't walk on by
+A F#m
+Pretty woman don't make me cry
+D E
+Pretty woman don't walk away, hey, OK
+[zwr]
+If that's the way it must be, OK
+I guess I'll go on home, it's late
+There'll be tomorrow night, but wait
+E7
+What do I see?
+Is she walkin' back to me?
+Yeah, she's walkin' back to me

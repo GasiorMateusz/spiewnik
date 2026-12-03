@@ -1,0 +1,58 @@
+---
+title: Nie stało się nic
+artist: Robert Gawliński
+key: Gm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Gm Cm
+Jeden dzień jedna noc
+D
+A w życiu jakby piękniej
+Gm Cm
+Byłem z nią parę chwil
+D
+Było tak namiętnie
+[zwr]
+@repeat verse
+A teraz jestem tu ludzi tłum
+A myśli takie dziwne
+Nie wiem czy sam tego chcę
+Lecz nikt tu nie jest winny
+@end
+[ref]
+Gm Cm D
+Myślę że nie stało się nic
+[zwr]
+@repeat verse
+Już jakiś czas nie ma jej
+Tańczę, wódkę piję
+Może dziś to będziesz ty
+przecież mama cię nie zbije
+@end
+[zwr]
+@repeat verse
+Jesteśmy tu ludzi tłum
+A myśli dookoła
+Nie wiem czy sam tego chcę
+Chyba jedź do domu
+@end
+[ref]
+Myślę że nie stało się nic
+[zwr]
+@repeat verse
+Później gdzieś widziałem ją
+Znowu była z innym
+Krzyczał coś szarpał ją
+Uciekła do windy
+@end
+[zwr]
+@repeat verse
+A teraz jestem tu ludzi tłum
+I znowu myśli dziwne
+Może bym mógł zostać z nią
+I nikt tu nie jest winny
+@end
+[ref]
+Myślę że nie stało się nic

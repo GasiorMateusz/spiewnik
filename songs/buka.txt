@@ -1,0 +1,64 @@
+---
+title: Buka
+artist: Kwiat Jabłoni
+key: D
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+D A E
+W dolinie spokój
+D A F#m E
+A w niej wreszcie mieszkam ja
+D A E
+Świat mam na oku
+D A F#m E
+I taki już jest od lat
+[zwr]
+D A F#m E
+I pytasz czemu na trawie jest szron
+D A F#m E
+I skąd nadchodzi czarny front
+D A
+Chmur które idą do nas
+F#m E
+Wiatr wieje ze wszystkich stron
+D A E
+Lepiej zamknę drzwi
+[ref]
+D A E
+Wiem że nie ma nic gorszego niż Buka
+D A E
+Mówi że wróci ale nie wiesz kiedy
+D A F#m E
+I stanie pod domem bo siebie się nie da oszukać
+D A E
+Strach jest ten sam jak wtedy
+[zwr]
+@repeat verse
+Wyglądam przez okno
+Raczej nie przyszedł nikt
+Ale podobno
+Nie wszystko widać gdy
+@end
+[zwr]
+D A F#m E
+Na szybach i na trawie jest szron
+D A F#m E
+Gdy nadchodzi czarny front
+D A
+Chmur które idą do nas
+F#m E
+Wiatr wieje ze wszystkich stron
+D A E
+Lepiej zamknę drzwi
+[^ref]
+[zwr]
+D A G
+Po tylu latach wiem już na pewno
+D A G
+Że kiedy przyjdzie jasne będzie jedno
+D A F#m E
+Złe myśli nie były tego warte
+D A E
+Zostawię drzwi otwarte

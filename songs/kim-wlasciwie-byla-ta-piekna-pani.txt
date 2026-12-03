@@ -1,0 +1,72 @@
+---
+title: Kim właściwie była ta piękna pani
+artist: sł. Edward Stachura, muz. Krzysztof Myszkowski
+key: Am
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Am G
+La la la...
+Em Am
+Dm C G
+[zwr]
+@repeat verse
+Nikt nie zna ścieżek gwiazd,
+Wybrańcem kto wśród nas?
+Zapukał ktoś... to do mnie gość?!
+@end
+Am G
+Włóczyłem się jak cień,
+Em Am
+Czekałem na ten dzień
+Dm C G
+Już stoisz w drzwiach... jak dziwny ptak.
+[ref]
+F G
+Więc bardzo proszę wejdź,
+Em Am
+Tu siadaj, rozgość się
+F G
+I zdradź mi, kim tyś jest, Madame?
+Em Am
+Albo nie zdradzaj mi,
+G F C
+Lepiej nie mówmy nic.
+[zwr]
+@repeat verse
+Nieśmiało sunie brzask,
+Zatrzymać chciałbym czas;
+Inaczej jest... czas musi biec.
+@end
+Am G
+Gdzieś w dali zapiał kur,
+Em Am
+Niemodny wdziewasz strój
+Dm C G
+Już stoisz w drzwiach... jak dziwny ptak.
+[ref]
+F G
+Więc jednak musisz pójść
+Em Am
+Posyłasz mi przez próg
+F G
+Ulotny uśmiech twój, Madame.
+Em Am
+Lecz będę czekać, przyjdź!
+G F
+Gdy tylko zechcesz, przyjdź!
+C
+Będziemy razem żyć!
+[ref]
+Em Am
+Ja będę czekać, przyjdź!
+G
+Gdy tylko zechcesz, przyjdź!
+F C
+Będziemy razem żyć!
+[zwr]
+Am G
+La la la...
+Em Am
+Dm C G

@@ -1,0 +1,51 @@
+---
+title: Robbie Loe d’Amour
+artist: Spec
+key: Am
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+Am Dm
+Gdy ujrzała go był maj pachniały bzy
+G C
+W twarz uderzył wiatr stanęły w oczach łzy
+F
+On uśmiechnął się podniósł dłoń
+E
+Spojrzeniem przywołał ją do siebie
+[zwr]
+@repeat verse
+Ujęła jego dłoń, ścisnęła mocno
+Gdzieś w oddali ptak wzniósł pieśń radosną
+Czy to wiosny czar czy miłosny żar
+Sprawiły to że ona
+@end
+[ref]
+Am Dm
+Robbie Loe d'Amour bo umi
+G C
+Robbie Loe d'Amour bo lubi to
+F E
+Robbie Loe d'Amour jakie to piękne jest że ona
+Am Dm
+Robbie Loe d'Amour bo umi
+G C
+Robbie Loe d'Amour bo lubi to
+F E
+Robbie Loe d'Amour a wokół kwitną bzy
+[zwr]
+@repeat verse
+Ciepłem swoich warg ogrzała go całego
+On palce w jej włosy wplótł i spojrzał w niebo
+W welurze jego ud znalazła
+Schronienie swe i radość
+@end
+[zwr]
+@repeat verse
+Przed końcem drogi tej nie czuł już lęku wcale
+Cytować zaczął więc Goethego w oryginale
+Po chwili białym bzem
+Udekorował włosy jej bo ona
+@end
+[^ref]

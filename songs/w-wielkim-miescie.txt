@@ -1,0 +1,67 @@
+---
+title: W wielkim mieście
+artist: Raz Dwa Trzy
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G
+W wielkim mieście niebo jasne
+C D G
+I wiadomo żyć nie łatwo w wielkim mieście
+G C
+Oto widać idą ludzie przy wystawach
+D G
+I o cudzie myślą i nareszcie
+C D
+Nad głowami anioł leci od tej pory
+D G
+Komuś w życiu będzie znacznie lepiej
+G C
+Kto nie poznał tych radości niech spróbuje
+D G
+Znów pokochać kogoś jeszcze prościej
+[ref]
+C D G
+I ja doczekam kiedyś takiej chwili
+G
+I nie mogę się nadziwić
+C D G
+Że ja doczekam tego dnia
+[zwr]
+@repeat verse
+By osłodzić sobie życie mały złodziej
+Tuż przed kasą kradnie kokosowy baton
+Zanim zdążą go przyłapać zje go i
+Przestanie płakać, bo już za plecami
+To policjant jak sam anioł w samą
+Porę będzie mógł się teraz wstawić za nim
+I przebaczy to, co może i zapomni
+Przecież inni robią jeszcze gorzej
+@end
+[^ref]
+[zwr]
+@repeat verse
+W wielkim mieście rośnie balon
+Wielkich marzeń, które pracę znów gwiazdorom dają
+A gwiazdorzy te marzenia noszą w workach
+Po kieszeniach czasem coś sprzedają
+I tramwajem jadą w święta aż do nieba
+Tylko, po co tak daleko jechać
+Gdyby któryś ruszył głową
+Można by choinkę nocą znowu ukraść z lasu
+@end
+[^ref]
+[zwr]
+@repeat verse
+W wielkim mieście gasną światła
+I wiadomo żyć nie łatwo w wielkim mieście
+Oto widać nikną ludzie
+Jeszcze ktoś przez popołudnie przejdzie i nareszcie
+Nad głowami leci anioł, co szczęśliwsze
+Dzieci z gwiazdorami rozmawiają
+Kto nie poznał tych radości niech spróbuje
+Znów pokochać kogoś jeszcze prościej
+@end
+[^ref]

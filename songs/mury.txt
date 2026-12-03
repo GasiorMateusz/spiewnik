@@ -1,0 +1,64 @@
+---
+title: Mury
+artist: sł. Jacek Kaczmarski, muz. Lluis Llach
+key: Em
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+Em H7 Em
+On natchniony i młody był,
+Em H7
+Ich nie policzyłby nikt.
+C H7 C
+On im dodawał pieśnią sił,
+C H7 Em
+Śpiewał, że blisko już świt.
+Em H7 Em
+Świec tysiące palili mu,
+Em H7
+Z nad głów podnosił się dym,
+C H7 C
+Śpiewał, że czas, by runął mur…
+C H7 Em
+Oni śpiewali wraz z nim:
+[ref]
+@pattern chorus
+H7 Em
+Wyrwij murom zęby krat!
+H7 Em
+Zerwij kajdany, połam bat!
+Am Em
+A mury runą, runą, runą
+H7 Em
+I pogrzebią stary świat!
+[zwr]
+@repeat verse
+Wkrótce na pamięć znali pieśń
+I sama melodia bez słów
+Niosła ze sobą starą treść,
+Dreszcze na wskroś serc i głów.
+Śpiewali więc, klaskali w rytm,
+Jak wystrzał poklask ich brzmiał.
+I ciążył łańcuch, zwlekał świt…
+On wciąż śpiewał i grał:
+@end
+[^ref]
+[zwr]
+@repeat verse
+Aż zobaczyli ilu ich,
+Poczuli siłę i czas
+I z pieśnią, że już blisko świt
+Szli ulicami miast.
+Zwalali pomniki i rwali bruk:
+– Ten z nami! Ten przeciw nam!
+Kto sam, ten najgorszy wróg!
+A śpiewak także był sam…
+@end
+[ref]
+@repeat chorus
+Patrzył na równy tłumów marsz,
+Milczał, wsłuchany w kroków huk,
+A mury rosły, rosły, rosły,
+Łańcuch kołysał się u nóg.
+@end

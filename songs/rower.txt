@@ -1,0 +1,81 @@
+---
+title: Rower
+artist: Lech Janerka
+key: F
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+F
+Jadę na rowerze słuchaj do byle gdzie
+C
+Rower mam posłuchaj w taki różowy jazz
+Dm B F
+Może byś tak Damian wpadł popedałować
+F
+Ubierz się w obcisłe bo to warto mieć styl
+C
+I depniemy sobie ode wsi dode wsi
+Dm B F
+Może byś tak Damian wpadł popedałować
+[ref]
+@pattern chorus
+D# F
+Flaga na maszt
+D# F
+Irak jest nasz
+D# F
+A rower jest wielce OK
+D# B F
+Rower to jest świat
+[zwr]
+@repeat verse
+Dziki pies patoldy słuchaj nie gadaj że
+Też tam jest a potrafi się wściec
+Otóż rower nas ocala jak grom petroladę
+Zup terroru Damian chyba mamy już dość
+Deser się należy bo od wojny masz szok
+Może byś tak Damian wpadł popedałować
+@end
+[^ref]
+[ref]
+F F C Dm B F
+[zwr]
+Fm
+Ja jestem spoko kolarz
+Cm
+I mam na imię Trish
+Dm B
+A oto ludu wola
+C F
+Cool na maxa full i ekstra
+Fm
+Z powodu karambola
+Cm
+Obsunął mi się strój
+Dm B
+I nie wiem czemu wołam
+C F
+Cool na maxa full i ekstra
+C#6 C#
+Wo- łam...
+[zwr]
+@repeat verse
+Jadę na rowerze słuchaj do byle gdzie
+Rower mam posłuchaj w taki różowy jazz
+Może byś tak Damian wpadł popedałować
+Ubierz się w obcisłe bo to warto mieć styl
+I depniemy sobie ode wsi dode wsi
+Może byś tak Damian wpadł popedałować
+@end
+[ref]
+@repeat chorus
+Flaga na maszt
+Rower jest nasz
+A rower jest wielce OK
+Rower to jest świat
+@end
+D# B F
+Rower to jest świat
+D# B F
+Rower to jest świat

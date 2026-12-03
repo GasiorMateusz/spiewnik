@@ -1,0 +1,61 @@
+---
+title: Piosenka regałowa (Ananas)
+artist: Z dna szuflady
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G C9
+Bywa że czasem spadnie ciśnienie
+G C9
+Albo na giełdzie indeks WIG
+G C9
+A na nas dzisiaj spadł ananas
+G C9
+Nie spodziewał się go chyba nikt
+[ref]
+D C
+A na nas
+D C
+Ananas dzisiaj spadł
+[zwr]
+@repeat verse
+Gdy gwiazda spada pomyśł życzenie
+O tym prawidle wie każdy kiep
+Ale co zrobisz gdy ananasem
+Niespodziewanie dostaniesz w łeb
+@end
+[^ref]
+[zwr]
+@repeat verse
+Gdyby to chociaż była kapusta
+To niezły bigos można by rzec
+Ale co zrobisz kiedy ananas
+Niespodziewanie leci na łeb
+@end
+[^ref]
+[zwr]
+@repeat verse
+Nie wie mecenas i sąsiad nie wie
+I selekcjoner kopanej też nie
+No bo co robić, no bo co robić
+Kiedy ananas z głową przywita się
+@end
+[^ref]
+[zwr]
+@repeat verse
+Nie uczą o tym w żadnych szkołach
+Na uniwerku chyba też nie
+No więc co robić, no więc co robić
+Kiedy ananas z głową przywita się
+@end
+[^ref]
+[zwr]
+@repeat verse
+Odpowiedź na to pytanie jest prosta
+I chyba każdy taką tu da
+Gdy ananasem dostaniesz w głowę
+To krzyczysz głośno: Ożesz, ała
+@end
+[^ref]

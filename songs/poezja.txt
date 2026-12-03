@@ -1,0 +1,22 @@
+---
+title: Poezja
+artist: sł. Władysław Broniewski, muz. Na Bani
+key: "C#m"
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+C#m G#m
+Ty przychodzisz jak noc majowa,
+A H
+Biała noc, uśpiona w jaśminie,
+@end
+I jaśminem pachną twoje słowa,
+I księżycem sen srebrny płynie,
+[zwr]
+@repeat verse
+Płyniesz cicha przez noce bezsenne
+Cichą nocą tak liście szeleszczą
+@end
+Szepczesz sny, szepczesz słowa tajemne,
+W słowach cichych skąpana jak w deszczu

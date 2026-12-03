@@ -1,0 +1,48 @@
+---
+title: Jedyne co mam
+artist: Czerwony Tulipan
+key: Am
+tags: [Polski rock]
+---
+[ref]
+Am Em Am Em
+Jedyne co mam to złudzenia
+Am G Am Em
+Że mogę mieć własne pragnienia
+Dm
+Jedyne co mam to złudzenia
+Am G Am Em Am Em
+Że mogę je mieć
+[zwr]
+@pattern verse
+Am Em Am Em
+Miałam siebie na własność
+Am Em Am Em
+Ktoś zabrał mi prywatność
+Dm Am
+Co mam zrobić bez siebie jak żyć
+G Am Em Am Em
+Bez siebie jak żyć
+[zwr]
+@repeat verse
+Miałam słowa własne
+Ktoś stwierdził że zbyt ciasne
+Co mam zrobić bez słów jak żyć
+Bez słów jak żyć
+@end
+[^ref]
+[zwr]
+@repeat verse
+Miałam serce dla wszystkich
+Ktoś klucz do niego obmyślił
+Co mam zrobić bez serca jak żyć
+Bez serca jak żyć
+@end
+[zwr]
+@repeat verse
+Miałam myśli spokojne
+Lecz ktoś wywołał w nich wojnę
+Co mam zrobić teraz jak żyć
+Jak teraz żyć
+@end
+[^ref]

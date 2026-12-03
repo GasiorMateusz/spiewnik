@@ -1,0 +1,55 @@
+---
+title: Na do widzenia
+artist: Robert Kasprzycki
+key: Hm
+tags: [Robert Kasprzycki]
+---
+[zwr]
+@pattern verse
+Hm G D A
+Już nie wyjdziemy z tego ogrodu
+Hm G D A
+Klamka zapadła w głęboki sen
+Hm G D A
+Nic już nie widzę z wysokich schodów
+Hm G D C
+Schodzi do ciebie niebieski cień
+[zwr]
+Hm G D A
+Nigdy nie mogłem sobie przypomnieć
+Hm G D A
+Tego co jeszcze nie stało się
+Hm G D A
+Tego co we mnie zostanie po mnie
+Hm G D A
+Zanim powieki przysypie śnieg
+[ref]
+@pattern chorus
+G D A Hm
+Nie zabieraj mi na do widzenia
+G D A Hm
+Tamtych kilku chwil nie zamieniaj
+[zwr]
+@repeat verse
+Jeśli naprawdę kiedyś nadejdziesz
+Panie obłoków ptaków i szkła
+Zabierz mi wszystko co tylko zechcesz
+Zabierz mi wszystko niewiele mam
+@end
+[^ref]
+[zwr]
+@repeat verse
+Ten który pierwszy rzucił kamieniem
+Nie był bez winy pamiętam smak
+Kolor ucieczki przed własnym cieniem
+Pamiętam teraz czego mi brak
+@end
+[ref]
+@repeat chorus
+Więc nie zabieraj mi na do widzenia
+Tamtych kilku chwil nie zamieniaj
+@end
+G D A Hm
+Może będę mógł z nich zbudować
+G D A Hm
+Całkiem inny świat inne słowa

@@ -1,0 +1,51 @@
+---
+title: Matura 2001
+artist: Farben Lehre
+key: Hm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Hm F#m
+Moja dziewczyna ma dzisiaj maturę
+Hm F#m
+Nie ma czasu dla mnie w ogóle
+Hm F#m
+Nie śpi po nocach, strasznie się boi
+Hm F#m
+Szkoda mi dziewczyny mojej
+[ref]
+D A Hm
+Hura hura, dzisiaj matura
+D A Hm
+Marynara i fryzura, matura
+D A Hm
+Hura hura Broniewski, Stachura
+D A Hm
+Marynara i fryzura, matura
+[zwr]
+@repeat verse
+Mój kolega ma dzisiaj maturę
+Nie ma czasu na piwo w ogóle
+Puchną oczy, w gardle suszy
+Szkoda mi tak młodej duszy
+@end
+[^ref]
+[zwr]
+@repeat verse
+Nie matura, a chęć szczera
+Zrobi z Ciebie oficera
+Warto byś o tym pamiętał
+Gdybyś w razie nie zdał
+@end
+[^ref]
+[zwr]
+Hm F#m
+Warto byś o tym pamiętał
+Hm F#m
+Gdybyś w razie nie zdał
+Hm F#m
+Warto byś o tym pamiętała
+Hm
+Widząc GENERAŁA
+[^ref]

@@ -1,0 +1,66 @@
+---
+title: Autoportret Witkacego
+artist: Jacek Kaczmarski, Przemysław Gintrowski
+key: G
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+G D6
+Patrzę na świat z nawyku
+G D6
+Więc to nie od narkotyków
+Am Em G D6
+Mam czerwone oczy doświadczalnych królików
+G D6
+Wstałem właśnie od stołu
+G D6
+Więc to nie z mozołu
+Am Em G D6
+Mam zaciśnięte wargi zgłodniałych Mongołów
+[zwr]
+@repeat verse
+Słucham nie słów lecz dźwięków
+Więc nie z myśli fermentu
+Mam odstające uszy naiwnych konfidentów
+Wszędzie węszę bandytów
+Więc nie dla kolorytu
+Mam typowy cień nosa skrzywdzonych Semitów
+@end
+[ref]
+Dm Am
+Widzę kształt rzeczy w ich sensie istotnym
+Dm Am
+I to mnie czyni wielkim oraz jednokrotnym
+Em Am H7
+W odróżnieniu od was, którzy Państwo wybaczą,
+Em H7
+Jesteście wierszem idioty odbitym na powielaczu
+[zwr]
+@repeat verse
+Dosyć sztywną mam szyję
+I dlatego wciąż żyję
+Że polityka dla mnie to w krysztale pomyje
+Umysł mam twardy jak łokcie
+Więc mnie za to nie kopcie
+Że rewolucja dla mnie to czerwone paznokcie
+@end
+[zwr]
+@repeat verse
+Wrażliwym jest jak membrana
+Zatem w wieczór i z rana
+Trzęsę się jak śledziona z węgorza wyrwana
+Zagłady świata się boję
+Więc dla poprawy nastroju
+Wrzeszczę jak dziecko w ciemnym zamknięte pokoju
+@end
+[ref]
+Dm Am
+Ja bardziej niż wy jeszcze krztuszę się i duszę
+Dm Am
+Ja częściej niż wy jeszcze żyć nie chcę a muszę
+Am G F Em
+Ale tknąć się nikomu nie dam i dlatego
+G F Em
+Gdy trzeba będzie sam odbiorę światu Witkacego
+Em Am H7

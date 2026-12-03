@@ -1,0 +1,49 @@
+---
+title: Tu trzeba krzyczeć
+artist: Pidżama Porno
+key: "G#m"
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+G#m F#
+Są w tym rzędzie same wampirzyce i alfonsy
+E G#m
+Same niemodne kiecki i oplute wąsy
+G#m F#
+Są w tym kraju gęby tylko by śpiewały amen
+E G#m
+Chwała najwyższemu, prowadź wodzu na parlament
+[ref]
+G#m F#
+Tu trzeba krzyczeć, trzeba się drzeć
+E G#m
+Tu trzeba krzyczeć, trzeba się drzeć
+G#m F#
+Tu trzeba krzyczeć, trzeba się drzeć
+E G#m
+Tu trzeba krzyczeć...
+[zwr]
+@repeat verse
+Ci co jeszcze nie powstali już się pokłócili
+Kto będzie najważniejszy przy stole na wigilii
+Sprawa ta jest prosta, przekaz oczywisty
+Świat nie umrze z przejedzenia, my umrzemy z nienawiści
+@end
+[^ref]
+[zwr]
+@repeat verse
+Żadnej zbrodni nie popełnił, a go utopili w grzechach
+Bomba nie wybuchła, a Hitler nie dojechał
+To tak jak na egzamin złe napisać ściągi
+Wodę w morzu solić, gwizdać na pociągi
+@end
+[^ref]
+[zwr]
+@repeat verse
+Na słabych i bezbronnych policyjne trąbią surmy
+Ten gnój to prokurator, musi mieć coś z kurwy
+Gdzie byłeś? Co zrobiłeś? Na więcej nie pozwolę
+Weź mnie teraz nie przepraszaj, teraz to ja Cię pierdolę
+@end
+[^ref]

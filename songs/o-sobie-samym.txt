@@ -1,0 +1,53 @@
+---
+title: O sobie samym
+artist: Robert Gawliński
+key: D
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+D E7
+Kiedy tak patrzysz na mnie i czuję twój lęk
+G D
+Taki sam jak mój przed nieznanym
+D E7
+Nie wiem co będzie z nami
+G D
+I niewiele wiem sam o sobie samym
+[zwr]
+@repeat verse
+Patrz tylu ludzi pobłądziło gdzieś
+Ich drogi rozeszły się i straciły sens
+Nie wiem co będzie z nami
+I niewiele wiem sam o sobie samym
+@end
+[ref]
+D G Hm A
+Uuu...
+[ref]
+@pattern chorus
+D G
+Lecz proszę cię teraz uwierz mi
+Hm A
+Nie ważne w życiu są przyszłe dni
+D G
+Ja wierzę że miłość zawsze trwa
+Hm A
+choćby zło miało najlepszy czas
+[zwr]
+D G
+Patrz tylu ludzi błądzi gdzieś
+Hm A
+Ich domy rozpadły się straciły sens
+D G
+Więc jeśli piękno żyje w nas
+Hm A
+To dajmy mu siłę i pozwólmy mu trwać
+[ref]
+@repeat chorus
+Ja wiem więc proszę uwierz mi
+Nie ważne w życiu są przyszłe dni
+I jeśli piękno żyje w nas
+To dajmy mu siłę i pozwólmy mu trwać
+@end
+[^ref]

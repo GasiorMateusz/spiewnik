@@ -1,0 +1,41 @@
+---
+title: Hera koka hasz LSD
+artist: Karolina Czarnecka
+key: D
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+D G
+Jimmy bardzo nieśmiałym chłopaczkiem był
+A D
+Który grzecznie do szkoły iść chciał
+D G
+Diler sprzedał za rogiem mu działki trzy
+A D
+Jedną gratis uczciwie mu dał
+[ref]
+D G
+Hera koka hasz LSD
+A D
+Ta zabawa po nocach się śni
+D G
+LSD hera koka i hasz
+A D
+Podziel się z kolegami czym masz
+[zwr]
+@repeat verse
+W szkole mądry dyrektor wpadł w słuszny gniew
+Czemu chcesz samolubie sam ćpać
+Cały towar niesprawiedliwości wbrew
+Wszystkim uczniom po równo masz dać
+@end
+[^ref]
+[zwr]
+@repeat verse
+To wspaniały był i oryginalny gest
+Odpór złu szkoła powinna dać
+Jimmy wraz z kolegami już w raju jest
+Wszyscy święci zaczęli z nim ćpać
+@end
+[^ref]

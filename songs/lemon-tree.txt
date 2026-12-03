@@ -1,0 +1,99 @@
+---
+title: Lemon Tree
+artist: "Fool's Garden"
+key: Em
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+Em Hm Em Hm Em Hm
+Am7 Hm Em
+[zwr]
+@pattern verse
+Em Hm
+I'm sittin' here in the boring room
+Em Hm
+It's just another rainy Sunday afternoon
+Em Hm
+I'm wastin' my time, I got nothin' to do
+Em Hm
+I'm hangin' around, I'm waitin' for you
+Am2 Hm7 Em
+But nothing ever happens - and I wonder
+[zwr]
+@repeat verse
+I'm drivin' around in my car
+I'm drivin' too fast, I'm drivin' too far
+I'd like to change my point of view
+I feel so lonely, I'm waitin' for you
+But nothing ever happens - and I wonder
+@end
+[ref]
+G D
+I wonder how, I wonder why
+Em Hm
+Yesterday, you told me 'bout the blue, blue sky
+Am7 D G D
+And all that I can see is just a yellow lemon tree
+G D
+I'm turnin' my head up and down
+Em Hm
+I'm turnin', turnin', turnin', turnin', turnin' around
+Am7 D D7
+And all that I can see is just another lemon tree
+[zwr]
+Em Hm
+Sing!
+Em Hm
+Am2 Hm7 Em
+[zwr]
+Em Hm
+I'm sittin' here, I missed the power
+Em Hm
+I'd like to go out, takin' a shower
+Em Hm
+But there's a heavy cloud inside my head
+Em Hm
+I feel so tired, put myself into bed
+Am Hm Em
+Well, nothing ever happens - and I wonder
+[zwr]
+H7 Em
+Isolation is not good for me
+D6 G Fm7
+Isolation, I don't want to sit on the lemon tree
+[zwr]
+Em Hm
+I'm steppin' around in the desert of joy
+Em Hm
+Maybe, anyhow, I'll get another toy
+Am Hm Em
+And everything will happen - and you wonder
+[^ref]
+[ref]
+G D
+I wonder how, I wonder why
+Em Hm
+Yesterday, you told me 'bout the blue, blue sky
+C D G D
+And all that I can see is just a yellow lemon tree
+G D
+I'm turnin' my head up and down
+Em Hm
+I'm turnin', turnin', turnin', turnin', turnin' around
+Am
+And all that I can see
+C A7
+And all that I can see
+C A7 D
+And all that I can see is just another lemon tree
+[ref]
+G D
+I wonder how, I wonder why
+Em Hm
+Yesterday, you told me 'bout the blue, blue sky
+Am7 D
+And all that I can see
+Am7 D
+And all that I can see
+Am7 D G
+And all that I can see is just another lemon tree

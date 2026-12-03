@@ -1,0 +1,43 @@
+---
+title: Rzeka
+artist: Wolna Grupa Bukowina
+key: E
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+@pattern verse
+E A2 E A2
+Wsłuchany w twą cichą piosenkę
+E A2 G#m G#m7
+Wyszedłem nad brzeg pierwszy raz
+A G#m7 C#m
+Wiedziałem już rzeko że kocham cię rzeko
+A G#m F#m7 H7
+Że odtąd pójdę z tobą
+[ref]
+E A E A
+O dobra rzeko
+E G#m C#m E7
+o mądra wodo
+A G#m C#m
+Wiedziałaś gdzie stopy znużone prowadzić
+A G#m F#m7 H7
+Gdy sił już było brak
+E A2 E A2 E A2 E A
+Brak
+[zwr]
+@repeat verse
+Wieże miast łuny świateł
+Ich oczy zszarzałe nie raz
+Witały mnie pustką żegnały milczeniem
+Gdym stał się twoim nurtem
+@end
+[^ref]
+[zwr]
+@repeat verse
+Po dziś dzień z tobą rzeko
+Gdzież począł gdzie kres dał ci Bóg
+Ach życia mi braknie by szlak twój przemierzyć
+By poznać twą melodię
+@end
+[^ref]

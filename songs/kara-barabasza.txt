@@ -1,0 +1,72 @@
+---
+title: Kara Barabasza
+artist: Jacek Kaczmarski
+key: Am
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+Am B
+W karczmie z widokiem na Golgotę
+B Am
+Możesz się dzisiaj napić z łotrem
+Am B
+Leje się wino krwawe, złote,
+B Am
+Stoły i pyski świecą mokre.
+E7 Am
+Ten ścisk to zysk dla gospodarza,
+E7 Am
+Wieść się po mieście szerzy chyża,
+B E7
+Że można ujrzeć tu zbrodniarza,
+B E7
+Co właśnie wyłgał się od krzyża.
+[ref]
+@pattern chorus
+Am G
+Żyjemy! Dobra nasza!
+B Am
+Co z życia chcesz - za życia bierz!
+Am G
+Pijmy za Barabasza!
+B E7 Am
+Barabasz pije też!
+[zwr]
+@pattern verse
+Am B B Am
+Pije lecz mowy nie odzyskał, jeszcze nie pojął że ocalał
+Am B B Am
+Dłoń która kubek wina ściska, jakby ściskała łeb bratnala
+E7 Am E7 Am
+Stopy pod stołem plącze w tańcu szaleńca co o drogę pyta
+B E7 B E7
+Każda z nich stopą jest skazańca a wolna żywa nieprzebita
+[^ref]
+[zwr]
+@repeat verse
+Piją mieszczanie i żebracy, żołdacy odstawili włócznie
+I piją też po ciężkiej pracy, bawi się całe miasto hucznie
+Namiestnik dał dowody łaski, bez łaski czymże byłby żywot
+Toasty śpiewy i oklaski, jest na tym świecie sprawiedliwość
+@end
+[^ref]
+[zwr]
+@repeat verse
+Ryknął Barabasz śmiechem wreszcie, ręce szeroko rozkrzyżował
+I poszła nowa wieść po mieście, żyje żartuje bestia zdrowa
+Słychać w pałacu co się święci, próżno się Piłat usnąć stara
+Bezładnie tańczą mu w pamięci, słowa - polityka tłum i wiara
+@end
+[^ref]
+[zwr]
+Am B B Am
+W karczmie z widokiem na Golgotę, blask świtu po skorupach skacze
+Am B B Am
+Gospodarz przegnał precz hołotę i liczy zysk, Barabasz płacze
+[ref]
+@repeat chorus
+Żyjemy! Dobra nasza!
+Co z życia chcesz - za życia bierz!
+Pijmy za Barabasza!
+Barabasz człowiek też
+@end

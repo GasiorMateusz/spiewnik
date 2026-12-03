@@ -1,0 +1,40 @@
+---
+title: Sen o Victorii
+artist: Dżem
+key: C
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+C Em F
+Dzisiaj miałem piękny sen,
+C Em F
+naprawdę piękny sen.
+C Em F
+Wolności moja, śniłem że
+Dm F C
+wziąłem z Tobą ślub.
+[zwr]
+@repeat verse
+Słońce nas błogosławiło
+i Księżyc też tam był.
+Wszystkie gwiazdy nieba... nieba,
+wszystkie gwiazdy pod.
+@end
+[ref]
+C Em F
+O Victorio, moja Victorio
+C Em F
+Dlaczego mam Cię tylko w snach?
+C Em F
+Wolności moja Ty Victorio
+Dm F C
+Opanuj w końcu cały świat
+[zwr]
+@repeat verse
+Och, gdyby tak wszyscy ludzie,
+mogli przeżyc w życiu taki jeden dzień,
+Gdy wolność, wszystkich ludzi zbudzi, No
+i powie: "Idźcie tańczyć, to nie sen"
+@end
+[^ref]

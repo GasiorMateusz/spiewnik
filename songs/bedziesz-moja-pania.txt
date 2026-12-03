@@ -1,0 +1,44 @@
+---
+title: Będziesz moją Panią
+artist: Marek Grechuta
+key: C
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C G C G C G C G
+Będziesz zbierać kwiaty, będziesz się uśmiechać
+C G C G C G C C7
+Będziesz liczyć gwiazdy, będziesz na mnie czekać
+Fm Cm Fm G Cm C7
+I Ty, właśnie Ty, będziesz moją damą
+Fm Cm Fm G Cm
+I Ty, tylko Ty, będziesz moją panią
+[ref]
+@pattern chorus
+G# D#
+Będą Ci grały skrzypce lipowe
+Fm Cm
+Będą śpiewały jarzębinowe
+Gm D# Fm G
+Drzewa, liście, ptaki wszystkie
+[zwr]
+@repeat verse
+Będę z Tobą tańczyć, bajki opowiadać
+Słońce z pomarańczy w Twoje dłonie składać
+I Ty, właśnie Ty, będziesz moją damą
+I Ty, tylko Ty, będziesz moją panią
+@end
+[ref]
+@repeat chorus
+Będą Ci grały nocą sierpniową
+Wiatry strojone barwą słońca
+Będą śpiewały, śpiewały bez końca
+@end
+[zwr]
+@repeat verse
+Będziesz miała imię jak wiosenna róża
+Będziesz miała miłość jak jesienna burza
+I Ty, właśnie Ty, będziesz moją damą
+I Ty, tylko Ty, będziesz moją panią
+@end

@@ -1,0 +1,80 @@
+---
+title: Do kołyski
+artist: Dżem
+key: Hm
+tags: [Polski rock]
+---
+[zwr]
+Hm Hm\A
+Żyj z całych sił
+Hm\G Hm\Fis
+I uśmiechaj się do ludzi
+Em A Hm
+Bo nie jesteś sam
+Hm Hm\A
+Śpij, nocą śnij
+Hm\G Hm\Fis
+Niech zły sen Cię nigdy więcej nie obudzi
+Em A Hm
+Teraz śpij
+[zwr]
+@pattern verse
+Hm Hm\A
+Niech dobry Bóg
+Hm\G Hm\Fis
+Zawsze cię za rękę trzyma
+Em A Hm
+Kiedy ciemny wiatr
+Hm Hm\A
+Porywa spokój
+Hm\G Hm\Fis
+Siejąc smutek i zwątpienie
+Em A D
+Pamiętaj, że
+[ref]
+Em A Hm
+Jak na deszczu łza
+Em A G
+Cały ten świat nie znaczy nic a nic…
+Em A Hm
+Chwila, która trwa
+Em A
+Może być najlepszą z Twoich chwil…
+[zwr]
+@repeat verse
+Idź własną drogą
+Bo w tym cały sens istnienia
+Żeby umieć żyć
+Bez znieczulenia
+Bez niepotrzebnych niespełnienia
+Myśli złych
+@end
+[ref]
+@pattern chorus
+Em A Hm
+Jak na deszczu łza
+Em A G
+Cały ten świat nie znaczy nic a nic...
+Em A Hm
+Chwila, która trwa
+Em A G
+Może być najlepszą z Twoich chwil...
+Em A
+Najlepszą z Twoich chwil
+[zwr]
+@repeat verse
+Niech dobry Bóg
+Zawsze cię za rękę trzyma
+Kiedy ciemny wiatr
+Porywa spokój
+Siejąc smutek i zwątpienie
+Pamiętaj
+@end
+[ref]
+@repeat chorus
+Jak na deszczu łza
+Cały ten świat nie znaczy nic a nic...
+Chwila, która trwa
+Może być najlepszą z Twoich chwil...
+Najlepszą z Twoich chwil
+@end

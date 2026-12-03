@@ -1,0 +1,55 @@
+---
+title: Kora
+artist: Harlem
+key: A
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+A E
+Rozmawiałem z korą drzewa, ona drzewo dobrze zna
+D A
+Powiedziała cicho : "Dotknij ręką nieba".
+A E
+Wyciągnąłem w górę ręce, niebo dało ciepły deszcz,
+D A
+Zwariowałem, jakby deszczu było trzeba.
+[ref]
+F#m D
+[zwr]
+@repeat verse
+Zapytałem kiedyś wróżkę, czy mi nie zabraknie sił,
+"Nie zabraknie, tylko dotknij ręką nieba".
+Rozrzuciła karty wkoło, ja wybrałem jedną z nich.
+Skąd wiedziałem, że tej jednej tylko trzeba?
+@end
+[ref]
+A E F#m7 D
+Prowadzi mnie od lat niewidzialna siła,
+A E D
+Która nadaje życiu sens i każe trwać
+A E F#m7 D
+Niewiele mam, tak mało, a przecież tyle
+A E D
+Dlatego wiem, co chciał powiedzieć wiatr
+[zwr]
+@repeat verse
+Policzyłem kiedyś wszystko, co mi dało dobry znak,
+Pod stopami jeszcze mocniej czułem ziemię.
+Wyciągnąłem w górę ręce, padał boski, dobry deszcz,
+Już wiedziałem, nigdy więcej się nie zmienię.
+@end
+[^ref]
+[ref]
+F#m7 D
+Każdy rok i każdy dzień ma jakiś sens.
+F#m7 D
+Każdy śmiech i cichy płacz nie dziwią mnie.
+F#m7 D
+Rzeki szum, kamienia szept rozumiem już
+A E D
+Bez słów, bez żadnych zbędnych słów.
+[^ref]
+[zwr]
+A E F#m D A E D
+(Outro)

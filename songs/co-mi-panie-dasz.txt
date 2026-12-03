@@ -1,0 +1,37 @@
+---
+title: Co mi Panie dasz
+artist: Bajm
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em D
+Karuzela gna, w głośnikach wciąż muzyka gra
+C Am H7
+Czuję jak w jej takt kołyszę się cała
+Em D
+I raz, i dwa, i trzy, i górę serca, wielki cis.
+C Am H7
+Czujność trochę mdli jak szarlotka z rana
+[ref]
+Em D
+Co mi Panie dasz w ten niepewny czas
+C
+Jakie słowa ukołyszą moją duszę, moją przyszłość
+Am H7
+Na tę resztę lat
+Em D
+Kilka starych szmat bym na tyłku siadł
+C
+I czy warto czy nie warto mocną wódę leję w gardło
+Am H7
+By ukoić żal
+[zwr]
+@repeat verse
+Co tam nagi brzuch i w górę połatany ciuch
+Czuję ten wiatru pęd, że głowa odapada.
+I raz, i dwa, i trzy, i wcale nie jest zimno mi
+W górę pluć, gumę żuć - tu wszystko wypada
+@end
+[^ref]

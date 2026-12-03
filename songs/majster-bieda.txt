@@ -1,0 +1,63 @@
+---
+title: Majster Bieda
+artist: Wolna Grupa Bukowina
+key: D
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+D G F#m Em A D
+[zwr]
+@pattern verse
+D G
+Skąd przychodził kto go znał
+D G A
+Kto mu rękę podał kiedy
+D A
+Nad rowem siadał wyjmował chleb
+F#m Hm
+Serem przekładał i dzielił się z psem
+A G F#m Em
+Tyle wszystkiego co z sobą miał
+A D G F#m Em A D
+Majster Bieda
+[zwr]
+@repeat verse
+Czapkę z głowy ściągał gdy
+Wiatr gałęzie chylił drzewom
+Śmiał się do słońca i śpiewał do gwiazd
+Drogę bez końca co przed nim szła
+Znał jak pięć palców jak szeląg zły
+Majster Bieda
+@end
+[zwr]
+@repeat verse
+Nikt nie pytał skąd się wziął
+Gdy do ognia się przysiadał
+Wtulał się w krąg ciepła jak w kożuch
+Znużony drogą wędrowiec boży
+Zasypiał długo gapiąc się w noc
+Majster Bieda
+@end
+[zwr]
+D G
+Aż nastąpił taki rok
+D D7 G A
+Smutny rok tak widać trzeba
+D A
+Nie przyszedł Bieda zieloną wiosną
+F#m Hm
+Miejsce gdzie siadał zielskiem zarosło
+A G
+I choć niejeden wytężał wzrok
+A G
+Choć lato pustym gościńcem przeszło
+A G
+Z rudymi liśćmi jesieni schedą
+A G
+Wiatrem niesiony popłynął w przeszłość
+A G
+Wiatrem niesiony popłynął w przeszłość
+A G A
+Wiatrem niesiony popłynął w przeszłość
+D G F#m Em A D
+Majster Bieda

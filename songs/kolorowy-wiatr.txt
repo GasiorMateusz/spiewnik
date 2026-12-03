@@ -1,0 +1,76 @@
+---
+title: Kolorowy wiatr
+artist: Edyta Górniak
+key: C
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C Am
+Na lądzie, gdy rozglądasz się lądując,
+C Em
+Chcesz wszystko mieć na własność, nawet głaz.
+Am F
+A ja wiem, że ten głaz ma także duszę,
+Dm G Am
+Imię ma i zaklęty w sobie czas.
+[zwr]
+C Am
+Ty myślisz, że są ludźmi tylko ludzie
+C Em
+Których ludźmi nazywać chce twój świat
+Am F
+Lecz jeśli pójdziesz tropem moich braci
+Dm G C
+Dowiesz się największych prawd, najświętszych prawd
+[ref]
+@pattern chorus
+Am Em F
+Czy wiesz czemu wilk tak wyje
+Am Em
+W księżycową noc
+F G Am
+I czemu ryś tak zęby szczerzy rad?
+F G
+Czy powtórzysz tę melodie co z gór płyną
+F C
+Barwy, które kolorowy niesie wiatr
+@end
+Barwy, które kolorowy niesie wiatr?
+[zwr]
+@repeat verse
+Pobiegnij za mną leśnych duktów szlakiem,
+Spróbujmy jagód w pełne słońca dni.
+Zanurzmy się w tych skarbach niezmierzonych
+I choć raz o ich cenach nie mów mi.
+@end
+[zwr]
+C Am
+Ulewa jest mą siostrą, strumień bratem,
+C Em
+A każde z żywych stworzeń to mój druh.
+Am F
+Jesteśmy połączonym z sobą światem,
+Dm G C
+A natura ten krąg życia wprawia w ruch.
+[ref]
+C F Em Am
+Do chmur każde drzewo się pnie
+D G
+- Skąd to wiedzieć masz, skoro ścinasz je?
+[ref]
+@repeat chorus
+To nie tobie ptak się zwierza
+W księżycową noc,
+Lecz ludziom wszelkich ras i wszelkich wiar.
+Więc zanućmy tę melodię, co z gór płynie -
+Barwy, które kolorowy niesie wiatr.
+@end
+[zwr]
+F G
+Możesz zdobyć świat,
+C Em Am
+Lecz to będzie tylko świat,
+F
+Tylko świat -
+Nie barwy, które niesie wiatr

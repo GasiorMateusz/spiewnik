@@ -1,0 +1,45 @@
+---
+title: Mewy
+artist: Andrzej Korycki
+key: Em
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Em C
+Mewy białe mewy
+D Em
+Wiatrem rzeźbione z pian
+Em C
+Skrzydlate białe muzy
+D Em
+Okrętów odchodzących w dal
+Em C
+Kto wam szybować każe
+D Em
+Za horyzontu kres
+Em C
+W bezmierne oceany
+Hm Em
+Przez sztormów święty gniew
+[ref]
+C D Em
+Żeglarzom wracającym z morza
+C D Em
+Na pamięć przywodzicie dom
+C D Em
+Rozbitkom wasze skrzydła niosą
+C Hm Em
+Nadzieję na zbawienny ląd
+[zwr]
+@repeat verse
+Ptaki zapamiętane
+Jeszcze z dziecinnych lat
+Drapieżnie spadające
+Ze skał na szary Skagerrak
+Wiatr w grzywy czesał morze
+Po falach skacząc lekko biegł
+Pamiętam tamte mewy
+Przestworzy słonych zew
+@end
+[^ref]

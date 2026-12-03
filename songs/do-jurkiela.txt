@@ -1,0 +1,33 @@
+---
+title: Do Jurkiela
+artist: Potok Słów
+key: G
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+G C D Em
+W Starym Porcie śpiewasz do mnie ,,od Beskidu wiosna idzie''
+C D G
+A niech przyjdzie, chociaż szczerze Ci się przyznam
+G C D Em
+Boje się Zielonej Pani, co otwiera wszystkie drogi
+C D G
+Każda z nich co nie przebyta, jest jak blizna
+[ref]
+G C D Em
+Przecież tyle możliwości, sytuacji, alternatyw
+C D G
+Nieprzespanych nocy i butelek wina
+G C D Em
+Tyle śmiechu, tyle ognisk, wschodów i zachodów słońca
+C D G
+Przecież tyle piękna w życiu nas omija
+[zwr]
+@repeat verse
+Znasz na pewną tą pokusę, rzucić wszystko i gdzieś uciec
+W górach jest zupełnie inny życia klimat,
+Lecz za słaby na to jestem, i dopóki będę taki
+Póty proszę, niech zalega dalej zima...
+@end
+[^ref]

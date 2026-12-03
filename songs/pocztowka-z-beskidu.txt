@@ -1,0 +1,45 @@
+---
+title: Pocztówka z Beskidu
+artist: Wołosatki
+key: G
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+G D
+Po Beskidzie błądzi jesień
+Em Hm
+Wypłakuje deszczu łzy
+C G
+Na zgarbionych plecach niesie
+Am7 D
+Worek siwej mgły
+G D
+Pastelowe cienie kładzie
+Em Hm
+Zdobiąc rozczochrany las
+C G
+Nocą rwie w brzemiennym sadzie
+Am7 D G(G7
+Grona słodkich gwiazd złotych gwiazd
+[ref]
+C D G C
+Jesienią góry są najszczersze
+G D G G7
+Żurawim kluczem otwierają drzwi
+C D Em C
+Jesienią smutne piszę wiersze
+G D G
+Smutne piosenki śpiewam ci
+[zwr]
+@repeat verse
+Po Beskidzie błądzą ludzie
+Karę konie w chmurach rżą
+Święci pańscy zamiast w niebie
+Po kapliczkach śpią
+Kowal w kuźni klepie biedę
+Czarci wydeptują trakt
+W pustej cerkwi co niedzielę
+Rzewnie śpiewa wiatr pobożny wiatr
+@end
+[^ref]

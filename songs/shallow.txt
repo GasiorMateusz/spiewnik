@@ -1,0 +1,76 @@
+---
+title: Shallow
+artist: Bradley Cooper, Lady Gaga
+key: Em
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Em D G
+Tell me something, girl
+C G D
+Are you happy in this modern world?
+Em D G
+Or do you need more?
+C G D
+Is there somethin' else you're searching for?
+[ref]
+@pattern chorus
+Em D G
+I'm falling
+C G D
+In all the good times I find myself
+Em D G
+Longin' for change
+C G D
+And in the bad times I fear myself
+[zwr]
+@repeat verse
+Tell me something, boy
+Aren't you tired tryin' to fill that void?
+Or do you need more?
+Ain't it hard keeping it so hardcore?
+@end
+[ref]
+@repeat chorus
+I'm falling
+In all the good times I find myself
+Longing for a change
+And in the bad times I fear myself
+@end
+[zwr]
+Am D
+I'm off the deep end, watch as I dive in
+G D Em
+I'll never meet the ground
+Am D
+Crash through the surface, where they can't hurt us
+G D Em
+We're far from the shallow now
+[ref]
+Am D
+In the sha-ha, sha-hallow
+G D Em
+In the sha-ha, sha-la-la-la-low
+Am D
+In the sha-ha, sha-hallow
+G D Em
+We're far from the shallow now
+[zwr]
+Am D
+I'm off the deep end, watch as I dive in
+G D Em
+I'll never meet the ground
+Am D
+Crash through the surface, where they can't hurt us
+G D Em
+We're far from the shallow now
+[ref]
+Am D
+In the sha-ha, shallow
+G D Em
+In the sha-ha, sha-la-la-la-low
+Am D
+In the sha-ha, shallow
+G D Em
+We're far from the shallow now

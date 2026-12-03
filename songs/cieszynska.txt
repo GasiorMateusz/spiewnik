@@ -1,0 +1,75 @@
+---
+title: Cieszyńska
+artist: sł. i muz. Jaromir Nohavica, tłum. Artur Andrus
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am Dm Fmaj7
+Gdybym się urodził przed stu laty
+FE Am AmdFmaj7 FEa
+W moim grodzie
+Am Dm Fmaj7
+U Lariszów dla mej lubej rwałbym kwiaty
+FE Am AmdFmaj7 FEa
+W ich ogrodzie.
+C Dm
+Moja żona byłaby starsza córką szewca
+F C
+Kamińskiego, co wcześniej we Lwowie mieszkał.
+C Dm
+Kochałbym ją i pieścił
+FE Am AmdFmaj7 FEa
+chyba lat dwieście.
+[ref]
+@pattern chorus
+Am Dm Fmaj7
+Mieszkalibyśmy na Sachsenbergu,
+FE Am AmdFmaj7 FEa
+W kamienicy Żyda Kohna,
+Am Dm Fmaj7
+Najpiękniejszą z wszystkich cieszyńską perłą
+FE Am AmdFmaj7 FEa
+Byłaby ona.
+C Dm
+Mówiąc - mieszałaby czeski i polski,
+F C
+szprechałaby czasem, a śmiech by miała boski.
+C Dm
+Raz na sto lat cud by się dokonał,
+FE Am AmdFmaj7 FEa
+cud się dokonał.
+[zwr]
+@repeat verse
+Gdybym sto lat temu się narodził
+Byłby ze mnie introligator
+U Prochazki bym robił po dwanaście godzin
+I siedem złotych brał za to
+Miałbym śliczną żonę i już trzecie dziecię,
+W zdrowiu żył przez trzydzieści lat na tym świecie
+I całe długie życie przed sobą,
+Całe piękne dwudzieste stulecie
+@end
+[ref]
+@repeat chorus
+Gdybym się urodził przed stu laty
+I z tobą spotkał
+U Lariszów w ich ogrodzie rwałbym kwiaty
+Dla ciebie, słodka.
+Tramwaj by jeździł pod górę za rzekę,
+Słońce by wznosiło szlabanu powiekę
+A z okien snułby się zapach
+Świątecznych potraw.
+@end
+[zwr]
+@repeat verse
+Wiatr wieczorami niósłby po mieście
+Pieśni grane w dawnych wiekach.
+Byłoby lato tysiąc dziewięćset dziesięć,
+Za domem by szumiała rzeka.
+Widzę tam dzisiaj nas - idących brzegiem,
+Mnie, żonę, dzieci pod cieszyńskim niebem.
+Może i dobrze, że człowiek nie wie,
+Co go czeka.
+@end

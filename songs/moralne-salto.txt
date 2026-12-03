@@ -1,0 +1,78 @@
+---
+title: Moralne salto
+artist: Strachy na lachy
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em Hm7 Em Hm7 Em
+Z krucyfiksu co noc patrzy się na nią
+Em Hm7 C Hm7 Em
+Kiedy składa na pół sukienkę tanią
+Em Hm7 Em Hm7 Em
+Nie powie nic kiedy znów włoży ją rano
+Em Hm7 C Hm7 Em
+Wszystko już o niej wie tani stróż anioł
+[zwr]
+@repeat verse
+Drugi rok stoi tam za firanką
+Nie wybaczy mu że on poszedł z tamtą
+Wylało się na stół moralne salto
+Smutna historia ta z dominantą
+@end
+[ref]
+G D Em
+Snów dziwnych jej pięć
+Em C Hm7 Em
+Jak palców jest pięć u dłoni każdej
+G D Em
+Ściera swój uśmiech ze starych zdjęć
+Em C
+Jego uśmiechu część
+Hm7 Em
+Głodne oczy nakarmi
+G D Em
+Dobrze wie już że my
+Em C
+Się nie dzieli przez trzy
+Hm7 Em
+Z młodszymi koleżankami
+G D Em
+Jeśli już ktoś dziś puka w jej drzwi
+Em C Hm7 Em
+To z całych sił tylko przeciąg
+G D Em
+Przeciąg trzaska złudzeniami
+Em C Hm7 Em
+Przeciąg trzaska złudzeniami
+[zwr]
+@repeat verse
+Mocniej wtuli się w koc w czarnej godzinie
+Nie policzy tych łez zostały w kinie
+Pożegna ją dym ze świec popiół w kominie
+Z krzyża zszedł dziś w tę noc nie będzie przy niej
+@end
+[ref]
+G D Em
+Ona coraz śmielszą ma chęć
+Em C Hm7 Em
+W kuchni palnik z gazem
+G D Em
+Sama sobie wydaje się tłem
+Em C Hm7 Em
+i życie jej puszcza się płazem
+G D Em
+Ona przeklina ten dzień
+Em C Hm7 Em
+I siebie przed ołtarzem
+G D Em
+Nie pytaj mnie skąd o tym wiem
+Em C Hm7 Em
+Opowiem ci o tym innym razem...
+[^ref]
+[zwr]
+G D Em
+Nie fajnie jej z tym
+G D Em
+nie pytaj czy jej fajnie

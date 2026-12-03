@@ -1,0 +1,58 @@
+---
+title: Czarny blues o czwartej nad ranem
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: A
+tags: [Stare Dobre Małżeństwo]
+---
+[ref]
+A C#m
+Czwarta nad ranem – może sen przyjdzie,
+D A
+Może mnie odwiedzisz.
+E F#m
+Czwarta nad ranem – może sen przyjdzie,
+D E A
+Może mnie odwiedzisz.
+[zwr]
+@pattern verse
+A E
+Czemu cię nie ma na odległość ręki,
+F#m C#m
+Czemu mówimy do siebie listami?
+D A
+Gdy ci to śpiewam u mnie pełnia lata,
+D E
+Gdy to usłyszysz będzie środek zimy.
+[zwr]
+@repeat verse
+Czemu się budzę o czwartej nad ranem
+I włosy twoje próbuję ugłaskać,
+Lecz nigdzie nie ma twoich włosów,
+Jest tylko blada nocna lampka
+@end
+F#m
+Łysa śpiewaczka.
+[zwr]
+@repeat verse
+Śpiewamy bluesa bo czwarta nad ranem.
+Tak cicho, żeby nie zbudzić sąsiadów.
+Czajnik z gwizdkiem świruje na gazie,
+Myślałby kto, że rodem z Manhattanu
+@end
+[^ref]
+[zwr]
+@repeat verse
+Herbata czarna myśli rozjaśnia,
+A list twój sam się czyta,
+Że można go śpiewać – za oknem mruczą bluesa
+Topole z Krupniczej.
+@end
+[zwr]
+@repeat verse
+I jeszcze strażak wszedł na solo
+Ten, z Mariackiej Wieży.
+Jego trąbka jak księżyc biegnie nad topolą,
+Nigdzie się jej nie spieszy.
+@end
+[ref]
+Już piąta…

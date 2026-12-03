@@ -1,0 +1,70 @@
+---
+title: "Livin' La Vida Loca"
+artist: Ricky Martin
+key: Dm
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Dm C Dm
+She's into superstitions
+Dm C Dm
+Black cats and voodoo dolls
+Dm C Dm
+I feel a premonition
+Dm C Dm
+That girl's gonna make me fall
+[zwr]
+@repeat verse
+She's into new sensations
+New kicks in the candlelight
+She's got a new addiction
+For every day and night
+@end
+[zwr]
+Gm Am
+She'll make you take your clothes off and go dancing in the rain
+B C
+She'll make you live her crazy life, but she'll take away your pain
+A7
+Like a bullet to your brain
+Come on!
+[ref]
+Dm C Dm
+Upside, inside out, she's livin' la vida loca
+Dm C Dm
+She'll push and pull you down, livin' la vida loca
+Dm C Dm
+Her lips are devil red and her skin's the color mocha
+Dm C Dm
+She will wear you out livin' la vida loca
+Dm C Dm
+Come on! Livin' la vida loca
+Dm C Dm
+Come on! She's livin' la vida loca
+[zwr]
+@repeat verse
+Woke up in New York City
+In a funky cheap hotel
+She took my heart, and she took my money
+She must've slipped me a sleeping pill
+@end
+[zwr]
+@repeat verse
+She never drinks the water and
+Makes you order French champagne
+Once you've had a taste of her
+You'll never be the same
+@end
+Yeah, she'll make you go insane
+Come on!
+[^ref]
+[zwr]
+Gm Am
+She'll make you take your clothes off and go dancing in the rain
+B C
+She'll make you live her crazy life, but she'll take away your pain
+A7
+Like a bullet to your brain
+Come on!
+[^ref]

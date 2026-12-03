@@ -1,0 +1,45 @@
+---
+title: Anioł i Diabeł
+artist: sł. Anna Borowa, muz. Andrzej Zieliński
+key: Em
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Em C D Em
+Idzie diabeł ścieżką krzywą, pełen myśli złych,
+Em C D Em
+Nie pożyczył mu na piwo, nie pożyczył nikt.
+Em C D Em
+Słońce praży go od rana, wiatr piekielny dmucha,
+Em C D Em
+Diabeł się z pragnienia słania, w ten piekielny upał.
+[ref]
+Em C
+Piwa, nalejcie piwa
+D Em
+Dobrego piwa, ze starej beczki (od barmana)
+[zwr]
+@repeat verse
+Idzie anioł wśród zieleni, dobrze mu się wiedzie,
+Pełno drobnych ma w kieszeni i przyjaciół wszędzie.
+Nagle przystanęli obaj na drodze pod śliwką,
+Zobaczyli, że im browar wyszedł naprzeciwko
+@end
+[^ref]
+[zwr]
+@repeat verse
+Nie ma szczęścia na tym świecie, ni sprawiedliwości,
+Anioł pije piwo trzecie, diabeł mu zazdrości.
+Pożycz dychę, mówi diabeł, Bóg ci wynagrodzi.
+My artyści w taki upał, żyć musimy w zgodzie.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Na to anioł zatrzepotał skrzydeł pióropuszem,
+I powiada Dam ci dychę w zamian za twą duszę
+Musiał diabeł duszę wściekłą aniołowi sprzedać.
+I stworzyli sobie piekło z odrobiną nieba.
+@end
+[^ref]

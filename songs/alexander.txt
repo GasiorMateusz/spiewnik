@@ -1,0 +1,45 @@
+---
+title: Alexander
+artist: Myslovitz
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em C
+Już nie będę z Tobą kłócił się
+G D
+I tak nigdy nie mam racji
+Em C
+Wydawać by się mogło, że
+G D
+Jesteśmy źle dobrani
+Em C
+Najgorsze jest jednak to
+G D
+Twoje rozczarowanie
+Em C
+Wiem, zapomniałem Ci powiedzieć, że
+G D
+Jestem zakochany
+[ref]
+Em C
+Więc lepiej mnie zabij, wyrzuć z pamięci
+G D
+Lepiej odejdź, pozwól mi odejść
+Em C
+Lepiej zapomnij, pozwól zapomnieć
+G D
+Lepiej daj mi następną szansę
+[zwr]
+@repeat verse
+Wiem, potrzebujesz tego, czego ja
+Nigdy mogę Ci nie dać
+Nie dlatego, że nie chcę Ci dać
+A dlatego, że sam tego nie mam
+Najgorsze jest jednak to
+Twoje rozczarowanie
+Wiem, zapomniałem Ci powiedzieć, że
+Jestem zakochany
+@end
+[^ref]

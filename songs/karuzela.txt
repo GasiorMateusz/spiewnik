@@ -1,0 +1,74 @@
+---
+title: Karuzela
+artist: Ukuleliska
+key: B
+tags: [Yapa 2024]
+---
+[zwr]
+@pattern verse
+B Gm
+W głowie mam gnój i świat mam swój
+B F
+Karuzelą myśli, proszę stój
+B Gm
+Zatrzymaj się, bo nie nadążam
+B F
+We własnym żalu się znów pogrążam
+[zwr]
+B Gm
+Nie widzę nic i czuję frustrację
+B F
+Czy mogę gdzieś złożyć na życie reklamację
+B Gm
+Chyba od tego aż mam halucynacje
+D
+I nie dojadę na ostatnią stację
+[ref]
+A F B Gm
+Ooo, zatrzymaj ją
+A F B Gm
+Ooo, karuzelę myśli złą
+A F B Gm
+Ooo, zatrzymaj już
+A F B Gm
+Ooo, mówi to do ciebie Anioł Stróż
+[zwr]
+@repeat verse
+Czy będzie lepiej, czy coś się zmieni
+Może rozczarowań się przede mną mieni
+W mojej głowie nie ma demokracji
+Jest pełna krytyki, pełna frustracji
+@end
+[zwr]
+@repeat verse
+Złe wybory, emocje jak potwory
+Rozsądek pożerają, za barana mnie mają
+Czy wydostanę się z tej rozpaczy, otchłani
+Bo mam dość tego jak to mnie rani
+@end
+[zwr]
+B Gm
+Poszła bym spać, by zatrzymać to
+D
+Karuzelę myśli złą
+[^ref]
+[zwr]
+@repeat verse
+W głowie Bob Marley "One Love"
+W radiu kierowcy "Take On Me"
+Ta karuzela łez i śmiechu
+Nie chcę się zatrzymać mego wieku
+@end
+[zwr]
+@repeat verse
+Ale przynajmniej będzie co wspominać
+Więc nie już co dłużej rozkminiać
+Bo czuję się jak w teledysku Adele
+Wszędzie wkoło czerń i biel
+@end
+[zwr]
+B Gm
+Czasami tylko odcienie szarości
+D
+Otaczające okruchy naszej radości
+[^ref]

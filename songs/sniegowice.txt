@@ -1,0 +1,70 @@
+---
+title: Śniegowice
+artist: Tomasz Wachnowski
+key: E
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+E C#m
+Do Śniegowic wpadłem tylko na godzinę
+H
+Na godzinę tylko bo to za granicą
+E C#m
+I zostałem w Śniegowicach całą zimę
+H A H
+Całą zimę przyszło tkwić mi w Śniegowicach
+[zwr]
+@repeat verse
+Byłem głupi bo tak dałem się zaskoczyć
+Że przy sobie miałem tylko na napiwek
+A gdy bieda mi zajrzała prosto w oczy
+Uśmiechnąłem się zapytałem zimy
+@end
+[ref]
+E C#m
+Co mnie tu trzyma
+H
+Tylko zima i święta, tylko święta i zima
+E C#m
+Co mnie tu trzyma
+H A H
+Tylko zima i święta tak odrzekła mi zima
+[zwr]
+@repeat verse
+Źle nie było ale rzadko tak do śmiechu
+Czasem śniegu było więcej niż herbaty
+Za pieniądze pożyczone od kolegów
+Kupowałem mały dom na duże raty
+@end
+[zwr]
+@repeat verse
+Gdy mi mówisz że przeciąga się ta zima
+Gdy mnie pytasz kiedy znowu cię odwiedzę
+Ty chcesz wiedzieć co mnie jeszcze tutaj trzyma
+Ty chcesz wiedzieć a ja wiem co odpowiedzieć
+@end
+[ref]
+E C#m
+Co mnie tu trzyma co mnie tu trzyma
+H
+Tylko zima i święta tylko święta i zima
+E C#m
+H A H
+[zwr]
+@repeat verse
+Dziś gdy patrzę na te moje Śniegowice
+Zamrożone tak a już nie koniec świata
+Zapominam widzę tylko co chcę widzieć
+I pamiętam koniec zimy w środku lata
+@end
+[ref]
+E C#m
+Co mnie tu trzyma co mnie tu trzyma
+H
+Tylko zima i święta tylko święta i zima
+E C#m
+H A H
+[zwr]
+A* - xx7605
+H* - xx9807

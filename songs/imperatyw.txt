@@ -1,0 +1,54 @@
+---
+title: Imperatyw
+artist: sł. Piotr Bakal, muz. Krzysztof Myszkowski
+key: Em
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Em C
+Będziemy szli nieprzerwanie
+Am C H7
+W ulewie, skwarze, huraganie
+G C G
+Przez chwiejne mosty, grząskie bagna
+Am G H7
+Chaszcze, pustynie i mokradła
+[zwr]
+Em Am Em
+Będziemy szli przez zamiecie
+C Am C H7
+Przez grudnie, marce, czerwce, sierpnie
+C Em
+Upalne lata, mroźne zimy
+Am H7
+Będziemy szli - nie zawrócimy
+[ref]
+C G H7
+Z wiarą w następny zakręt drogi
+G C D D4
+Co znów okaże się nie ten
+G Am H7
+W tajne przymierze z Panem Bogiem
+C
+W naszego trudu jakiś sens
+[ref]
+Em C
+Aaaaa...
+[zwr]
+@repeat verse
+Będziemy szli bez wytchnienia
+Upadający ze zmęczenia
+Bez gromkich fanfar i okrzyków
+Bez pozy dumnych wojowników
+@end
+[zwr]
+Em Am Em
+Będziemy szli - wbrew logice
+C Am C H7
+Powolnym marszem całe życie
+C Em
+Będziemy mówić, że już dosyć
+Am H7
+I dalej dalej dalej kroczyć
+[^ref]

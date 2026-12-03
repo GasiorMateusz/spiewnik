@@ -1,0 +1,71 @@
+---
+title: Wszystkie drogi prowadzą do Mrągowa
+artist: Cezary Makiewicz
+key: "C#m"
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C#m H E
+Do Mrągowa droga cię prowadzi
+C#m H E
+Czujesz jakbyś złapał w żagle wiatr
+A H C#m
+Dawno temu ktoś mi tak poradził
+F#m H
+Jedź tą drogą poznasz inny świat
+[zwr]
+C#m H E
+Gdy ktoś powie ta muzyka nie jest twoja
+C#m H E
+Taki słodki hamburgera smak
+A H C#m
+Powiedz, że tu nikt nie śpiewa o kowbojach
+A H E
+Tylko o kimś takim jak ty i ja.
+[ref]
+@pattern chorus
+E A E
+Wszystkie drogi prowadzą do Mrągowa
+C#m H E
+Do Mrągowa nad jezioro Czos
+A H C#m
+Kto tu raz przyjechał, nigdy nie żałował
+A H E
+I na pewno wróci tu za rok.
+[zwr]
+@repeat verse
+Wiejska droga to świeży wiatru powiew
+Zapach złotych falujących zbóż
+Jeśli tylko zechcesz zawsze dotrzesz do niej
+Nawet gdyby drogowskazy pokrył kurz
+@end
+[zwr]
+C#m H E
+Gdy dopadną Cię nieszczęścia i złamią
+C#m H E
+Pozostanie tylko modlić się do Boga
+A H C#m
+Ty pożegluj ku jedynej swej przystani
+A H E
+Wszystkie drogi poprowadzą do Mrągowa.
+[^ref]
+[ref]
+@repeat chorus
+Wszystkie drogi prowadzą do Mrągowa
+A tych dróg chyba jest ze sto
+Gdybyś tylko kiedyś chciał spróbować
+Tutaj możesz swój odmienić los
+@end
+[zwr]
+C#m H E
+Gdy poznałeś czar tych kilku dni
+C#m H E
+Wiesz już jak smakuje w Czosie woda
+A H C#m
+Więc nie muszę chyba mówić Ci
+A H E
+Dokąd teraz nas prowadzi droga.
+[ref]
+Wszystkie drogi prowadzą do Mrągowa…
+Wszystkie drogi prowadzą do Mrągowa…

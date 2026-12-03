@@ -1,0 +1,67 @@
+---
+title: Ballada o morzu
+artist: Hania Czajkowska
+key: C
+tags: [Szanty]
+---
+[zwr]
+C
+Tak jak ćmy szukają światła
+D Hm Em Hm
+Tak i my szukamy siebie na północy
+[zwr]
+@pattern verse
+Em Hm Em Hm
+Cisza ukołysała wodę
+C D H
+Nie ma nawet małych fal
+Em Hm G D Em
+Taki spokój mąci głowę
+C H
+Przecież opowiadał wiatr
+[zwr]
+C G D
+Jak na morze wyruszymy
+C G H
+Będzie ciężko wrócić nam
+C G H Em
+Nieznane lądy odkryjemy zobaczymy
+C H
+Pokochamy całym sercem nowy świat
+[ref]
+@pattern chorus
+C G D
+Kołysze nas morze szerokie
+C G H
+Prowadzi gdzieś w daleki świat
+C G H Em
+W oddali światła portów kolorowe
+C D Em
+A na morzu tylko ja
+[zwr]
+@repeat verse
+Gdy po latach znów zobaczysz
+Mały statek wielki prom
+Zatęsknisz za ogromnym oceanem
+Za morzem gdzie jest twój dom
+@end
+[zwr]
+C G D
+I znów zakołysze cię morze szerokie
+C G H
+Poprowadzi w wielki świat
+C G H Em
+Te same światła portów kolorowe
+C H
+I ta sama łajba od kilku dobrych lat
+[ref]
+@repeat chorus
+Kołysze nas morze szerokie
+Prowadzi gdzieś w daleki świat
+W oddali światła portów kolorowe
+A na morzu tylko ja
+@end
+C D Em
+A na morzu tylko ja
+C D Em Hm Em
+A na morzu tylko hula wiatr

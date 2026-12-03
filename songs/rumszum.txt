@@ -1,0 +1,58 @@
+---
+title: Rumszum
+artist: Jagoda Ciszewska
+key: Hm
+tags: [Autorskie]
+---
+[zwr]
+@pattern verse
+Hm Em
+Kiedy tańczę w mojej głowie
+A Hm
+Ruch fal, lecą ptaki kolorowe
+Hm Em
+Kiedy śpiewam w moich myślach
+A Hm
+Morza łzy słone, przeźroczyste
+[ref]
+G F# Hm
+Łap za ster bo toniesz
+G F#
+Tylko rum
+G F#
+Znów ten rum
+Hm
+Tak szumi w głowie
+[zwr]
+@repeat verse
+Kiedy budzę się nad ranem
+Obserwuję mewy zakochane
+Kiedy rejsem tak styrany
+Dobrym słowem służą kormorany
+@end
+[^ref]
+[zwr]
+@repeat verse
+Kiedy ląd dotyka stopa
+Samotne fale śle zazdrosna
+Kiedy w sercu ta tęsknota
+Żyć nie daje, z wiatrem wracam na pokład
+@end
+[ref]
+G F# Hm
+Puść za ster bo tonę
+G F#
+Już nie rum
+G A
+To nie rum
+Hm
+Tak szumi w głowie
+[ref]
+G A Hm
+Puść za ster bo tonę
+G F#
+Już nie rum
+G A
+To nie rum
+Hm
+Tak szumi w głowie

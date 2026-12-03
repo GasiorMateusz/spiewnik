@@ -1,0 +1,57 @@
+---
+title: Córko gór, synu morza
+artist: Jagoda Ciszewska
+key: B
+tags: [Autorskie]
+---
+[zwr]
+@pattern verse
+B F
+Z miasteczka po północy
+Gm Am
+Na kolibę przyszli chłopcy
+B F
+Żeglarz wchodzi pełna sala
+G A
+Ona z gitarą, w oknie grała
+[ref]
+@pattern chorus
+Dm Am
+Córko gór, synu morza
+B F
+Niestraszne wam rozdroża
+Dm Am
+Do kołyski swoich dzieci
+B Dm
+Zaśpiewacie mórskie opowieści
+[zwr]
+@repeat verse
+Jej włosy jak fala
+On spojrzenie ma jak skała
+Jej głos jak morze głęboki
+On jak szczyty wysoki
+@end
+[^ref]
+[zwr]
+@repeat verse
+Dziewczyno z Koliby
+Czy ty jesteś na niby
+Z AKŻ-etu chłopaku
+Ty mój morski cudaku (pijaku)
+@end
+[^ref]
+[zwr]
+@repeat verse
+Przygody studiów już koniec
+Ich miłość nie utonie
+Plecak przeżyć zakładają
+Wiatru w żagle dostają
+@end
+[^ref]
+[ref]
+@repeat chorus
+Córko gór, synu morza
+Niestraszne wam rozdroża
+W życia rejs wypływacie
+Dorosłości szlaki przemierzacie
+@end

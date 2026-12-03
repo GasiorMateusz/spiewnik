@@ -1,0 +1,67 @@
+---
+title: Bolero
+artist: Nieznany wykonawca
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am
+W małym miasteczku
+G
+Gdzieś na krańcach Hiszpanii
+F
+Stary krawiec Augusto
+E
+Szył bolera najtaniej
+[zwr]
+@repeat verse
+I czy pan był bogaty
+Pan był biedny czy kmieć
+Każdy takie bolero
+Chciał mieć
+@end
+[ref]
+Am
+To bolero
+G
+Dla bogatych cavaleros
+F E
+W tym bolero będziesz señior
+F E
+Prezentował się jak struś
+F E
+Na bolero z Cavaleros ty się skuś
+F E E E
+Na bolero z Cavaleros ty się skuś
+[ref]
+Am
+Jakie chcesz pan bolero
+G
+Białe, czarne, różowe
+F
+Zapinane od przodu
+E
+Czy wkładane przez głowę
+Am
+Z przodu złote guziki
+G
+Z tyłu patka czy bez
+F E
+Jakie chcesz pan bolero OLE
+[zwr]
+@repeat verse
+Na corridę gdy pójdziesz
+W tym bolero ukryty
+O biusthalter zabije
+Serce twej señiority
+@end
+Am
+No i ona zemdlona
+G
+Na twe łono bez sił
+F
+Padnie, szepcząc „Amigo!
+E
+Kto to szył?!”
+[^ref]

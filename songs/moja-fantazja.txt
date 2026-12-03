@@ -1,0 +1,47 @@
+---
+title: Moja fantazja
+artist: Fasolki
+key: G
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+G Hm
+To szkiełko nigdy nie kłamie
+C Am
+Na każde pytanie odpowie
+D Em
+Wystarczy wziąć je do ręki,
+C D
+I wszystko będzie różowe.
+[zwr]
+@repeat verse
+Wystarczy wziąć je do ręki,
+Dosypać ziarnko fantazji,
+I już za chwilę można
+Dolecieć aż do gwiazdy!
+@end
+[ref]
+G Hm
+Bo fantazja, fantazja
+Am C D
+Bo fantazja jest od tego,
+G Hm
+Aby bawić się, aby bawić się,
+Am C D
+Aby bawić się na całego!
+[zwr]
+@repeat verse
+To szkiełko nigdy nie płacze,
+Zawsze jest w dobrym humorze,
+To szkiełko wszystko rozumie,
+Kazdemu chętnie pomoże.
+@end
+[zwr]
+@repeat verse
+Wystarczy wziać je do ręki,
+Ziarnko fantazji dosypać,
+I już za chwilę można
+Z Panem Kleksem się spotykać
+@end
+[^ref]

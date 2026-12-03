@@ -1,0 +1,123 @@
+---
+title: Jałta
+artist: Jacek Kaczmarski
+key: D
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+D G D
+Jak nowa rezydencja carów,
+D A D
+Służba swe obowiązki zna,
+D G D
+Precz wysiedlono stąd Tatarów
+D A D
+Gdzie na świat wyrok zapaść ma.
+[zwr]
+@pattern verse
+D G D D A D
+Okna już widzą, słyszą ściany jak kaszle nad cygarem Lew,
+D G D D A D
+Jak skrzypi wózek popychany z kalekim Demokratą w tle.
+[zwr]
+A F#m Hm
+Lecz nikt nie widzi i nie słyszy,
+G D A D
+Co robi Góral w krymską noc,
+A F#m Hm
+Gdy gestem wiernych towarzyszy
+G D A D
+Wpaja swą legendarną moc
+[ref]
+@pattern chorus
+Dm C Dm
+Nie miejcie żalu do Stalina
+Dm C Dm
+Nie on się za tym wszystkim krył
+Dm C Dm
+To w końcu nie jest jego wina
+Dm C Dm
+Że Roosvelt w Jałcie nie miał sił
+Dm C Dm
+Gdy się Triumwirat wspólnie brał
+Dm C Dm
+Za świata historyczne kształty
+Dm C Dm C
+Wiadomo, kto Cezara grał
+D A D
+I tak rozumieć trzeba Jałtę
+[zwr]
+@repeat verse
+W resztce cygara mdłym ogniku, pływała Lwa Albionu twarz:
+Nie rozmawiajmy o Bałtyku, po co w Europie tyle państw?
+@end
+D G D D A D
+Polacy? - chodzi tylko o to, żeby gdzieś w końcu mogli żyć...
+D G D D A D
+Z tą Polską zawsze są kłopoty - kaleka troszczy się i drży.
+[zwr]
+A F#m Hm G D A D
+Lecz uspokaja ich gospodarz, pożółkły dłonią głaszcząc wąs:
+A F#m Hm G D A D
+Mój kraj pomocną dłoń im poda, potem niech rządzą się jak chcą
+[ref]
+@repeat chorus
+Nie miejcie żalu do Churchilla,
+Nie on wszak za tym wszystkim stał,
+Wszak po to tylko był triumwirat,
+By Stalin dostał to, co chciał.
+Komu zależy na pokoju,
+Ten zawsze cofnie się przed gwałtem -
+Wygra, kto się nie boi wojen
+I tak rozumieć trzeba Jałtę.
+@end
+[zwr]
+@repeat verse
+Ściana pałacu słuch napina, gdy mówi do Kaleki Lew
+Ja wierzę w szczerość słów Stalina, dba chyba o radziecką krew
+@end
+D G D D A D
+I potakuje mu Kaleka, niezłomny demokracji stróż:
+D G D D A D
+Stalin to ktoś na miarę wieku! Oto mąż stanu, oto wódz!
+[zwr]
+A F#m Hm G D A D
+Bo sojusz wielkich - to nie zmowa, to przyszłość świata - wolność, ład!
+A F#m Hm G D A D
+Przy nim i słaby się uchowa I swoją część otrzyma - strat
+[ref]
+@repeat chorus
+Nie miejcie żalu do Roosvelta
+Pomyślcie, ile musiał znieść
+Fajka, dym cygar i butelka
+Churchill, co miał sojusze gdzieś!
+Wszakże radziły trzy Imperia
+Nad granicami, co zatarte
+W szczegółach zaś już siedział Beria
+I tak rozumieć trzeba Jałtę
+@end
+[zwr]
+@repeat verse
+Więc delegacje odleciały, ucichł na Krymie carski gród.
+Gdy na Zachodzie działa grzmiały, transporty ludzi szły na Wschód.
+@end
+D G D D A D
+Świat wolny święcił potem tryumf, opustoszały nagle fronty -
+D G D D A D
+W kwiatach już prezydenta grób, a tam transporty i transporty.
+[zwr]
+A F#m Hm G D A D
+Czerwony świt się z nocy budzi, z woli wyborców odszedł Churchill!
+A F#m Hm G D A D
+A tam transporty żywych ludzi, a tam obozy długiej śmierci.
+[ref]
+@repeat chorus
+Nie miejcie więc do Trójcy żalu,
+Wyrok historii za nią stał
+Opracowany w każdym calu -
+Każdy z nich chronił, co już miał.
+Mógł mylić się zwiedziony chwilą -
+Nie był Polakiem ani Bałtem
+Tylko ofiary się nie mylą!
+I tak rozumieć trzeba Jałtę!
+@end

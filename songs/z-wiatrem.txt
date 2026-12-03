@@ -1,0 +1,78 @@
+---
+title: Z wiatrem
+artist: Jagoda Ciszewska
+key: Em
+tags: [Autorskie]
+---
+[ref]
+@pattern chorus
+Em
+Ciągły pęd
+G
+Z wiatrem gnasz
+D
+Nie zatrzymasz się na chwilę
+C
+Taka sama każda twarz
+Em
+Ale zwolnij i
+G
+Wrzuć niższy bieg
+D
+A zobaczysz wkoło tyle
+A4 A
+Całkiem nowy ujrzysz świat
+[zwr]
+@pattern verse
+C
+Świat co wokół zawsze był
+G
+Ale jakiś inny
+D
+Pełen gestów, uśmiechów
+Em
+Nowych uczuć, wrażeń dziwnych
+C
+Bo już dawno zapomnianych
+Am
+Zakopanych głęboko
+Em D
+Zakurzonych w szafie razem z czasem...
+Em
+Twoim drogocennym skarbem
+[zwr]
+C G D Em
+C D Em
+[ref]
+@repeat chorus
+Ciągły pęd
+Z wiatrem gnam
+Nie zatrzymam się na chwilę
+Znów umyka mi ta twarz
+Ale zwolnię i
+Wrzucę niższy bieg
+A zobaczę wkoło tyle
+W końcu ujrzę Cię
+@end
+[zwr]
+@repeat verse
+Kogoś, kto obok zawsze był
+Ale nigdy bliski
+Niepoznany, nieodkryty
+Tak bezcennie tajemniczy
+Chcę podzielić się mym skarbem
+Oddać czasu cząstkę
+Coraz większą i większą, bo już wiem...
+To ty jesteś klejnotem
+@end
+[ref]
+@repeat chorus
+Ciągły pęd
+Z wiatrem gnam
+Nie zatrzymam się na chwilę
+Znów umyka Twoja twarz
+Ale zwolnię i
+Wrzucę niższy bieg
+A zobaczę wkoło tyle
+W końcu ujrzę Cię
+@end

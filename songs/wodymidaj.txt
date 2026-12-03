@@ -1,0 +1,76 @@
+---
+title: Wodymidaj
+artist: Kwiat Jabłoni
+key: Dm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Dm
+Wrzuceni są w świat
+Dm
+I wrzuceni są w siebie
+F C Dm
+Oooo wszyscy pod niebem
+[zwr]
+@repeat verse
+Czy będziesz żył tak jak pan
+Lub gdzieś pod płotem i sam
+Oooo tego nie wiesz
+@end
+[zwr]
+@repeat verse
+Czy będziesz żył pośród gór
+Czy może miast wielkich mur zasłoni je
+Wrzuceni w siebie
+@end
+[zwr]
+@repeat verse
+Jak wielki pożar jest świat
+Co wiecznie trawić się ma
+Od nieba aż aż po ziemię
+@end
+[ref]
+B C Dm
+Więc przez płonący las przeprowadź mnie
+B C Dm
+Niech z nieba spadnie na mnie wielki deszcz
+B C Dm
+I przez płonący las przeprowadź mnie
+B C Dm
+Jak wielka rzeka wpłyń, uratuj mnie
+[zwr]
+@repeat verse
+I wciąż poznają ten świat
+Poznają gwiazdy i ziemię
+Oooo wszyscy pod niebem
+@end
+[zwr]
+@repeat verse
+Czy poznasz świat lejąc łzy
+Lub w zgodzie z nim będziesz żyć
+Zależy tylko od ciebie
+@end
+[zwr]
+@repeat verse
+Czy będziesz stąpać po dnie
+Lub z głową w chmurach we śnie
+Aaaa Wrzuceni w siebie
+@end
+[zwr]
+@repeat verse
+Choć wiecznie płonie ten świat
+To w sercu wierzę, że ja
+Aaaa Już się nie zmienię
+@end
+[^ref]
+[zwr]
+Dm
+Wody mi daj, wody mi daj
+Dm
+Wody mi daj, wody mi daj
+F
+Wody mi daj, wody mi daj
+Gm
+Wody mi daj, wody mi daj
+[^ref]

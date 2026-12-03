@@ -1,0 +1,48 @@
+---
+title: Róże z Dublina
+artist: Dominika Żukowska, Andrzej Korycki
+key: C
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+C F C
+Gdzieś w Irlandii, tysiące mil stąd,
+C F G
+Stoi domek wśród zielonych wzgórz.
+C F C
+Zimne morze wyrzuca na ląd
+C F C
+Bukiet irlandzkich czerwonych róż.
+[ref]
+C C7 F
+Kiedy skończy się wreszcie ten rejs,
+C G
+Kiedy ujrzę rodzinny swój dom,
+C F C
+Czy rozpozna mnie mój stary pies
+C F C
+I czy żona jest wierna mi wciąż?
+[zwr]
+@repeat verse
+Od fordeku na wantach gra wiatr,
+Gra melodię z rodzinnych mych stron.
+Zdrajca smutek do serca się wkradł,
+Wali w strunę tęsknoty jak w dzwon.
+@end
+C F C
+Czasem patrzę na morze, gdy sztorm
+C F G
+Rzuca statkiem od nieba do dna.
+C F C
+Wtedy widzę, jak szalona toń
+C F C
+Bukiet róż niesie z prądem pod wiatr.
+C F C
+Czy do nóg będzie łasił się pies,
+C F G
+Czy złowrogo zabłyśnie mu ząb,
+C F C
+Kiedy skończy się wreszcie ten rejs,
+C F C
+Kiedy ujrzę rodzinny swój dom.

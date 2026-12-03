@@ -1,0 +1,79 @@
+---
+title: Siup
+artist: Łukasz Majewski
+key: G
+tags: [Yapa 2023]
+---
+[ref]
+@pattern chorus
+G C
+Najprościej w młodości jest kochać na moście,
+G D
+Bo gdy coś nie wyjdzie to - siup!
+G C
+Jak dobrze się spłynie, choć życie przeminie,
+G D G
+To miłość przynajmniej po grób.
+[zwr]
+@pattern verse
+G C
+Że pierwszy amory to słabe Love Story
+G D
+Zapewne z autopsji to wiecie
+G C
+Mnie przed tym ostrzegał najlepszy kolega
+G D G
+Kolega najlepszy na świecie
+[zwr]
+@repeat verse
+Czy wiatr, śnieg czy deszcze pod oknem tej pierwszej
+Jak radził przyjaciel, tak stałem.
+Do dzisiaj co rano mi strzyka kolano
+I tyle ich dwoje widziałem
+@end
+[^ref]
+[zwr]
+@repeat verse
+Jak kot w deszczu strugach zjawiła się druga
+Z przeszłością i sercem na bakier
+Przylgnęła do rany, miauknęła Kochany
+Od dziś jesteś moim chłopakiem
+@end
+[zwr]
+@repeat verse
+Spełniałem zachcianki drapieżnej i kochanki
+W kieszeni wytarła się dziura
+A finał jest taki na sercu mam kłaki
+A ona innego kocura
+@end
+[^ref]
+[zwr]
+@repeat verse
+Gdy przyszła ta trzecia to strach mnie obleciał
+Bo miała już plany na lata
+Na domek z ogródkiem i basen i łódkę
+I chciała zobaczyć pół świata
+@end
+[zwr]
+@repeat verse
+Wzdychała, że piękne jest morze śródziemne
+Szeptała, że wróci, że kocha
+Wycieczkę wciąż spłacam została mi rata
+A ona wyjść chciała za Włocha (tam wyszła za)
+@end
+[^ref]
+[zwr]
+@repeat verse
+Nie dalej jak wczoraj na Moście Karola
+Spotkałem przepiękną dziewczynę
+Lecz mając na względzie co było i jak pewnie będzie
+Spokojnie Wełtawą w dół płynę
+@end
+[ref]
+@repeat chorus
+Najprościej w młodości jest kochać na moście,
+Bo gdy coś nie wyjdzie to - siup!
+Jak dobrze się spłynie, choć życie przeminie,
+To miłość przynajmniej po bul bul bul bul bul...
+@end
+[^ref]

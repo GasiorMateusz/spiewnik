@@ -1,0 +1,104 @@
+---
+title: Deesis
+artist: Na Bani
+key: Am
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Am A9 Am Am
+Tam las się pochyla prastarym chojarem
+Am A9 Am Am
+Nad ciemnym strumieniem niebo się zamyka
+Am A9 Am Am
+Tam buk rosochatym zakrywa konarem
+F Dm G Am
+Mogiły których nawet wiatr unika
+[zwr]
+Am A9 Am Am
+Dla oczu ukryty niedostrzegły wzrokiem
+B
+Jedyny ślad wymarłej sadyby
+Am A9 Am Am
+Gasnąca drożyna spleciona z potokiem
+B
+Jakby nie była odeszła jak gdyby
+[zwr]
+Am G D Am
+Porosły drzewa gdzie umarły chaty
+Em F Dm E7
+Zamknęły się cerkwi widmowe wierzeje
+Am G D Am
+Opuścił sioło Chrystus Pantokrator
+Em F Dm Dm Am
+Zgięty w pół krzyż samotnie niszczeje
+[ref]
+@pattern chorus
+Am C
+Na przekór podnieśmy ku niebu ektenie
+G D
+Na próżno błagajmy błogosławienia
+Am C
+Za Łemkowynę módlmy się daremnie
+G F
+Może dostąpimy jeszcze Przebóstwienia
+[ref]
+Am C
+Mgły poruszymy świętym wozduchem
+G D
+Chramowe ikony podniesiemy z pyłu
+Am C
+Obudzimy chóry naszej wiary kruchej
+G D Am
+Hospody pomyłuj Hospody pomyłuj Hospody pomyłuj	/ bis
+[zwr]
+@repeat verse
+Dlaczego przestałem być Rusnakom bratem
+Chociaż wzorem dla nas te same hermeneje
+Dokąd uleciały cheruby skrzydlate
+Czemu płomień w oczach już duszy nie grzeje
+@end
+[zwr]
+Am A9 Am Am
+Słupy dymu z nagła podparły ciężkie chmury
+B
+Gdy od nieba dzielił nas tylko ikonostas
+Am A9 Am Am
+Umilkły w bólu niewzruszone góry
+B
+Jedyne które miały tu pozostać
+[zwr]
+Am G D Am
+Ku czyjej chwale wzniosły się pochodnie
+Em F Dm E7
+Całopalne ofiary dla którego Boga
+Am G D Am
+Jacyż to święci tej krwi byli głodni
+Em F Dm Dm Am
+W jakim obrządku ojców kto pochował
+[^ref]
+[ref]
+Am C
+Mgły poruszymy świętym wozduchem
+G D
+Chramowe ikony podniesiemy z pyłu
+Am C
+Obudzimy chóry naszej wiary kruchej
+G D Am
+Hospody pomyłuj Hospody pomyłuj Hospody pomyłuj	/ bis
+[ref]
+@repeat chorus
+Na plecach wysoko ponieśmy ektenie
+Chociaż niegodniśmy błogosławienia
+Odprawmy na szczytach pokutę zmęczeniem
+Może doprosimy się tym przebaczenia
+@end
+[ref]
+Am C
+Mgły poruszymy świętym wozduchem
+G D
+Chramowe ikony podniesiemy z pyłu
+Am C
+Obudzimy chóry naszej wiary kruchej
+G D Am
+Hospody pomyłuj Hospody pomyłuj Hospody pomyłuj	/ bis

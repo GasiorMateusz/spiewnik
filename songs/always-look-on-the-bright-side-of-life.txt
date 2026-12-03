@@ -1,0 +1,66 @@
+---
+title: Always Look on the Bright Side of Life
+artist: Monty Python
+key: Am
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Am D G Em
+Some things in life are bad, they can really make you mad
+Am D G
+Other things just make you swear and curse
+Am D
+When you're chewing on life's gristle
+G Em
+Don't grumble, give a whistle
+Am D7
+And this'll help things turn out for the best
+[ref]
+@pattern chorus
+G Em Am D7 G Em Am D7
+And always look on the bright side of life
+G Em Am D7 G Em Am D7
+Always look on the light side of life
+[zwr]
+Am D G Em
+If life seems jolly rotten, there's something you've forgotten
+Am D G
+and that's to laugh and smile and dance and sing
+Am D G Em
+When you're feeling in the dumps, don't be silly chumps
+Am D7
+Just purse your lips and whistle - that's the thing
+[^ref]
+[zwr]
+Am D G Em
+For life is quite absurd and death's the final word
+Am D G
+You must always face the curtain with a bow
+Am D G Em
+Forget about your sin - give the audience a grin
+Am D7
+Enjoy it - it's your last chance anyhow
+[ref]
+@repeat chorus
+So always look on the bright side of death
+Just before you draw your terminal breath
+@end
+[zwr]
+@repeat verse
+Life's a piece of shit, when you look at it
+Life's a laugh and death's a joke, it's true
+You'll see it's all a show,
+keep 'em laughing as you go
+Just remember that the last laugh is on you
+@end
+[ref]
+@repeat chorus
+And always look on the bright side of life
+Always look on the right side of life
+@end
+[ref]
+A F#m Hm E7 A F#m Hm E7
+Always look on the bright side of life
+A F#m Hm E7 A F#m Hm E7
+Always look on the bright side of life

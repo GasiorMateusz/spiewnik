@@ -1,0 +1,51 @@
+---
+title: 24 lutego (Bijatyka)
+artist: sł. J. Sikorski, muz. tradycyjna
+key: G
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+G C
+To 24 był lutego,
+G D
+Poranna zrzedła mgła.
+Em G
+Wyszło z niej siedem uzbrojonych kryp,
+C D Em
+Turecki niosły znak.
+[ref]
+G
+No i znów bijatyka, no
+G
+Znów bijatyka, no
+G D
+Bijatyka cały dzień.
+Em G
+I porąbany dzień i porąbany łeb,
+C D Em
+Razem, bracia, aż po zmierzch!
+[zwr]
+@repeat verse
+Już pierwszy skrada się do burt,
+A zwie się 'Goździk Lee'
+Z Algieru pasza wysłał go,
+aby nam upuścił krwi.
+@end
+[^ref]
+[zwr]
+@repeat verse
+To już drugi skrada się do burt,
+A zwie się 'Róży Pąk'.
+Plunęliśmy ze wszystkich rur,
+Bardzo szybko szedł na dno.
+@end
+[^ref]
+[zwr]
+@repeat verse
+W naszych rękach dwa i dwa na dnie,
+Cała reszta zwiała gdzieś.
+A jeden z nich zabraliśmy
+Na starej Anglii brzeg.
+@end
+[^ref]

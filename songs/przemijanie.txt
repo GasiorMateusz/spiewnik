@@ -1,0 +1,41 @@
+---
+title: Przemijanie
+artist: Bogusław Nowicki, Jarosław Dzierżak
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am G Am
+Dzień kolejny minął,
+C G Am Em
+Dzień co nic nie przyniósł,
+C G Am Em
+Jeszcze się nie skończył,
+C G Am
+A nowy już wyrósł.
+[ref]
+C G Am Em
+Tyle dni minęło, tyle marzeń,
+C G Am Em
+Tylu ludzi przeszło, tyle zdarzeń,
+C G Am Em
+Tyle marzeń sennych się nie spełniło,
+C G Am
+Tyle dobrych gwiazd ubyło.
+[zwr]
+@repeat verse
+Tyle słów powiedział,
+Słów, co nic nie znaczą.
+Może kogoś uraził,
+Czyjeś oczy płaczą.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Znowu czasu mijanie,
+Znowu minął dzień -
+Komu przyniusł radość,
+Komu smutek - wiem.
+@end
+[^ref]

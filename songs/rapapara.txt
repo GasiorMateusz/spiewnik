@@ -1,0 +1,61 @@
+---
+title: Rapapara
+artist: Łydka Grubasa
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am F
+On był samotny, jej było źle
+C G
+Gdzieś w internecie poznali się
+@end
+On się zakochał ze samych zdjęć
+Bo tam rusałka, dziewczę na pięć
+Szczęka mu spadła aż pod sam stół
+Dał jej komentarz dziesięć i pół
+A kiedy w końcu spotkali się
+On jej nie poznał dlatego, że...
+[ref]
+Am F C G
+Rapapara, rapapara miała ryja jak kopara,
+rapapara, rapapara miała ryja jak kopara
+[zwr]
+@repeat verse
+On chciał zakochać się z całych sił
+Lecz ciągle widział ten wielki ryj
+@end
+W łóżku i w pracy, noce i dnie
+Z hipopotamem kojarzył się
+[^ref]
+[zwr]
+@repeat verse
+A w końcu przyszedł zimowy czas
+Śniegu nasypało/najebało aż po pas
+@end
+Gdy on do pracy wyruszyć chciał
+Ujrzał, że w śniegu ugrzązł mu star
+Płacząc przeklinał parszywy los
+Wtedy "pomogę" usłyszał głos
+I kiedy w starze zarzucał bieg
+To ona ryjem spychała śnieg
+[ref]
+Am F C G
+Rapapara, rapapara i tym ryjem jak kopara,
+rapapara, rapapara  odkopała chłopu stara
+[zwr]
+@repeat verse
+Ty przyznaj się teraz, przyznaj się sam
+Śmiałeś się z ryja, śmiałeś jak cham
+@end
+I brałeś do ręki sękaty kij
+I plułeś, i szczułeś ten wielki ryj
+Lecz karty rozdaje parszywy los
+I mniej bywa cenny jak złota stos
+A więc nie śmiejcie się z cudzych wad
+Bo one mogą zbawić wasz świat
+[ref]
+Am F C G
+Rapapara, rapapara nawet morda jak kopara
+Rapapara, rapapara zasługuje na browara!

@@ -1,0 +1,39 @@
+---
+title: Makatka z aniołem
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: A
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+A D
+Na twarzy twej rumieńce
+E A
+Jakbyś był uduchowiony
+D
+Przez gruźlicę płuc
+A E E7
+A dobroć twą nieziemską
+F#m D A E
+Zamykasz na niebieski klucz
+D E A A4/7
+Zamykasz na niebieski klucz
+[ref]
+D E
+Najczęściej można spotkać cię
+F#m D
+Nad przepaścią lukrowaną
+A D
+Gdy przez dziurawą kładkę
+C Hm7 A A4/7
+Przeprowadzasz dwoje dzieci
+[zwr]
+@repeat verse
+Nocą może chciałbyś
+Oderwać się od ściany
+Ale jedno skrzydło
+Gwóźdź ci przedziurawił
+Więc zostajesz z nami
+Na wieki wieków amen
+@end
+[^ref]

@@ -1,0 +1,76 @@
+---
+title: Arka Noego
+artist: Jacek Kaczmarski, Przemysław Gintrowski, Zbigniew Łapiński
+key: Em
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+Em D Em D
+W pełnym słońcu w środku lata, wśród łagodnych fal zieleni
+Em D Em D Hm Am Em
+Wre zapamiętała praca, stawiam łódź na suchej ziemi
+Em D Em D
+Owad w pąku drży kwitnącym, chłop po barki brodzi w życie
+Em D Em D Hm Am Em
+Ja pracując w dzień i w nocy, mam już burty i poszycie
+[ref]
+@pattern chorus
+Em Am Em
+Budujcie Arkę przed potopem
+D Am Hm Em Am
+Dobądźcie na to swych wszystkich sił!
+Em Am Em
+Budujcie Arkę przed potopem
+D Am Hm Em Am
+Choćby tłum z waszej pracy kpił!
+Em Am Em
+Ocalić trzeba co najdroższe
+D Am Hm Em Am
+A przecież tyle już tego jest!
+Em Am Em
+Budujcie Arkę przed potopem
+D Am Hm Em Am
+Odrzućcie dziś każdy zbędny gest
+[zwr]
+@repeat verse
+Muszę taką łódź zbudować, by w niej całe życie zmieścić
+Nikt nie wierzy w moje słowa, wszyscy mają ważne wieści
+Ktoś się o majątek kłóci, albo łatwy węszy żer
+Zanim się ze snu obudzi, będę miał już maszt i ster!
+@end
+[ref]
+@repeat chorus
+Budujcie Arkę przed potopem
+Niech was nie mami głupców chór!
+Budujcie Arkę przed potopem
+Słychać już grzmot burzowych chmur!
+Zostawcie kłótnie swe na potem
+Wiarę przeczuciom dajcie raz!
+Budujcie Arkę przed potopem
+Zanim w końcu pochłonie was!
+@end
+[zwr]
+@repeat verse
+Każdy z was jest łodzią w której, może się z potopem mierzyć
+Cało wyjść z burzowej chmury, musi tylko w to uwierzyć!
+Lecz w ulewie grzmot za grzmotem, i za późno krzyk na trwogę
+I za późno usta z błotem, wypluwają mą przestrogę!
+@end
+[ref]
+F#m Hm F#m
+Budujcie Arkę przed potopem
+E Hm C#m F#m Hm
+Słyszę sterując w serce fal!
+F#m Hm F#m
+Budujcie Arkę przed potopem
+E Hm C#m F#m Hm
+Krzyczy ten co się przedtem śmiał!
+F#m Hm F#m
+Budujcie Arkę przed potopem
+E Hm C#m F#m Hm
+Naszych nad własnym losem łez!
+F#m Hm F#m
+Budujcie Arkę przed potopem
+E Hm C#m F#m Hm
+Na pierwszy i na ostatni chrzest!

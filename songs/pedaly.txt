@@ -1,0 +1,74 @@
+---
+title: Pedały
+artist: Zenek Kupatasa
+key: Em
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+Em G D Em
+Całą rodziną wybieramy się na powietrze /u-hu/
+D
+Na wietrze /o-ho/
+Em G D Em
+Bierzemy prowiant, pęto kiełbas na kanapki i ogórek /u-hu/
+D
+Zielony /o-ho/
+[ref]
+Em D
+I na rowerach
+D Em
+Pognamy w dal
+Em D
+Przez łąki pola
+D Em
+Zielony gaj
+[ref]
+@pattern chorus
+Em G D
+Całą rodziną do lasu
+D Em
+Popedałujemy /u-hu/
+D
+Jest fajnie /a-ha/
+[zwr]
+@repeat verse
+Na niebie słońce mocno praży nas, bo jest gorące /u-hu/
+To słońce /a-ha/
+Marian jest głodny, zje bułkę i maślaka zwyczajnego /u-hu/
+To grzybek /a-ha/
+@end
+[^ref]
+[ref]
+@repeat chorus
+Całą rodziną do lasu
+Popedałujemy /u-hu/
+Jest fajnie /a-ha/
+@end
+Em G D
+Na kierownicy rączka
+D Em
+A noga na pedale /u-hu/
+D
+Oj fajnie /a-ha/
+[zwr]
+Em D
+Pedał przy pedale
+D Em
+Pędzimy w chwale
+Em D
+Pedał przy pedale
+D Em
+Razem, wspaniale
+[zwr]
+Em D
+Pedałuj ile sił
+D Em
+Całą rodziną mknij
+Em D
+Pedałuj ile tchu
+D Em
+Fiu Fiu Fiu
+[^ref]
+[ref]
+Całą rodziną...

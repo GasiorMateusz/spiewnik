@@ -1,0 +1,55 @@
+---
+title: Jolene
+artist: Dolly Parton
+key: Am
+tags: [Piosenki zagraniczne]
+---
+[ref]
+Am C G Am
+Jolene, Jolene, Jolene, Jolene
+G Am
+I'm begging of you please don't take my man
+Am C G Am
+Jolene, Jolene, Jolene, Jolene
+G Am
+Please don't take him just because you can
+[zwr]
+@pattern verse
+Am C
+Your beauty is beyond compare
+G Am
+With flaming locks of auburn hair
+@end
+With ivory skin and eyes of emerald green
+[zwr]
+@repeat verse
+Your smile is like a breath of spring
+You voice is soft like summer rain
+@end
+And I cannot compete with you, Jolene
+[zwr]
+@repeat verse
+He talks about you in his sleep
+There's nothing I can do to keep
+@end
+From crying when he calls your name, Jolene
+[zwr]
+@repeat verse
+And I can easily understand
+How you could easily take my man
+@end
+But you don't know what he means to me, Jolene
+[^ref]
+[zwr]
+@repeat verse
+You could have your choice of men
+But I could never love again
+@end
+He's the only one for me, Jolene
+[zwr]
+@repeat verse
+I had to have this talk with you
+My happiness depends on you
+@end
+And whatever you decide to do, Jolene
+[^ref]

@@ -1,0 +1,33 @@
+---
+title: Głupi Gienek
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: D
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+D A
+Gienek gra na gitarze
+G D
+Miał być szewcem lecz mu nie wyszło
+Em Hm Em Hm
+Za oknem jesień przybija podkówki
+G A7
+Chyba na przyszłość
+[ref]
+D A
+Gitara Gienka jest taka cienka
+D A
+Po prostu mało ma strun
+G D Em Hm
+Lecz Gienek jej wierzy wie że struna pęka
+G A7
+Zwłaszcza gdy cienka i już
+[zwr]
+@repeat verse
+Gienek nie będzie już szewcem
+Bo wbił sobie w głowę gwóźdź
+Woli gitarę mieć za żonę
+Z gitarą bierze ślub
+@end
+[^ref]

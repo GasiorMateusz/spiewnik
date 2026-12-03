@@ -1,0 +1,75 @@
+---
+title: Nawalony
+artist: Martin Lechowicz
+key: D
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+D G
+Ludzie mi mówią: nie masz żony
+D A
+Nie mam żony. Nie mam też raka
+D G
+Po co mi żona, skoro są rzeczy
+D A D
+Lepsze - zwłaszcza dla Polaka
+[zwr]
+@repeat verse
+Kiedyś kolega opowiadał
+Jak wrócił z knajpy późną nocą
+I żona krzyczy: byłeś na babach!
+A on: w sumie mogłem. Tylko po co?
+@end
+[ref]
+@pattern chorus
+G D A D
+Zamiast chodzić na panienki, wolę wina łyk z butelki
+G D A D
+Zamiast szukać sobie żony wolę chodzić nawalony
+[zwr]
+@repeat verse
+Mam koleżankę, magister biologii
+Wie wszystko na temat pajęczaków
+Czasem mi o nich opowiada
+Kiedy ma przerwę na zmywaku
+@end
+[zwr]
+@repeat verse
+Więc zamiast się starać o tytuł magistra
+Robiłem wszystko żeby się nie dać
+Bo jedni studiują jakiegoś robaka
+A inni wolą go zalewać
+@end
+[ref]
+G D
+Zamiast badać pantofelki/Po co zwiedzać uniwerki
+A D
+Wolę wina łyk z butelki
+G D
+Zamiast mnożyć jamochłony
+A D
+Wolę chodzić nawalony
+[zwr]
+@repeat verse
+A jeden ksiądz raz mówił kazanie:
+Kto pije, Bóg go skaże za to!
+I nagle wstaje jakaś dziewczyna
+Wstaje i mówi: masz rację, tato
+@end
+[zwr]
+@repeat verse
+A jeden pastor kiedyś powiedział
+Że wino jest złe, grzeszne i niezdrowe
+Pytam: a w co Jezus zmienił wodę?
+A on: w wino. Bezalkoholowe.
+@end
+[ref]
+@repeat chorus
+Po co chodzić na pasterki, wolę wina łyk z butelki
+Niepotrzebne mi kościoły, wolę chodzić nawalony
+@end
+G D A D
+Wino stworzył Bóg by zwalało z nóg
+G D A D
+Nawet ludzie całkiem prości piją owoc winorośli

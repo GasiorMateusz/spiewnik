@@ -1,0 +1,52 @@
+---
+title: Niedźwiedź Janusz
+artist: Zacier
+key: D
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+D F# Hm G
+Jeśli niedźwiedź ma wąsy i na imię mu Janusz
+D Hm A
+To na pewno jest miły, konie kraść można z nim
+@end
+Jeśli niedźwiedź ma wąsy i tatuaż na łydce
+On na pewno zawładnie sercem twym
+[zwr]
+@repeat verse
+Niedźwiedź ten mieszka w bloku czasem słucha hip-hopu
+Uczęszcza na siłownię i szacunek ma dla barw
+@end
+Bywa, blanta przysmaży, czasem z nudów się zważy
+Nie dorównasz mu kroku, prędzej ci urośnie garb - bo to jest
+[ref]
+G D A
+Niedźwiedź Janusz, niedźwiedź Janusz
+G A
+Wciąż horyzont muska smutnym wzrokiem swym
+G D A
+Niedźwiedź Janusz, niedźwiedź Janusz
+G A D
+Wśród niedźwiedzi z wąsami wiedzie prym
+G A D
+Wśród niedźwiedzi z wąsami wiedzie prym
+[zwr]
+@repeat verse
+Jeśli niedźwiedź ma wąsy i na imię mu Janusz
+A kapelusz kowbojski zdobi jego skroń
+@end
+Jeśli niedźwiedź ma wąsy, powłóczyste spojrzenie
+To nie lękaj się ujmij jego dłoń - bo to jest
+[^ref]
+[zwr]
+@repeat verse
+Może gdzieś są niedźwiedzie,
+Piękniejsze niż Janusz
+@end
+Brunatne, grizzly, lub polarne
+Choćby było ich tysiąc,
+Ja jednego Janusza
+Z wąsami do serca przygarnę
+- bo to jest
+[^ref]

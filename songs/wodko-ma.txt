@@ -1,0 +1,56 @@
+---
+title: Wódko ma
+artist: Baciary
+key: C
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+C C7
+Posłuchajcie ludzie opowieści mej,
+F G C
+O butelce która pokochała mnie,
+F G
+Była piękna przeźroczysta,
+C Am
+A na imię miała czysta,
+F G C
+Ze czterdzieści procent miała może mniej
+[ref]
+C C7
+Wódko ma wódko ma wódko ma,
+F G C
+Któż bez ciebie sobie w życiu radę da,
+F G
+Jesteś miła, chociaż żrąca,
+C Am
+Ale dobra i pachnąca
+F G C
+Ja bez ciebie nie potrafię dłużej żyć
+[zwr]
+@repeat verse
+Kiedy pierwszy raz poznałem zapach ten,
+To od razu zrozumiałem kocham cię,
+Wziąłem kielich drżącą ręką,
+Powiedziałaś mi butelko, powiedziałaś,
+Że ty także kochasz mnie
+@end
+[^ref]
+[zwr]
+@repeat verse
+Piję piwo, piję wino, czuję miód,
+Ale ciebie muszę uznać jako cud
+Cóż że rano leczy kaca,
+Gdy wieczorem smak powraca,
+Na melinach mogę tylko dostać cię
+@end
+[^ref]
+[zwr]
+@repeat verse
+Na tym nadszedł koniec opowieści mej,
+O butelce która pokochała mnie,
+Była miła przeźroczysta,
+A na imię miała czysta,
+Ze czterdzieści procent miała, może mniej
+@end
+[^ref]

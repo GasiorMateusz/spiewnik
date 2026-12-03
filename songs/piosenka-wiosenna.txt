@@ -1,0 +1,39 @@
+---
+title: Piosenka wiosenna
+artist: Wolna Grupa Bukowina
+key: Em
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+@pattern verse
+Em Hm C D
+Zagram dla Ciebie na każdej gitarze świata
+Em Hm C D
+Na ulic fletach na nitkach babiego lata
+G D G C
+Wyśpiewam jak potrafię księżyce na rozstajach
+Hm7 C Am7 D
+I wrześnie i stycznie i maje
+Hm7 Am7 D7
+I zagubione dźwięki i barwy na płótnach Vlamincka
+Hm7 Cmaj7 Am7 D
+I słońce wędrujące promienia ścieżynką
+[ref]
+G D C G
+Graj nam graj pieśni skrzydlata
+Hm C D4 D
+Wiosna taniec nasz niesie po łąkach
+G C G Hm7 C
+Zatańczymy się w sobie do lata
+G D4 C D G
+Zatańczymy się w siebie bez końca
+[zwr]
+@repeat verse
+A blask co oswietla me ręce gdy piszę
+Nabrzmiał potrzebą rozerwania ciszy
+Przez okno wyciekł pełna go teraz chmara wronia
+Dziobi się w dziobów końcach a w ogonach ogoni
+A pieśń moja to niknie to wraca
+I nie wiem co bym zrobił gdybym ją utracił
+@end
+[^ref]

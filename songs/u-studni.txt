@@ -1,0 +1,47 @@
+---
+title: U studni
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: E
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+E A
+Spotkamy się kiedyś u studni
+E
+Wkoło będzie zielono
+E
+Nasze żony będą odświętne
+A H
+Nawet wódkę wypić pozwolą
+[zwr]
+@repeat verse
+Spotkamy się kiedyś u studni
+Takiej zwykłej - z kołowrotem
+Woda w niej będzie chłodna
+W świat uwierzymy z powrotem
+@end
+[ref]
+@pattern chorus
+A
+Spotkamy się u studni
+H E
+Być może że na drugim świecie
+A
+Bóg przecież jest łaskawy
+H E
+I pewnie da nam tę pociechę
+[zwr]
+@repeat verse
+Spotkamy się kiedyś u studni
+Z wiecznie żywą wodą
+Bellona też zaprosimy
+On przecież będzie polewał
+@end
+[ref]
+@repeat chorus
+Spotkamy się u studni
+I będziemy znów tacy młodzi
+Nasze żony będą piękne
+Nam wódka nie będzie szkodzić
+@end

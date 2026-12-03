@@ -1,0 +1,41 @@
+---
+title: We wtorek w schronisku po sezonie
+artist: Wołosatki
+key: C
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+C F C
+Złotym kobiercem wymoszczone góry
+Em F Dm G
+Jesień w doliny przyszła dziś nad ranem
+C F E Am
+Buki czerwienią zabarwiły chmury
+F G C G
+Z latem się złotym właśnie pożegnałem
+[ref]
+C F G C
+We wtorek w schronisku po sezonie
+Am D G G7
+W doliny wczoraj zszedł ostatni gość
+C F E Am
+Za oknem plucha kubek parzy w dłonie
+F G C G
+I tej herbaty i tych gór mam dość
+[zwr]
+@repeat verse
+Szaruga niebo powoli zasnuwa
+Wiatr już gałęzie pootrząsał z liści
+Pod wiatr pod górę znowu sam zasuwam
+może w schronisku spotkam kogoś z bliskich
+@end
+[^ref]
+[zwr]
+@repeat verse
+Ludzie tak wiele spraw muszą załatwić
+A czas płynie wolno panta rhei
+Do siebie tylko już nie umiem trafić
+Kochać to więcej z siebie dać czy mniej
+@end
+[^ref]

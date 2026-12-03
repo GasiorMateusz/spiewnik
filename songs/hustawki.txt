@@ -1,0 +1,74 @@
+---
+title: Huśtawki
+artist: Kwiat Jabłoni
+key: D
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+D
+A czy przyroda kolebka
+A
+Myślała kiedyś dokładnie
+Hm
+Na co jej wielkie mamuty
+G
+Ani wygląda to ładnie
+A
+Ani z nich skóra na buty
+[zwr]
+@repeat verse
+Nie ma co pytać koledzy
+Robiła i tak jej wyszło
+Nikt nie wymyślał specjalnie
+Tego w czym żyć nam przyszło
+Uprzedzam o tym lojalnie
+@end
+[ref]
+@pattern chorus
+D
+Jeden jest rytm, jeden rytm
+A
+Jeden jest wydech i wdech
+Hm
+Nasyć się równym oddechem
+G
+Nasyć się dzisiaj za trzech, bo
+D
+Raz tylko dany ten czas
+A
+Ani on twój ani czyj
+Hm
+Z czasem się wszystko ustoi
+G
+Żyj na huśtawce żyj
+[zwr]
+@repeat verse
+Nie skacz tak zaraz na szyny
+Jeszcze nie o tę grasz stawkę
+W wesołym miasteczku dziewczyny
+Chcą z tobą iść na huśtawkę...
+Lepiej ci będzie z nimi
+@end
+[zwr]
+@repeat verse
+Pachnie tak mocno siano
+Kwiaty się gną od motyli
+Jeździ słońce po niebie
+Światło ucieka, ślad myli
+Miasteczko czeka na ciebie
+@end
+[ref]
+Jeden jest rytm...
+Raz tylko dany...
+[ref]
+@repeat chorus
+Jeden jest rytm, jeden rytm
+Jeden jest węgiel i tlen
+Zwykłą losu koleją
+Praca posiłek i sen
+Jeden przypada na dzień
+Świt jeden i jeden zmrok
+Pierwsi się łudzą nadzieją
+A drudzy równają krok
+@end

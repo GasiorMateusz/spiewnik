@@ -1,0 +1,61 @@
+---
+title: Pod sztokfiszem
+artist: Andrzej Korycki
+key: D
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+D F#m
+Świat nabił nas w butelkę
+G D
+Za naszą poniewierkę
+D F#m Em A7
+Za pieski los i pieski pieski wikt
+D F#m
+Dziś dymią wszystkie czuby
+G D
+Dziś śpiewa cały kubryk
+A7 F# Hm A
+panieneczki otwierajcie drzwi
+[ref]
+D A7 D
+Pod sztokfiszem parę chwil
+D A7 D
+Brzuch jak beczka w beczce gin
+D Hm E7 A7
+Nim na morze wypłyniemy znów na morze
+D F#m
+To jeszcze miła nalej mi
+G D
+Bo jutro bedzie gorzej
+A7 F# Hm A
+Jeśli się do jutra będzie żyć
+[zwr]
+@repeat verse
+Choć stale porty zmieniasz
+Jednaka wszędzie cena
+Gorzałki łyk jest droższy niż twój łeb
+Masz długi w czarciej kasie
+Więc nalej póki da się
+Z pełną kwartą dolę swoją klej
+@end
+[^ref]
+[ref]
+D F#m
+Pod sztokfiszem parę chwil
+G D
+Brzuch jak beczka w beczce gin
+D F#m Em A7
+Nim na morze wypłyniemy znów na morze
+D F#m
+To jeszcze miła nalej mi
+G D
+Bo jutro bedzie gorzej
+A7 F# Hm
+Jeśli się do jutra będzie żyć
+Em F# Hm
+Jeśli się do jutra będzie żyć
+A D
+Jeśli się do jutra będzie żyć
+G A D

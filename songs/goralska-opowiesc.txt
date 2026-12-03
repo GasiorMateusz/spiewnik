@@ -1,0 +1,54 @@
+---
+title: Góralska opowieść
+artist: Babsztyl, Paweł Kasperczyk
+key: D
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+D D7
+Kiedy góral umiera to góry z żalu sine
+G D
+Pochylają nad nim głowy jak nad swoim synem
+Em G D
+Las w oddali szumi mu odwieczną pieśń bukową
+Em G D
+A on długo sposobi się przed najdalszą drogą
+[zwr]
+@repeat verse
+Kiedy góral umiera to nikt nad nim nie płacze
+Siedzi czeka aż kostucha w okno zakołacze
+Oczy jeszcze raz uniesie do góry do nieba
+By pożegnać góry swoje by im coś zaśpiewać
+@end
+[ref]
+D Em
+Góry moje wierchy moje otwórzcie swe ramiona
+G D
+Niech na miękkim z mchu posłaniu cichuteńko skonam
+D Em
+Ojcze mój halny wietrze powiej ku północy
+G D
+Ciepłą drżącą swoją ręką zamknij zgasłe oczy
+Em
+Bym mógł w ziemię wrosnąć, strzelić potem
+G D
+Do słońca smreczyną
+Em G D
+I na zawsze szumieć już nad moją dziedziną
+[zwr]
+@repeat verse
+Kiedy góral umiera to dzwony mu nie grają
+Cicho wspina się pod bramy góralskiego raju
+Tylko strumień na kamieniach żałobną nutę składa
+Tylko nocka chmurnooka górom opowiada
+@end
+[^ref]
+[zwr]
+@repeat verse
+A gdy góral już umrze nikt nie układa baśni
+Tylko w niebie roziskrzonym mała gwiazdka gaśnie
+Ziemia twardą szorstką ręką tuli go do siebie
+By na zawsze już mógł zostać pod góralskim niebem
+@end
+[^ref]

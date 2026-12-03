@@ -1,0 +1,53 @@
+---
+title: Creep
+artist: Radiohead
+key: G
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+G H C Cm
+[zwr]
+@pattern verse
+G H
+When you were here before, couldn't look you in the eyes
+C Cm
+You're just like an angel, your skin makes me cry
+G H
+You float like a feather in a beautiful world
+C Cm
+I wish I was special, you're so fucking special
+[ref]
+@pattern chorus
+G H
+But I'm a creep, I'm a weirdo
+C Cm
+What the hell am I doing here? I don't belong here
+[zwr]
+@repeat verse
+I don't care if it hurts, I wanna have control
+I want a perfect body, I want a perfect soul
+I want you to notice when I'm not around
+You're so fucking special, I wish I was special
+@end
+[^ref]
+[ref]
+@repeat chorus
+Oooh, oooh, she's running out the door ...
+She's running out, she run, run, run ...
+@end
+G H
+Ruuuuuuuun ...
+C Cm
+Ruuuuuuuuuuun ...
+[zwr]
+G H
+Whatever makes you happy, whatever you want
+C Cm
+You're so fucking special, I wish I was special
+[ref]
+@repeat chorus
+But I'm a creep, I'm a weirdo
+What the hell am I doing here? I don't belong here
+@end
+G
+I don't belong here

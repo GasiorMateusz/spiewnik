@@ -1,0 +1,40 @@
+---
+title: Krakowski Spleen
+artist: Maanam
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am
+Chmury wiszą nad miastem, ciemno i wstać nie mogę
+Am
+Naciągam głębiej kołdrę, znikam, kulę się w sobie
+Dm
+Powietrze lepkie i gęste, wilgoć osiada na twarzach
+Am
+Ptak smętnie siedzi na drzewie, leniwie pióra wygładza
+[zwr]
+@repeat verse
+Poranek przechodzi w południe, bezwładnie mijają godziny
+Czasem zabrzęczy mucha w sidłach pajęczyny
+A słońce wysoko, wysoko świeci pilotom w oczy
+Ogrzewa niestrudzenie zimne niebieskie przestrzenie
+@end
+[ref]
+Am C
+Czekam na wiatr, co rozgoni
+C G
+Ciemne skłębione zasłony
+G Dm
+Stanę wtedy na raz
+Dm Am G
+Ze słońcem twarzą w twarz
+[zwr]
+@repeat verse
+Ulice mgłami spowite, toną w ślepych kałużach
+Przez okno patrzę znużona, z tęsknotą myślę o burzy
+A słońce wysoko, wysoko świeci pilotom w oczy
+Ogrzewa niestrudzenie zimne niebieskie przestrzenie
+@end
+[^ref]

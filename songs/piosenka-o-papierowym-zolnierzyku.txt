@@ -1,0 +1,60 @@
+---
+title: Piosenka o papierowym żołnierzyku
+artist: sł., muz. Bułat Okudżawa, tłum. Witold Dąbrowski
+key: Dm
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Dm
+Raz pewien żołnierz sobie żył
+Dm A7
+Odważny i zawzięty.
+A7
+Lecz cóż - zabawką tylko był,
+A7 Dm
+Z papieru był wycięty.
+[zwr]
+@repeat verse
+Choć zmieniać świat i zwalczać zło
+Niezmiennie był gotowy,
+Stał ciągle wśród zabawek, bo
+Był przecież papierowy.
+@end
+[ref]
+Dm A7
+ta tatata, ta tatata, ta tatata ta
+A7 Dm
+pum pum pum pum pum pum pum
+[zwr]
+@repeat verse
+I w ogień gotów był jak w dym
+Pójść za was bez namowy
+I mieliśmy sto pociech z nim -
+Był przecież papierowy.
+@end
+[zwr]
+@repeat verse
+Lecz nie ujawniał przed nim sztab
+Tajemnic swych wojskowych.
+A czemu tak? A temu tak,
+Że był on papierowy.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wyzywał los, w pogardzie miał
+Tchórzliwych maruderów
+I "Ognia! Ognia!"- ciągle łkał,
+A przecież był z papieru.
+@end
+[zwr]
+Dm
+Niejeden wódz już w ogniu znikł,
+Dm Gm7
+Niejeden szeregowy -
+A7
+I poszedł w ogień, zginął w mig
+A7 Dm
+Żołnierzyk papierowy.
+[^ref]

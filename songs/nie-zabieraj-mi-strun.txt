@@ -1,0 +1,32 @@
+---
+title: Nie zabieraj mi strun
+artist: sł. Marek Pampuch, muz. Janusz Kotarba
+key: Em
+tags: [Piosenki różne]
+---
+[ref]
+Em
+Nie zabieraj mi strun, nie zabieraj strun,
+G D
+Zostaw mi choć gitarę.
+Em G D
+Sześć mych strun starczy mi za cały świat.
+[zwr]
+@pattern verse
+Em G D
+Mogę Panie Ci oddać jeśli o to poprosisz,
+Em G D
+Wszystkie moje zmartwienia, smutki, troski i ból.
+Em G D
+Mogę nawet Ci oddać, jeśli tego zażądasz,
+Em G D
+Całą moją fortunę, ale nie bierz mi strun.
+[^ref]
+[zwr]
+@repeat verse
+A gdy kiedyś poczuję, że porzucić czas wszystko
+I z gitarą przystanę u raju bram.
+"Święty Piotrze" - tak powiem - "wiele w życiu zgrzeszyłem
+Zabierz mi prawie wszystko, ale nie bierz mi strun!"
+@end
+[^ref]

@@ -1,0 +1,32 @@
+---
+title: Modlitwa o wschodzie słońca
+artist: sł. Natan Tenenbaum, muz. Przemysław Gintrowski
+key: D
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+D G D G
+Każdy twój wyrok przyjmę twardy
+D A D A
+Przed mocą twoją się ukorzę
+D G D G
+Ale chroń mnie Panie od pogardy
+D A D A
+Od nienawiści strzeż mnie Boże
+[zwr]
+@repeat verse
+Wszak tyś jest niezmierzone dobro
+Którego nie wyrażą słowa
+Więc mnie od nienawiści obroń
+I od pogardy mnie zachowaj
+@end
+[zwr]
+E A E A
+Co postanowisz niech się ziści
+E H E H
+Niechaj się wola twoja stanie
+E A E A
+Ale zbaw mnie od nienawiści
+E H E H
+Ocal mnie od pogardy Panie

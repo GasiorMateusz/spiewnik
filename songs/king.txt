@@ -1,0 +1,68 @@
+---
+title: King
+artist: T.Love
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em
+Mówiono o nim King w mieście świętej Wieży
+G
+Pamiętam z podstawówki jak całował się z papieżem
+Em
+Przejeżdżał też sekretarz gdy przecinano wstęgę
+G
+Kingi poszedł na wagary pomarzyć o czymś innym
+Am Em
+Był zawsze trochę z boku
+Am Em
+Na bakier trochę był
+Am Em
+W szkole nikt nie wiedział
+H7
+Czym King naprawdę żył
+[zwr]
+@repeat verse
+To było trochę później już miał przyjaciółkę Ewę
+Mieszkali więc bez ślubu i klepali słodką biedę
+Dawali czasem czadu bo lubili lekkie dragi
+Znajomych było wielu wieczory i poranki
+Uważaj na sąsiadów swych,
+Bo lubią dawać cynk
+Ty wiesz, kto rządzi w mieście
+To biskup z komisarzem - King!
+@end
+[zwr]
+@repeat verse
+Tak mówił mu przyjaciel długi, chudy Lolo
+Kiedy wyszli na ulicę zapalić spliffa z colą
+Mam dosyć tego miasta, czerwono-czarnej mafii
+Czy mnie rozumiesz Lolo? Czy wiesz, co mnie trapi?
+Tymczasem blada Ewa
+Wytłumaczyć pragnie wszystko,
+Bo komisarz wszedł przez okno
+A spod łóżka wylazł biskup
+@end
+[zwr]
+@repeat verse
+Co masz w kieszeni King? Komisarz spytał w drzwiach
+Wy palicie wciąż to świństwo, mieliśmy wiele skarg
+A biskup łypie z boku to na Kinga, to na Ewę
+Wy żyjecie tu bezbożnie myślicie, że nic nie wiem
+Za posiadanie zielska
+Ty dostaniesz dziesięć latek
+Za nielegalny związek z nią
+Następnych parę kratek
+@end
+[zwr]
+@repeat verse
+Dziś Kingi siedzi w celi i wspomina dobre dni
+Napisał do papieża bardzo długi list
+Świąteczną wysłał kartkę do samego prezydenta
+Lecz nikt o nim już nie mówi nikt o nim nie pamięta
+Był zawsze trochę z boku
+Na bakier trochę był
+Właściwie nikt nie wiedział
+Czym King naprawdę żył
+@end

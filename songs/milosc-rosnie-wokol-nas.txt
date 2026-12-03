@@ -1,0 +1,65 @@
+---
+title: Miłość rośnie wokół nas
+artist: muz. Elton John
+key: F
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+F C
+Czuję co się święci
+F C
+Opętał ich zły duch
+F Am
+Dam głowę, że w tym naszym trio
+F G
+zostanie tylko dwóch
+[zwr]
+@repeat verse
+Ta noc karesom sprzyja
+Miłosny tchnęła czar
+W tej sytuacji romantycznej
+Co będzie strach się bać
+@end
+[ref]
+C G Am F
+Miłość rośnie wokół nas
+C F G
+W spokojną jasną noc
+F C Am G F
+Nareszcie świat zaczyna w zgodzie żyć
+F Dm G
+Magiczną czując moc
+[zwr]
+@repeat verse
+Jak mam jej wyznać miłość?
+Jak wytłumaczyć mam
+Kim jestem, co się stało? Nie wiem,
+Co robić nie wiem sam
+@end
+[zwr]
+@repeat verse
+Jest tak zamknięty w sobie
+Lecz nie uwierzę, że
+Nie będzie królem skoro ma
+Królewski ton i gest
+@end
+[^ref]
+[ref]
+D A Hm G
+Miłość rośnie wokół nas
+D G A
+Jej zapach jest tuż tuż
+G D Hm A G
+Kochać to pokonać troski swe
+G D A
+Przetrwać pośród burz
+[zwr]
+D A Hm G
+Jeżeli on zakocha się
+D G A
+Nasze sielskie dni
+G D Hm A G
+Odchodzą w dal i nie ma rady
+G A D
+Już po nim, czas na łzy

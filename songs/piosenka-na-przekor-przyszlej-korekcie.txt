@@ -1,0 +1,55 @@
+---
+title: Piosenka na przekór przyszłej korekcie
+artist: sł. Krystyna Bernt, muz. Maciej Rzeźnikowski
+key: C
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+C
+W starym, uczniowskim zeszycie
+E7
+Na przekór przyszłej korekcie
+Am
+Napisałem: kocham cię życie,
+D7 G
+Będę Cię szukał w niebie i w piekle.
+[zwr]
+@repeat verse
+Wezmę za dobrą monetę
+Śmiechy i drobne uśmiechy
+Życie, za tobą wszędzie ucieknę
+W nieba i czyśćce piekielne!
+@end
+[ref]
+Am G
+I aż na górskich szczytach i w morza otchłaniach
+Am G
+W nocy mrokach i świtach
+Am G Am
+Będę szczęście doganiał,
+F G A
+Będę szczęście witał!
+[zwr]
+@repeat verse
+Jak szklankę mleka i kufel piwa
+Wielkim cię haustem wypiję
+Widzisz, ja wcale się nie zgrywam
+Żyję – bo kocham, kocham – bo żyję!
+@end
+[zwr]
+@repeat verse
+Niech się wali piekło w posadach,
+Niech się niebo rozgwieżdża
+Coś ma się udać – niech więc się uda!
+Jutro w góry wyjeżdżam!
+@end
+[^ref]
+[zwr]
+@repeat verse
+Życie szalone i życie szare
+Szczęścia za mało i ponad miarę
+Pożółkły, stary uczniowski zeszycie…
+A przecież kocham cię życie.
+@end
+[^ref]

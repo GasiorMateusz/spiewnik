@@ -1,0 +1,49 @@
+---
+title: Modlitwa wędrowców
+artist: Myśli Rozczochrane Wiatrem Zapisane
+key: Am
+tags: [Piosenki turystyczne]
+---
+[ref]
+Am Dm Am
+I daj nam, Panie, odkryć nowy szlak
+Dm Em Dm Am
+śpiewać połoninom wśród rzek i polnych traw
+[zwr]
+@pattern verse
+Am Dm Em Am
+Kiedy z cichą jutrzenką wyruszymy w drogę,
+F G Am
+rozpal w sercach wędrowców żywy, jasny ogień
+Am Dm Em Am
+Ty, co z nieba spoglądasz, stopy nasze prowadź,
+Am Dm Em Am
+kroki miej w opiece, od złego nas zachowaj
+[zwr]
+@repeat verse
+Ukaż Twe drogowskazy, wszak szlak włóczęgów znasz
+I bądź pochwalony, Panie, przez brata wiatr
+niech sławi Cię wierzba, łza jej rzewna,
+drewniana kapliczka, Madonna starocerkiewna
+@end
+[zwr]
+@repeat verse
+Niech gwiazdy i księżyc, zorza poranna
+ślą przez doliny radosne ‘Hosanna’
+a gdy ptaki podniebne znużą się lotem
+niechaj łany pszenicy wielbią Ciebie złotem
+@end
+[zwr]
+@repeat verse
+O powrot z wędrowki modlić nam się trzeba...
+Spraw, o Miłosierny, by nie zabrakło chleba!
+a gdy wargi strumieniom spierzchną z pragnienia,
+hołd niech Ci oddaje spękana Matka Ziemia
+@end
+[zwr]
+@repeat verse
+Kiedy powieki zamkniemy pod sennym kurhanem
+na drugą stronę słońca wprowadź nas, o Panie
+A gdy lasy zastygną w świętym milczeniu
+niech wieki schylą głowy w niemym uwielbieniu
+@end

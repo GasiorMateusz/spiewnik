@@ -1,0 +1,55 @@
+---
+title: Kiler
+artist: Elektryczne gitary
+key: D
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+D
+To, co się dzieje naprawdę nie istnieje,
+Em A D
+Więc nie warto mieć niczego, tylko karmić zmysły.
+D
+Będzie co ma być. Już wiem, że stąd nie zwieję
+Em A D
+Poczekam i popatrzę, nie cofnę kijem Wisły.
+[ref]
+Hm F#m Em A
+Już tylko Kiler, o sobie tylko tyle
+Hm F#m Em A
+Wiem co za ile, nie muszę dbać o bilet.
+Hm F#m Em A
+Mam wszystko w tyle, są czasem takie chwile,
+Hm F#m Em A
+Że się nie mylę, choć wcale nie wiem ile.
+[ref]
+@pattern chorus
+G D A
+Nie kiwnąłem nawet palcem, by się znaleźć w takiej walce.
+G D A
+Teraz w pace swe ostatnie resztki imidżu tracę.
+[zwr]
+@repeat verse
+Co się ze mną dzieje, naprawdę nie istnieję,
+Więc nie warto tak się bronić, tylko lecieć z wiatrem.
+Poczekam, popatrzę - zrozumiem więcej.
+I wtedy wreszcie sam też włączę się do akcji.
+@end
+[^ref]
+[ref]
+@repeat chorus
+Nie kiwnąłem nawet palcem, by się znaleźć w takiej walce.
+Teraz w pace swe ostatnie resztki imidżu tracę.
+@end
+[ref]
+Hm F#m Em
+Już tylko Kiler, podniosłem bilet, wracam za chwilę,
+A Hm
+Nie dbam o bagaż,nie dbam o bilet.
+F#m Em A
+Już tylko Kiler, mówię, o, o.
+Hm F#m Em A
+Mam wszystko w tyle, wiem co za ile, może się mylę,
+Hm F#m Em A
+To chyba thriller...

@@ -1,0 +1,48 @@
+---
+title: Zawsze tam gdzie ty
+artist: Lady Pank
+key: C
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+C Am G
+Zamienię każdy oddech w niespokojny wiatr,
+C Am G
+By zabrał mnie z powrotem tam, gdzie masz swój świat.
+C Am G
+Poskładam wszystkie szepty w jeden ciepły krzyk.
+C Am G
+Żeby znalazł się aż tam, gdzie pochowałaś sny.
+[ref]
+F G
+Już teraz wiem, że dni są tylko po to
+C Am
+By do ciebie wracać każdą nocą złotą
+F G
+Nie znam słów, co mają jakiś większy sens
+C Am
+Jeśli tylko jedno, jedno tylko wiem
+F G
+Być tam, zawsze tam gdzie ty.
+[zwr]
+@repeat verse
+Nie pytaj mnie o jutro, ta za tysiąc lat.
+Płyniemy białą łódką w niezbadany czas.
+Poskładam nasze szepty w jeden ciepły krzyk,
+By już nie uciekły nam, by wysuszyły łzy.
+@end
+[^ref]
+[ref]
+C Am
+Budzić się i chodzić spać we własnym niebie
+F G
+Być tam, zawsze tam, gdzie ty
+C Am
+Żegnać się co świt i wracać znów do ciebie
+F G
+Być tam, zawsze tam, gdzie ty.
+C Am
+Budzić się i chodzić spać we własnym niebie
+F G
+Być tam, zawsze tam, gdzie ty

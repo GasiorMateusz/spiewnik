@@ -1,0 +1,50 @@
+---
+title: Koń na białym rycerzu
+artist: Nocny Kochanek
+key: Dm
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+Dm C Dm C
+B F Gm A
+[zwr]
+@pattern verse
+Dm C
+Samotna, w wieży zamknięta
+Dm C
+Z głodu, przestała już jeść
+B F
+Między udami, gdzie kiedyś wiatr hulał
+Gm A
+Rozciąga się pajęcza sieć
+Dm C
+Minęło dokładnie lat pięćdziesiąt parę
+Dm C
+A może nawet i mniej
+B F
+I choć się niewielu starało
+Gm A Dm
+To żaden nie uwolnił jej
+[ref]
+Dm C Dm C
+B F Gm A
+[zwr]
+@repeat verse
+Wierzy głęboko, że zobaczy w wieży
+Tego, o którym wciąż śni
+Wie, że się rzuci na niego jak zwierzę
+Gdy ten przerwie pajęczą nić
+Dziwne stękanie się nagle rozlega
+Czyżby to ktoś wspinał się?
+Przez okno Księżniczka dostrzega
+Konia co rży czy też rżnie ...
+@end
+[ref]
+Dm C Dm
+To był koń na białym rycerzu
+Dm C
+Na białym rycerzu był koń
+B F
+To był koń na białym rycerzu
+Gm A Dm
+Na białym rycerzu był koń

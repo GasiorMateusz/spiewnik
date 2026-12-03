@@ -1,0 +1,36 @@
+---
+title: O chlebie i winie
+artist: Voo Voo
+key: E
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+E H A
+Jest piąta rano - noc boryka się z dniem
+E H A
+Nasze dusze rozbrykane niełatwo znajdą sen
+[zwr]
+@repeat verse
+A życie zastyga szarą mazią otulone -
+- to czas się zatrzymał - Chronos zasnął zmęczony
+@end
+[zwr]
+@repeat verse
+Jest piąta rano - noc boryka się z dniem
+Nic się nie zdarzyło i już nie zdarzy się
+@end
+[zwr]
+@repeat verse
+Nasze dusze już spokojne z jedną nogą w niebie
+A więc można tak żyć tylko o winie i chlebie
+@end
+[zwr]
+@repeat verse
+To godzina, w której rośnie trawa
+A myśli się starzeją
+@end
+E H A
+A twoje oczy koloru kawy
+E H A
+Nawet w tej chwili nie dorośleją...

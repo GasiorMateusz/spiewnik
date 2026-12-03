@@ -1,0 +1,65 @@
+---
+title: Nim wstanie dzień
+artist: sł. Agnieszka Osiecka, muz. Krzysztof Komeda
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+Am Em Am
+Ze świata czterech stron,
+Am Em Am
+Z jarzębinowych dróg,
+Em Am C D
+Gdzie las spalony, wiatr zmęczony, noc i front.
+Am D
+Gdzie nie zebrany plon,
+D Em
+Gdzie poczerniały głóg,
+Am
+Wstaje dzień
+[zwr]
+@pattern verse
+Am D Am
+Słońce przytuli nas do swych rąk
+C D Am
+I spójrz - ziemia ciężka od krwi,
+Am D Am G Am
+Znowu urodzi nam zboża łan, złoty kurz.
+Am D Am
+Przyjmą kobiety nas pod swój dach
+C D Am
+I spójrz - będą śmiać się przez łzy.
+Am D Am D
+Znowu do tańca ktoś zagra nam.
+C
+Może już
+[ref]
+@pattern chorus
+Am G
+Za dzień, za dwa,
+G C
+Za noc, za trzy,
+Am
+Choć nie dziś.
+[zwr]
+@repeat verse
+Chleby upieką się w piecach nam.
+I spójrz - tam gdzie tylko był dym,
+Kwiatem zabliźni się wojny ślad, barwą róż.
+Dzieci urodzą się nowe nam.
+I spójrz - będą śmiać się, że my
+Znów wspominamy ten podły czas
+Porę burz.
+@end
+[ref]
+@repeat chorus
+Za dzień, za dwa,
+Za noc, za trzy,
+Choć nie dziś.
+@end
+Am G
+Za noc, za dzień,
+G C
+Doczekasz się,
+Am
+Wstanie świt.

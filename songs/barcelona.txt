@@ -1,0 +1,57 @@
+---
+title: Barcelona
+artist: Pectus
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em
+To był sen, piękny sen
+D
+W Barcelonie, w San Andre
+C
+Coś mi mówi: ”Życie zmień!”
+H7
+Tylko słońce, wino, śpiew
+Em
+W sercu pusto, nie ma nic
+D
+To, co było, miało być
+C
+Tylko przyjaźń, która trwa
+H7
+W Barcelonie, bliżej gwiazd
+[ref]
+Em
+Szczęście jest tak bardzo blisko
+D
+Jeśli tego chcesz
+C
+Marzeniami zbuduj przyszłość
+H7
+Swój własny los
+[zwr]
+@repeat verse
+To był sen, piękny sen
+W Barcelonie, w San Andre
+Czy panie mają wspólny cel?
+Komu kłamstwo? Komu śmiech?
+Trzeba mocno wierzyć, że
+Miłość najważniejsza jest
+Bliżej słońca, bliżej gwiazd
+Tutaj wszystko może się stać
+@end
+[^ref]
+[zwr]
+@repeat verse
+To był sen, wspomnień sen
+O Barcelonie, w San Andre
+Nowa miłość liczy się
+Może była, może nie
+W kieszeniach tylko grosze trzy
+Których nie zabierze nikt
+Przyjaźni, co w gałęziach gra
+W Barcelonie, bliżej gwiazd
+@end
+[^ref]

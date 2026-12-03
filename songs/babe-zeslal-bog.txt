@@ -1,0 +1,30 @@
+---
+title: Babę zesłał Bóg
+artist: Renata Przemyk
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am
+Babę zesłał Bóg, raz mu wyszedł taki cud
+Dm Am
+Babę zesłał Bóg, coś innego przecież mógł
+F E F E
+Żeby dobrze zrobić wam, żeby dobrze zrobić wam
+Am
+Babę zesłał Pan
+[zwr]
+@repeat verse
+Bóg też chłopem jest, świadczy o tym jego gest
+Bóg też chłopem jest, tak jak swing i blues, i jazz
+Żeby z baby ciągle drwić, żeby z baby ciągle drwić
+Trzeba chłopem być
+@end
+[zwr]
+@repeat verse
+Bóg Ci zesłał mnie, byś miał kogoś w noc i dzień
+Bóg Ci zesłał mnie, i się z tego tylko ciesz
+Z woli nieba jestem tu, z woli nieba jestem tu
+Więc się do mnie módl
+@end

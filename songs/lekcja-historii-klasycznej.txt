@@ -1,0 +1,42 @@
+---
+title: Lekcja historii klasycznej
+artist: Jacek Kaczmarski
+key: E
+tags: [Jacek Kaczmarski]
+---
+[ref]
+E H
+Galia est omnis divisa in partes tres
+F#m G#
+Quorum unam incolunt Belgae aliam Aquitani
+C#m A
+Tertiam qui ipsorum lingua Celtae nostra Galli appellantur
+E H E A E H
+Ave Caesar morituri te salutant
+[zwr]
+@pattern verse
+E H
+Nad Europą twardy krok legionów grzmi
+F#m G#
+Nieunikniony wróży koniec republiki
+C#m A
+Gniją wzgórza galijskie w pomieszanej krwi
+E H E A E H
+A Juliusz Cezar pisze swoje pamiętniki
+[^ref]
+[zwr]
+@repeat verse
+Pozwól Cezarze gdy zdobędziemy cały świat
+Gwałcić rabować sycić wszelkie pożądania
+Proste prośby żołnierzy te same są od lat
+A Juliusz Cezar milcząc zabaw nie zabrania
+@end
+[^ref]
+[zwr]
+@repeat verse
+Cywilizuje podbite narody nowy ład
+Rosną krzyże przy drogach od Renu do Nilu
+Skargą, krzykiem i płaczem rozbrzmiewa cały świat
+A Juliusz Cezar ćwiczy lapidarność stylu
+@end
+[^ref]

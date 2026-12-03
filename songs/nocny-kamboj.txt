@@ -1,0 +1,72 @@
+---
+title: Nocny kamboj
+artist: Jacek Kaczmarski
+key: C
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+(tekst po polsku, angielsku, rosyjsku i łódzku)
+[zwr]
+@pattern verse
+C
+Kiedy kamboj nie ma konia
+C7
+Kiedy kamboj nie ma konia
+F G C
+Nie wie po co żyje po co jest
+[ref]
+@pattern chorus
+F G
+Jedź do miasta wielkiego
+C Em Am
+Do wielkiego miasta jedź
+F G C
+Tam kambojom bez konia łatwiej żyć
+F G C Em Am
+Zapytają cię ludzie: Gdzie jest twój koń?
+F G C
+Powiedz by się nie przypierdalali doń
+[zwr]
+@repeat verse
+Łen de kamboj hez noł horsez,
+Łen de kamboj hez noł horsez,
+Hi dazynt noł how tu bi or not tu bi.
+@end
+[ref]
+@repeat chorus
+Lets goł tu big siti,
+Tu big siti lets goł
+Der łidałt horsez is izjer tu liw.
+End dej łil esk ju
+Wer iz jor hors
+@end
+End ju enser "Kis maj es"
+[zwr]
+@repeat verse
+Niet łoszadi u kamboja,
+Niet łoszadi u kamboja,
+On nie znajet kak jemu żyt'
+@end
+[ref]
+@repeat chorus
+Ujezżaj w balszoj gorad,
+W balszoj gorad ujezżaj,
+Tam kambojom bez łoszadi liegczie żyt'
+Budu sprasziwat' ludi -
+Gdzie łoszad' twaja,
+@end
+Niet łoszadi, ni szczastia ni chuja.
+[zwr]
+@repeat verse
+Kiedy aktor nie ma rola,
+Kiedy aktor nie ma rola,
+Nie wie, po co żyje, po co jest.
+@end
+[ref]
+@repeat chorus
+Jedź do miasta małego,
+Do małego miasta - jedź,
+Tam aktorom bez rola łatwiej żyć.
+Zapytają koledzy - gdzie sukces twój,
+"Sukces mój, biznes mój I taki..."
+@end

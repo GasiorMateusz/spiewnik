@@ -1,0 +1,39 @@
+---
+title: Mgła
+artist: Jagoda Ciszewska
+key: G
+tags: [Autorskie]
+---
+[zwr]
+@pattern verse
+G F# Hm
+Zapukał do mnie ptak
+G F# Hm
+Co w ogrodzie swoje gniazdo ma
+G F# Hm
+Czemu stoisz w drzwiach zapytał
+G F# Hm
+Rozwiń skrzydła odleć w dal
+[ref]
+G A Hm
+Jak mgła unosi się nad ziemią
+G A G F#
+Gdy inni jeszcze śpią, albo jeszcze nie śpią
+Em F# Hm
+Razem z rosą zawsze witaj nowy dzień
+[zwr]
+@repeat verse
+Zapukał do mnie wiatr
+Choć niewidzialny powiewem daje znak
+Porwać mi się daj, wyszeptał
+Hulajmy razem, odrzekłam tak
+@end
+[^ref]
+[zwr]
+@repeat verse
+Zapukał do mnie deszcz
+Ze smutku uronił na szybie łzy
+Odleć dokąd chcesz, zapłakał
+Przezroczysta nie spadnij chociaż ty
+@end
+[^ref]

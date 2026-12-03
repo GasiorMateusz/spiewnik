@@ -1,0 +1,45 @@
+---
+title: Sobie leżeć na łące
+artist: Jagoda Ciszewska
+key: Em
+tags: [Autorskie]
+---
+[zwr]
+@pattern verse
+Em C D Hm
+Na próżno próbuję stąd myślami uciec daleko
+Em C D H
+Za późno stawiam krok, autobus dawno odjechał
+C D
+I nie wiem jak
+Hm Em
+Oszukać czas
+C D Em
+Rzucić wszystko, bo chciałbym tak
+[ref]
+Em Am
+Sobie leżeć na łące
+D Em
+Na kocu z kwiatów, ziół
+Em Am
+Żeby grzało mnie słońce
+D Em
+Zgadywać kształty chmur
+[zwr]
+@repeat verse
+W snach nawet nie zdarza się, że autobus zawraca
+Już na mnie czeka dom, wygoda, rutyna i praca
+I nie wiem jak
+Oszukać czas
+Rzucić wszystko, bo chciałbym tak
+@end
+[^ref]
+[zwr]
+@repeat verse
+To dziwne, nie jestem sam, na przystanku znajome twarze
+Autostop zgarnął nas, z nimi się wreszcie odważę
+Teraz wiem jak
+Oszukać czas
+Rzucić wszystko, bo chciałbym tak
+@end
+[^ref]

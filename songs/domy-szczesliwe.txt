@@ -1,0 +1,62 @@
+---
+title: Domy szczęśliwe
+artist: sł. Aleksandra Bacińska, muz. Maciej Rzeźnikowski
+key: A
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+A H C#m
+W naszym domu z  radością dziecięcą
+D A Hm
+Uśmiechają się w lustrach twarze
+D A Hm
+Na szlachetnych półkach książęcych
+Emaj7 Cm
+Książkom jeszcze wciąż chce się marzyć
+[zwr]
+@repeat verse
+Chleb się piecze, bo piec się lubi
+Pachnie miodem, tulipanami
+Nawet, jeśli czapkę gdzieś zgubisz
+Ciepło znajdziesz między słowami
+@end
+[ref]
+F#
+Bo są jeszcze domy szczęśliwe
+C#m
+Niezależnie od liczby pokoi
+E
+W których drzemią dżemy ze śliwek
+Hm D F#
+Lampy w kącie za karę nie stoją
+[zwr]
+@repeat verse
+Na podłodze jasno drewnianej
+Dywan leży do góry brzuchem
+A na stole niepostrącane
+Leżą sobie rozmów okruchy
+@end
+[zwr]
+@repeat verse
+Głosy snują się już od rana
+Harmonijne jak flażolety
+W takiej kuchni, uwierz kochany
+Wciąż na życie ma się apetyt
+@end
+[^ref]
+[zwr]
+@repeat verse
+Oczy się odszukać potrafią
+I kanapa wie, po co stoi
+Rzeczy ważne jak swetry w szafie
+Układają się tam powoli
+@end
+[zwr]
+@repeat verse
+Gość jak Bóg w dom niefrasobliwie
+W ugoszczoną zachodzi w głowę
+Skąd się biorą domy szczęśliwe
+Niekoniecznie przecież bukowe
+@end
+[^ref]

@@ -1,0 +1,83 @@
+---
+title: Jeszcze w zielone gramy
+artist: Wojciech Młynarski
+key: Hm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Hm
+Przez kolejne grudnie, maje
+A
+Człowiek goni jak szalony
+D
+A za nami pozostaje
+F#
+Sto okazji przegapionych
+Hm
+Ktoś wytyka nam co chwilę
+A
+W mróz czy w upał, w zimie, w lecie
+D
+Szans nie dostrzeżonych tyle
+F#
+I ktoś rację ma, lecz przecież
+[ref]
+@pattern chorus
+Hm D
+Jeszcze w zielone gramy, jeszcze nie umieramy
+Em F#
+Jeszcze któregoś ranka odbijemy się od ściany
+Hm D
+Jeszcze wiosenne deszcze obudzą ruń zieloną
+Em F#
+Jeszcze zimowe śmieci na ogniskach wiosny spłoną
+Hm D
+Jeszcze w zielone gramy, jeszcze wzrok nam się pali
+Em F#
+Jeszcze się nam pokłonią ci, co palcem wygrażali
+Hm D
+My możemy być w kłopocie, ale na rozpaczy dnie
+Em F#
+Jeszcze nie, długo nie
+[zwr]
+@repeat verse
+Więc nie martwmy się, bo w końcu
+Nie nam jednym się nie klei
+Ważne, by choć raz na końcu
+Mieć dyktando u nadziei
+Żeby w serca kajeciku
+Po literkach zanotować
+I powtarzać sobie cicho
+Takie prościuteńkie słowa
+@end
+[ref]
+@repeat chorus
+Jeszcze w zielone gramy, jeszcze nie umieramy
+Jeszcze się spełnią nasze, piękne sny, marzenia plany
+Tylko nie ulegajmy przedwczesnym niepokojom
+Bądźmy jak stare wróble, które stracha się nie boją
+Jeszcze w zielone gramy, choć skroń niejedna siwa
+Jeszcze sól będzie mądra a oliwa sprawiedliwa
+Różne drogi nas prowadzą, lecz ta, która w przepaść rwie
+Jeszcze nie, długo nie
+@end
+[ref]
+Hm D
+Jeszcze w zielone gramy, chęć życia nam nie zbrzydła
+Em F#
+Jeszcze na strychu każdy klei połamane skrzydła
+Hm D
+I myśli sobie Ikar co nie raz już w dół runął
+Em F#
+Jakby powiało zdrowo, to bym jeszcze raz pofrunął
+Hm D
+Jeszcze w zielone gramy, choć życie nam doskwiera
+Em F#
+Gramy w nim swoje role naturszczycy bez suflera
+Hm
+W najróżniejszych sztukach gramy,
+D
+lecz w tej, co się skończy źle
+Em F#
+Jeszcze nie, długo nie!

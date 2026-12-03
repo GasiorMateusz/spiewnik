@@ -1,0 +1,70 @@
+---
+title: Zrobię mężczyzn z was
+artist: muz. Matthew Wilder
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em D G Am D
+Brać się do roboty, wroga bić już czas
+Em D G Am D
+Widzę zamiast mężczyzn mnóstwo bab wśród was
+C D
+Takiej bandy nikt nie zlęknie się
+G Am
+Zadrżyjcie więc na dźwięk tych słów
+C D Em
+Mężczyzn z was wkrótce sam zrobię znów
+[zwr]
+@repeat verse
+Z wierzchu masz być skałą, ma się żar w niej tlić
+Każdy bój zwyciężysz; zawsze tak ma być
+Dziś, gdy widzę was, niedobrze mi
+Lecz wytężcie wreszcie słuch
+Mężczyzn z was wkrótce sam zrobię znów
+@end
+[ref]
+C
+Co chwila coś zatyka mnie!
+D
+Ja ostatnio czuję dreszcze!
+Em Hm
+Nieraz z wuefu wiałem, byłem kłam
+C
+Ten gość dał im nieźle w kość!
+D
+Może mnie nie przejrzał jeszcze?
+Em Hm
+Nie chodziłem na pływalnię, to był błąd!
+[ref]
+C D Em
+(Silny bądź) Musicie być jak szalona rzeka
+C D Em
+(Silny bądź) Jak tajfun, który obali mur
+C D Em
+(Silny bądź) A równocześnie tak tajemniczy
+C D Em
+Jak księżyc co wygląda tu zza chmur
+[zwr]
+F#m E A Hm E
+Blisko już do walki, naprzód gna ten czas
+F#m E A Hm E
+Tylko twardy rozkaz łączy mnie i was
+D E
+Lepiej odejdź, bo dla ciebie brak miejsca
+A Hm
+Więc gnaj stąd co tchu
+D E F#m
+Z ciebie nic nie da się zrobić tu!
+[ref]
+D E F#m
+(Silny bądź) Musicie być jak szalona rzeka
+D E F#m
+(Silny bądź) Jak tajfun, który obali mur
+D E F#m
+(Silny bądź) A równocześnie tak tajemniczy
+D E F#m
+Jak księżyc co wygląda tu zza chmur
+[ref]
+(Silny bądź) Musicie być ...

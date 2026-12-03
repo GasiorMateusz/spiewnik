@@ -1,0 +1,57 @@
+---
+title: "We Didn't Start the Fire"
+artist: Billy Joel
+key: G
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+G D
+Harry Truman, Doris Day, Red China, Johnnie Ray
+Em C
+South Pacific, Walter Winchell, Joe DiMaggio
+G D
+Joe McCarthy, Richard Nixon, Studebaker, television
+Em C
+North Korea, South Korea, Marilyn Monroe
+[zwr]
+@repeat verse
+Rosenbergs, H-bomb, Sugar Ray, Panmunjom
+Brando, "The King and I", and "The Catcher in the Rye"
+Eisenhower, Vaccine, England's got a new queen
+Marciano, Liberace, Santayana, goodbye
+@end
+[ref]
+G D
+We didn't start the fire
+Em C
+It was always burning, since the world's been turning
+G D
+We didn't start the fire
+Em C
+No, we didn't light it, but we tried to fight it
+[zwr]
+@repeat verse
+Joseph Stalin, Malenkov, Nasser and Prokofiev
+Rockefeller, Campanella, Communist Bloc
+Roy Cohn, Juan Peron, Toscanini, Dacron
+Dien Bien Phu falls, "Rock Around the Clock"
+@end
+[zwr]
+@repeat verse
+Einstein, James Dean, Brooklyn's got a winning team
+Davy Crockett, Peter Pan, Elvis Presley, Disneyland
+Bardot, Budapest, Alabama, Krushchev
+Princess Grace, Peyton Place, Trouble in the Suez
+@end
+[^ref]
+[zwr]
+C A
+Little Rock, Pasternak, Mickey Mantle, Kerouac
+Em D
+Sputnik, Chou En-Lai, "Bridge on the River Kwai"
+C A
+Lebanon, Charles de Gaulle, California baseball
+Em D
+Starkweather homicide, children of thalidomide
+[^ref]

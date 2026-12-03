@@ -1,0 +1,90 @@
+---
+title: W piwnicy u dziadka
+artist: Happysad
+key: C
+tags: [Polski rock]
+---
+[zwr]
+C Am
+Pamiętasz to miejsce w piwnicy u dziadka
+C Am
+Kiedy przychodziła jesień zrzucali tam węgiel i jabłka
+Dm G C
+I tam całowaliśmy się pierwszy raz
+[zwr]
+@pattern verse
+C
+Brałem wtedy Twoje ręce
+Am
+I kładłem je sobie na twarz
+C
+A skronie pulsowały gęściej
+Am
+Gdy dłonie masowały lędźwie
+C
+No a na górze szalała burza
+Am
+I wiatr z miejsca na miejsce przeganiał piach
+C
+Kałuże wypiły podwórze do cna
+Am
+A buda ganiała psa
+[ref]
+Dm G C
+No gdzie było nam tak bezpiecznie jak tam?
+[zwr]
+@repeat verse
+A kiedy przychodziła zima
+I w mig w czarno-biały zmieniał się świat
+Lizaliśmy paprocie na szybach
+A mróz trzaskał jak bat
+No a jeśli wychylaliśmy nosa
+No to tylko na moment nad staw
+A coby rybom podać tlen
+No ale póki jeszcze był dzień wracaliśmy pod dach
+@end
+[^ref]
+[zwr]
+@repeat verse
+A na wiosnę i letnie dni radosne
+Biegliśmy co świt na sad
+I tam zwykle chichraliśmy się w głos
+Kiedy rosa łaskotała nas po stopach
+Podsadzałem Cię wtedy na wiśnie
+No i stamtąd strzelaliśmy do wron
+A pestki to była nasza broń
+A pestki to była nasza broń
+@end
+C
+Tak, pestki to była nasza broń
+Am
+A dom to schron był nasz
+[^ref]
+[zwr]
+@repeat verse
+A teraz, teraz to jest wojna
+I dzień za dniem coraz bardziej kończy się świat
+Kolejna armia bogobojna
+Nie wiedzieć czemu upatrzyła sobie nas
+Strzelają do nas jak do wron
+Tyle że z ostrej broni ze wszystkich stron
+Kwiaty we włosach potargał wiatr
+Jak smród po gaciach lata za nami strach
+@end
+[zwr]
+@repeat verse
+No a my, a my to się nie znamy już prawie
+Czasem napiszesz coś zza oceanu
+Jakieś myśli ledwie poukładane
+Wrzucisz mi do skrzynki ze spamem
+Ale któregoś pięknego dnia
+Zaraz przed tym jak wszystko trafi szlag
+Ja sięgnę do pamięci dna
+No i stamtąd wyciągnę ten ślad
+@end
+[ref]
+Dm G C Cmaj7
+Bo gdzie było nam tak bezpiecznie jak tam?
+[ref]
+Dm G C
+No bo gdzie było nam tak bezpiecznie jak tam?

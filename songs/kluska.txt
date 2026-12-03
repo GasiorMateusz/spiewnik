@@ -1,0 +1,70 @@
+---
+title: Kluska
+artist: Ranko Ukulele
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G Hm7
+Pytam Cię mój drogi dlaczego tak nie mogę
+Em A
+Spakować się nad ranem wyruszyć w daleką drogę
+G Hm7
+Wyglądać przy tym cudnie niezależnie od pogody
+Em A
+Z włosami pięknymi i po wyjściu z zimnej wody
+[zwr]
+@repeat verse
+Pytam Cię gdzie podziała się ta kobieca siła
+Z którą w obcasach Mount Everst bym zdobyła
+Zastanawiasz się nad tymi pytaniami kilka dni
+Aż piątego dnia nad ranem nagle odpowiadasz mi
+@end
+[ref]
+@pattern chorus
+G Hm7
+Bo jesteś kluską po prostu kluską
+Em A
+Choć bardzo starasz się wyglądać na istotę ludzką
+G Hm7
+Tak naprawdę jesteś pierogiem
+Em A
+Najchętniej cały dzień leżałabyś odłogiem
+[ref]
+@repeat chorus
+Dlatego każdy wieczór kiedy słońce znika
+Zawijasz się w koc i zamieniasz w naleśnika
+Bo bycie kluską właśnie tak wygląda
+Przynajmniej kluska z Ciebie jest porządna
+@end
+La la la
+[zwr]
+@repeat verse
+Teraz już wiem dlaczego zamiast mięśni mam ciasto
+A najlepszy makijaż dla mnie to masło
+Wiem dlaczego moje nogi wyglądają jak serdelki
+Gdy staram się włożyć jakieś zgrabne pantofelki
+@end
+[zwr]
+@repeat verse
+Gdy pod kołdrą zapadam w zimowy sen
+Na moich ustach jeszcze widać dżem
+Dlatego gdy znajomi zapraszają na przygodę
+Bez wahania odpowiadam że nie mogę
+@end
+[ref]
+@repeat chorus
+Bo jestem kluską po prostu kluską
+Choć bardzo staram się wyglądać na istotę ludzką
+Tak naprawdę jestem pierogiem
+Najchętniej cały dzień leżałabym odłogiem
+@end
+[ref]
+@repeat chorus
+Dlatego każdy wieczór kiedy słońce znika
+Zawijam się w koc i zamieniam w naleśnika
+Bo bycie kluską właśnie tak wygląda
+Przynajmniej kluska ze mnie jest porządna
+@end
+La la la

@@ -1,0 +1,56 @@
+---
+title: Aniołom szepnij to
+artist: Sanah
+key: C
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C G Am F
+Ile ja bym dała, by widzieć ciebie znów
+C G Am F
+Ile niewypowiedzianych mam w głowie słów
+C G Am F
+I czy nie zimno, czy nie zimno ci tam?
+C G Am F
+Tak mało dałeś sobie szans
+[ref]
+@pattern chorus
+C G Am F
+Już jest po, więc aniołom szepnij to
+C G Am F
+Że tęskni ktoś za dotykiem twoich rąk
+C G Am F
+Że głodowałeś za dnia, ale dawałeś ile się da
+F G C
+Już jest po, więc aniołom szepnij to
+[zwr]
+@repeat verse
+Co mi tutaj po tym, że będę ciebie chcieć
+A może niebo chciało cię bliżej mieć
+A teraz zimno, zimno bez ciebie tu
+Tak dużo mogłam dać ci słów
+@end
+[ref]
+@repeat chorus
+Ale już jest po, więc aniołom szepnij to
+Że tęskni ktoś za dotykiem twoich rąk
+Że głodowałeś za dnia, ale dawałeś ile się da
+Już jest po, więc aniołom szepnij to
+@end
+[zwr]
+Am C
+Ja będę czekać
+G F
+Nie bój nie, nie bój nie
+Am C
+Ja będę wołać
+G F
+Wołać cię, wołać cię
+Am C
+Ja będę prosić
+G
+By jeszcze raz
+Am G
+Zobaczyć twoją twarz
+[^ref]

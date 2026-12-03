@@ -1,0 +1,45 @@
+---
+title: Ballada o Świętym Mikołaju
+artist: Andrzej Wierzbicki
+key: Am
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Am G E
+W rozstrzelanej chacie
+Am G Am
+Rozpaliłem ogień
+Am G E
+Z rozwalonych pieców
+F E
+Pieśni wyniosłem węgle
+Am C
+Naciągnąłem na drzazgi gontów
+Dm E
+Błękitną płachtę nieba
+Am Dm C Em Am
+Będę malować od nowa
+Dm E Am
+Wioskę w dolinie
+[ref]
+C G
+Święty Mikołaju
+C E
+Opowiedz jak to było
+Am Dm C Em Am
+Jakie pieśni śpiewano
+Dm G Dm E Am
+Gdzie się pasły konie
+[zwr]
+@repeat verse
+A on nie chce gadać
+Ze mną po polsku
+Z wypalonych źrenic
+Tylko deszcze płyną
+Hej ślepcze nauczę swoje
+Dziecko po łemkowsku
+Będziecie razem żebrać
+W malowanych wioskach
+@end
+[^ref]

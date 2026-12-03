@@ -1,0 +1,90 @@
+---
+title: Pokażę ci ten szlak
+artist: Jagoda Ciszewska
+key: "C#m"
+tags: [Autorskie]
+---
+[zwr]
+C#m
+Nie musisz wiele brać
+A
+W plecaku dom pomieścisz
+F#m G#m
+Płomień ogniska
+C#m
+Ciepło da
+A G#m
+[zwr]
+C#m
+Jednego ognia brak
+A
+Ognia Twojej obecności co
+F#m G#m
+Razem z księżycem
+C#m
+Rozjaśni mrok
+A G#m
+[ref]
+A Am
+Chodź pokażę Ci tę drogę
+C#m
+Pokaże Ci ten szlak
+F#m G#7 C#m
+Gdzie życia problemy znikną nam
+A G#m
+[ref]
+@pattern chorus
+A Am
+Zaufaj mi daj rękę
+C#m
+A minie cały strach
+F#m G#m
+I tylko radość tej wędrówki
+F#m G#7
+I tylko piękno gór widoków
+C#m
+Pozostanie w nas
+[zwr]
+C#m
+Nie trzeba żadnych słów
+A
+Ciszy odgłos jest najszczerszy
+F#m G#m
+I spojrzenia prosto w oczy
+C#m
+Uśmiech Twój
+A G#m
+[zwr]
+C#m
+Razem pokonamy trud
+A
+On umocni nasze więzi
+F#m G#m
+Wspólne wspomnienia
+C#m
+Dotyk skał
+A G#m
+[^ref]
+[ref]
+@repeat chorus
+Zaufaj mi daj rękę
+A minie cały strach
+I tylko radość tej wędrówki
+I tylko piękno gór widoków
+Pozostanie w nas
+@end
+[ref]
+A Am
+Zaufaj mi daj rękę
+C#m
+A minie cały strach
+F#m G#m
+I tylko radość tej wędrówk
+F#m G#7
+I tylko piękno gór widoków
+C#m A G#m
+Pozostanie w nas
+C#m A G#m
+Pozostanie w nas
+A F#m G#m C#m
+Pozostanie na zawsze

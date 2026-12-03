@@ -1,0 +1,63 @@
+---
+title: Dziś późno pójdę spać
+artist: Kwiat Jabłoni
+key: Dm
+tags: [Polski rock]
+---
+[zwr]
+Dm Am Dm Am
+[zwr]
+@pattern verse
+Dm
+Dziś późno pójdę spać
+Am
+Gdy wszyscy będą w łóżkach
+Dm
+Otwarte oczy mam
+Am
+A głowa pełna i pusta
+Dm
+I nie wiem, o czym myśleć mam
+Am
+Żeby mi się przyśnił taki świat
+Dm
+W którym się nie boję spać
+Am
+W którym się nie boję spać
+[zwr]
+Dm Am Dm Am
+[zwr]
+@repeat verse
+Już na mnie idzie tłum
+I depcze wszystko po drodze
+Nie mogę uciec mu
+On też przed sobą nie może
+Gwiazd już nie widać, no bo jak?
+Kiedy łuna z ziemi bije tak
+Jak gdyby chciała zalać świat
+Jak gdyby chciała zalać świat
+@end
+[ref]
+F Gm
+Choć nie chcę budzić się
+C Dm
+Nie umiem spać
+F Gm
+Świat dziwny jest jak sen
+C Dm
+A sen jak świat
+[^ref]
+[zwr]
+Dm Am Dm Am
+[zwr]
+@repeat verse
+Nie mogę ruszyć w przód
+Nogi sklejone taśmami
+Zaczynam spadać w dół
+Spadam do góry nogami
+Myślę sobie - zaraz obudzę się
+Lecz im bardziej spadam, tym bardziej widzę, że
+To wszystko chyba nie jest sen
+To wszystko chyba nie jest sen
+@end
+[^ref]

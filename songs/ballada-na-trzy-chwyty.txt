@@ -1,0 +1,68 @@
+---
+title: Ballada na trzy chwyty
+artist: Gwiazdy z Zagranicy
+key: D
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+D G
+Jedni wolą brunetki drudzy wolą blond loki
+A D
+A mnie się marzy dziewczę co stawia duże kroki.
+D G
+Jedni lubią z uśmiechem inni celują w ponure
+A D
+A mi się marzy dziewczę co lubi iść pod górę.
+[zwr]
+@repeat verse
+Nie musi mieć kusych dekoltów tym bardziej chodzić w mini
+Byle lubiła podróż szlakami wysokogórskimi.
+Nie będzie na szlaku stękać gdy jej podkład się rozmaże,
+Na nogach jej będą treki a chodzić będzie w polarze.
+@end
+[ref]
+D G
+Lalalalaj lala...
+A D
+[zwr]
+@repeat verse
+Nie wiem czy taka wizja jest dziś prawdziwie możliwa,
+Lecz zawsze mieć będzie w plecaku miejsce na dwa piwa
+Nieważne jej pochodzenie nie ważne ile ma wzrostu
+Nie będą jej nigdy przeszkadzać kędziory górskiego zarostu
+@end
+[zwr]
+@repeat verse
+Nie będzie jej nigdy przeszkadzać mimo dziewczęcej urody
+Że musi spać na podłodze i znowu zabrakło wody.
+Gdy rano na kacu myślę "o kurcze już zginę"
+Ona wyciąga pół litra schowane na czarną godzinę
+@end
+[^ref]
+[zwr]
+@repeat verse
+A w kwestii charakteru to żeby nie narzekała.
+Chyba że na pogodę, albo że góra za mała
+I żeby lubiła Stachurę, czasem czytała Leśmiana
+Znała A dur na gitarze i piła ze mną do rana
+@end
+[zwr]
+D G
+Do kuchni nie mam wymagań, podobnie jest u mnie z wiarą
+A D
+Mogła by wierzyć we mnie i umieć gotować makaron (Lubella)
+[^ref]
+[zwr]
+@repeat verse
+Dziewczę wejdzie do schroniska i zobaczy nas we dwóch
+W rękach naszych dwie gitary ponad stół opasły brzuch
+Smutny koniec tej ballady niewesoły i normalny
+Na realia nie da rady to ucieczka każdej panny
+@end
+[zwr]
+D G
+Pozostanie nam schronisko, dwie gitary, góry, my
+A D
+Nasze bębny kastaniety, plecak pieśń, a w myślach Ty!
+[^ref]

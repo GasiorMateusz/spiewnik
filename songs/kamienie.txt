@@ -1,0 +1,56 @@
+---
+title: Kamienie
+artist: Myśli Rozczochrane Wiatrem Zapisane
+key: Am
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Am G Am
+Wędrując skalną krainą
+F G Am
+Góry zapisałam wierszem
+F G Em Am
+Myśli rozczochranych czas przeminął
+F G Am
+Została melodia senna jeszcze
+F G Em Am
+Myśli rozczochranych czas przeminął
+F G Am
+Została melodia senna jeszcze
+[ref]
+C G
+Będę iść z kamieniami
+Em Am
+Błądząc w koronach drzew
+C G
+Bo pod słońca powiekami
+F Am
+Zakwitł rudy bez
+C G
+W ogniu zamknę marzenia
+Em Am
+Które mi przesyła wiatr
+C G
+Przykryte mgłą wspomnienia
+F Am
+Poślę dalej w świat
+[zwr]
+@repeat verse
+W świerki zapatrzone w niebo
+Tajemnicą gór owiane
+Wędrowanie mą potrzebą
+Bieszczadzką nutą wyśpiewane
+Wędrowanie mą potrzebą
+Bieszczadzką nutą wyśpiewane
+@end
+[^ref]
+[zwr]
+C G
+W ogniu zamknę marzenia
+Em Am
+Które mi przesyła wiatr
+C G
+Przykryte mgłą wspomnienia
+F Am
+Poślę dalej w świat

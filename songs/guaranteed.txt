@@ -1,0 +1,51 @@
+---
+title: Guaranteed
+artist: Eddie Vedder
+key: E
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+E G#
+On bended knee is no way to be free
+E7 A
+Lifting up an empty cup, I ask silently
+A E
+All my destinations will accept the one that's me
+H
+So I can breathe
+[zwr]
+@repeat verse
+Circles they grow and they swallow people whole
+Half their lives they say goodnight to wives they'll never know
+A mind full of questions, and a teacher in my soul
+And so it goes
+@end
+[zwr]
+@repeat verse
+Don't come closer or I'll have to go
+Holding me like gravity are places that pull
+If ever there was someone to keep me at home
+It would be you
+@end
+[zwr]
+@repeat verse
+Everyone I come across, in cages they bought
+They think of me and my wandering, but I'm never what they thought
+I've got my indignation, but I'm pure in all my thoughts
+I'm alive
+@end
+[zwr]
+@repeat verse
+Wind in my hair, I feel part of everywhere
+Underneath my being is a road that disappeared
+Late at night I hear the trees, they're singing with the dead
+Overhead...
+@end
+[zwr]
+@repeat verse
+Leave it to me as I find a way to be
+Consider me a satellite, forever orbiting
+I knew all the rules, but the rules did not know me
+Guaranteed
+@end

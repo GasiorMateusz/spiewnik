@@ -1,0 +1,33 @@
+---
+title: Do Wetliny
+artist: Pod Wiatr
+key: G
+tags: [Yapa 2024]
+---
+[zwr]
+@pattern verse
+G D G
+Dawno już tu w Bieszczadach nie szumiały buki nam
+Em Am C D
+Dziś na połoninach nie ma śladu naszych stóp
+G D G
+Szlakiem trawą porośniętym, donikąd wiedzie czas
+Em Am C D
+Życie zwiodło nas ze szlaku, ale powrócimy tu
+[ref]
+C G D Em
+Do Wetliny, do chłopaków z gitarami
+C G D
+Do Wetliny, do dziewczyn jak miód
+C G D Em
+Do Wetliny, na kielonek z aniołami
+C D G
+Do Wetliny, powrócimy znów
+[zwr]
+@repeat verse
+Zabierz glany rozklejone, bo tak wiele przeszły już
+Plecak, który był ci bratem od tak wielu lat
+I gitarę, która grała, gdy komarów śpiewał rój
+I tę radość, która w strugach deszczu gnała nas na
+@end
+[^ref]

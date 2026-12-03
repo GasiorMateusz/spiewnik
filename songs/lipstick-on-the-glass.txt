@@ -1,0 +1,64 @@
+---
+title: Lipstick on the glass
+artist: Maanam
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em Am
+Otwieram drzwi, to jesteś ty
+Em Am
+Przybiegłaś, widzę jeszcze drżysz
+Em Am
+Gorące usta, gorące dłonie
+Em Am
+W półmroku cała lśnisz
+Am
+Powolnym ruchem sięgasz
+Am
+I patrzysz poprzez szkło
+Em Am
+Falujesz w rytmie zmierzchu
+Em Am
+Przeciągasz się jak kot
+[zwr]
+@repeat verse
+Dotykam cię, a wtedy ty
+Przymykasz czarne oczy
+Budzisz się, znów cała lśnisz
+Śni się róża nocy
+Odchodzisz lecz zostawiasz
+Na szklance szminki ślad
+To nic, że ona przyjdzie
+Zapyta jeszcze raz
+@end
+[ref]
+Em Am
+Whose that lipstick on the glass
+Em Am
+Whose that lipstick... (Lipstick, lipstick)
+Em Am
+Whose that lipstick on the glass
+Em Am
+Whose that lipstick...(Lipstick, lipstick)
+[zwr]
+Em Am Em Am
+Dotykam Cię, a wtedy Ty, przymykasz czarne oczy
+Em Am Em Am
+Budzisz się, znów cała lśnisz, lśni się róża nocy
+Am Am
+Odchodzisz, lecz zostawiasz, na szklance szminki ślad
+Em Am Em Am
+To nic, że ona przyjdzie, zapyta jeszcze raz
+[^ref]
+[zwr]
+Em Am Em Am
+Otwieram drzwi, to znowu Ty,przybiegłaś, widzę jeszcze drżysz
+Em Am Em Am
+Gorące usta, gorące dłonie, w półmroku cała lśnisz
+Am Am
+Odchodzisz, lecz zostawiasz, na szklance szminki ślad
+Em Am Em Am
+To nic, że ona przyjdzie, zapyta jeszcze raz
+[^ref]

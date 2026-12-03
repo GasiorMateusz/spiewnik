@@ -1,0 +1,63 @@
+---
+title: Hej
+artist: Przedwieczór
+key: G
+tags: [Yapa 2024]
+---
+[zwr]
+@pattern verse
+G
+Hej, poczekajmy
+G C
+Hej, posłuchajmy ciszy
+G C
+Hej, odpocznijmy
+[ref]
+G G\H C
+Dzień ma tylko kilka godzin
+G G\H C
+Życie tylko kilka lat
+G G\H C
+Mija nam na snuciu planów,
+G G\H C
+które i tak i tak i tak...
+G G\H C
+Am D
+[zwr]
+@repeat verse
+Hej, już nie płoszmy
+Hej i nie straszmy saren na dzikiej łące
+Hej, niech odpoczną, hej posłuchają ciszy
+@end
+[^ref]
+[zwr]
+Am Em
+Chciałoby się przeżyć wszystko,
+G
+Spełnić każdy sen,
+C
+Nie marnować ani dnia,
+Am C D
+Ale na te wszystkie plany za mało życia
+[zwr]
+G
+Chcę chłonąć wzrokiem
+C
+Hej i oddechem kolor i zapach liści brzozy
+G C
+Na różowo-granatowo-ponurym niebie po ulewie dnia
+[ref]
+G G\H C
+Dzień ma tylko kilka godzin
+G G\H C
+Życie tylko kilka lat
+G G\H C
+Mija nam na snuciu planów,
+G G\H C
+które i tak i tak i tak...
+G G\H C
+I tak i tak i tak i tak...
+C G\B Am G\B C G\B Am G\B
+I tak
+G
+Trafi...

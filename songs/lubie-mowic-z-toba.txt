@@ -1,0 +1,27 @@
+---
+title: Lubię mówić z tobą
+artist: Akurat
+key: "C#m"
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+C#m E
+Kiedy z serca płyną słowa
+H C#m
+Uderzają z wielką mocą
+@end
+Krążą blisko wśród nas ot tak
+Dając chętnym szczere złoto
+[ref]
+C#m E H C#m
+I dlatego lubię mówić z Tobą
+I dlatego lubię mówić z Tobą
+[zwr]
+@repeat verse
+Każdy myśli to co myśli
+Myśli sobie moja głowa
+@end
+Może w końcu mi się uda
+Wypowiedzieć proste słowa
+[^ref]

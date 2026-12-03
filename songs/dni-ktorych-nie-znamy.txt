@@ -1,0 +1,52 @@
+---
+title: Dni, których nie znamy
+artist: Marek Grechuta
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em G D G
+Tyle było dni do utraty sił
+C G Em D
+Do utraty tchu tyle było chwil
+Em G D G
+Gdy żałujesz tych, z których nie masz nic
+C G Em D
+Jedno warto znać, jedno tylko wiedz, że
+[ref]
+C Am D
+Ważne są tylko te dni których jeszcze nie znamy
+Em C D G Em
+Ważnych jest kilka tych chwil, tych na które czekamy
+C Am D
+Em C D G Em
+[zwr]
+@repeat verse
+Pewien znany ktoś, kto miał dom i sad
+Zgubił nagle sens i w złe kręgi wpadł
+Choć majątek prysł, on nie stoczył się
+Wytłumaczyć umiał sobie wtedy właśnie, że
+@end
+[^ref]
+[zwr]
+Em G D G
+Jak rozpoznać ludzi, których już nie znamy?
+Em G D G
+Jak pozbierać myśli z tych nie poskładanych?
+[zwr]
+Am G Em C D G
+Jak oddzielić nagle serce od rozumu?
+Em G D G
+Jak usłyszeć siebie pośród śpiewu tłumu?
+[zwr]
+Em G D G
+Jak rozpoznać ludzi, których już nie znamy?
+Em G D G
+Jak pozbierać myśli z tych nie poskładanych?
+[zwr]
+Am G Em C D G
+Jak odnaleźć nagle radość i nadzieję?
+Em G D G
+Odpowiedzi szukaj, czasu jest tak wiele
+[^ref]

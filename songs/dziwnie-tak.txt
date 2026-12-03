@@ -1,0 +1,54 @@
+---
+title: Dziwnie tak
+artist: Robert Kasprzycki i Carrantuohill
+key: Am
+tags: [Robert Kasprzycki]
+---
+[zwr]
+@pattern verse
+Am
+Znalazła mnie kiedy miałem dość
+F C
+Zwabił ją słodki wódki smak
+Am
+Wstawał świt czy zapadał zmrok
+Dm7 Am
+Zimna mgła osaczyła nas
+[zwr]
+@repeat verse
+Jak podły ściek cuchnie stary dok
+Kiedyś wiem skończę właśnie w nim
+Ale dziś nasza jest ta noc
+Będę pił choć już nie mam sił
+@end
+[zwr]
+@repeat verse
+Portu szmer kusi syren głos
+Mewek szept kotów dziki wrzask
+Wiosna ich odmieniła los
+Wszawy bar znów przygarnął nas
+@end
+[ref]
+C G
+Dziwnie tak księżyc kumpel lśni
+Am F
+Chciałby tu na kielicha wpaść
+C G
+Całuj mnie, całuj z całych sił
+F G
+Usta twe mają wiosny smak
+[zwr]
+@repeat verse
+Wstaje świt czy zapada zmrok
+Znika czas znika port i mgła
+Niezły band za piwo tutaj gra
+Tylko dla nas
+@end
+[zwr]
+@repeat verse
+Wstaje świt czy zapada zmrok
+Znika czas znika port i mgła
+Niezły band za piwo tutaj gra
+Tylko dla nas Dirty Old Town
+@end
+[^ref]

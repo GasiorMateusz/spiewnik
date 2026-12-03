@@ -1,0 +1,47 @@
+---
+title: Jedwab
+artist: Róże Europy
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am D C G D
+Ofiaruję mojej dziewczynie z kwiatów Holandii utkany
+Am D C G D
+Szlafrok, w którym utonie całkiem niezły posiłek jaki
+Am D C G D
+Konsumuje lubieżnie co wieczór w ciepłych dekoracjach pokoju
+Am D C G D
+Przy świecach i przy koniaku a nad sobą mam jej loki
+[ref]
+Am D C G
+Tak, tylko ona, jak jedwab
+[zwr]
+@repeat verse
+Ofiaruję mojej dziewczynie wszystkie kwiaty Holandii
+Jeśli będzie trzeba ukradnę w nocy przy księżycowej pełni
+A potem wycisnę z nich soki przyprawię kalifornijskim winem
+I zanurzę się z moją dziewczyną po kolana po pas po szyję
+@end
+[ref]
+C D
+Lubię jej farbowane rzęsy,
+Em G
+Piegi i policzki blade
+C D
+Lubię kiedy miękko ląduje,
+Em G
+Ona zmysłowo na mojej twarzy
+Am D C G
+Tak, tylko ona, jak jedwab
+[zwr]
+@repeat verse
+Ofiaruje mojej dziewczynie Holandii morskie owoce
+wraz z nimi podejrzane przygody bez pieniędzy dzikie podróże
+Skrawek wszystkich tajemnych wycieczek sam w słowa ubieram doskonale
+Resztę stanowi moja dziewczyna tylko ona jest jak jedwab
+@end
+[ref]
+Lubię jej farbowane..
+Tak, tylko ona, jak jedwab

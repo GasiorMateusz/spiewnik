@@ -1,0 +1,70 @@
+---
+title: Nie chodź tam
+artist: Jerzy Reiser
+key: C
+tags: [Yapa 2023]
+---
+[zwr]
+C F C
+B F C G
+C F C
+B F G C
+[zwr]
+@pattern verse
+Am Em
+Tak smutno patrzysz przez otwarte okno
+F C
+Już się latarnie w mieście zapalają
+F D
+I nic nie mówisz, patrzysz tylko w dół
+Am F G C
+Nie chodź tam, gdzie uliczny, obcy tłum
+[ref]
+C F G C
+Usiądź tu obok mnie w fotelu
+C F G C
+Słonecznikowe pestki gryź
+C F E Am
+A ja piosenkę Ci zanucę
+F C G C
+Tę, której słuchać chciałabyś
+C F G C
+Nie strącaj z biurka kałamarza
+C F G C
+Nie zrywaj z kalendarza dni
+C F E Am
+Jeśli nie lubisz tej piosenki
+F C G C
+Inną, ładniejszą zagram Ci
+[zwr]
+@repeat verse
+Zasnęło słońce gdzieś za antenami
+Wyłażą koty z piwnic i śmietników
+Zadzwonił tramwaj, już ostatni kurs
+Nie chodź tam - puste place, zniknął tłum
+@end
+[^ref]
+[zwr]
+@repeat verse
+A kiedy przyjdziesz do mnie znów pojutrze
+Popatrzysz smutno przez okno otwarte
+Wsłuchasz się w miasta przedwieczorny szum
+Powiem Ci: nie chodź tam gdzie obcy tłum
+@end
+[ref]
+@pattern chorus
+C F G C
+Siądziesz tu obok mnie w fotelu
+C F G C
+Słonecznikowe pestki gryźć
+C F E Am
+A ja piosenkę Ci zanucę
+F C G C
+Tę, której słuchać chciałabyś
+[ref]
+@repeat chorus
+Może kałamarz strącisz z biurka
+Lub z kalendarza zerwiesz dzień
+Może już lubisz tę piosenkę
+A może nawet lubisz mnie
+@end

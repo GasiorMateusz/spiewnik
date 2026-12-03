@@ -1,0 +1,59 @@
+---
+title: Niebo pełne gwiazd
+artist: SMKKPM
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G Hm Am
+Przecież wiem, nie musisz mi tłumaczyć, że
+Hm
+Prawie w ogóle się nie znamy
+G Hm Am
+Nie nie tłumacz się że przecież już
+Hm
+Wszystko masz poukładane
+G Hm Am
+Lecz chociaż przez chwilę poudawajmy że
+Hm
+To wszystko ma sens
+G Hm Am
+Bo to co się w chwili zaczyna równie szybko
+Hm
+Może skończyć się
+[ref]
+G
+I niebo pełne gwiazd
+Em
+Mówi mi że nic nie będzie z nas
+D
+Mimo to jeszcze jakiś czas
+C
+Posiedzę przy tobie
+[zwr]
+@repeat verse
+I niech to wystarczy nam za te wszystkie dni
+Których nie przeżyjemy razem
+Wspólny dom i nasze wszystkie sny muszą spełnić się
+W ten jeden krótki spacer
+I nawet niebo pełne gwiazd
+Mówi mi że nic nie będzie z nas
+Dziś nie dbam o to dziś jestem idiotą
+Dzisiaj chodzę tylko z tobą
+@end
+[^ref]
+[zwr]
+G Hm Am Hm
+Bo przecież
+G
+Lubię patrzeć w twoje oczy
+Hm
+Lubię trzymać cię za rękę paląc papierosy
+Am
+Lubię też kiedy patrzysz czy patrzę
+Hm
+Przecież wiesz no jak mógłbym inaczej
+[^ref]
+[zwr]
+Bo przecież...

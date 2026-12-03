@@ -1,0 +1,67 @@
+---
+title: Znajomy smak księżycówy
+artist: Paweł Orkisz
+key: Am
+tags: [Piosenki turystyczne]
+---
+[zwr]
+Am C G Am
+Już dawno nie byłem na rajdzie - znajomy smak księżycówy
+Syn mi na głowę wyłazi - znajomy smak księżycówy -
+Żona mnie z domu nie puszcza - znajomy smak księżycówy -
+Po rajdach pozostał mi w ustach - znajomy smak księżycówy.
+[ref]
+@pattern chorus
+C G
+A smaka mam, smaka mam jak fiks!
+E7 Am
+Wypiłbym całe morze piwa!
+C G
+Oczy płoną, ręce drżą, dusza z piersi się wyrywa,
+E7 Am
+Bo rajd się zbliża.
+[zwr]
+Am C G Am
+Wyjeżdżałem – dali strzemiennego - znajomy smak księżycówy
+Przyjechałem, przywitali swego - znajomy smak księżycówy
+Przy ognisku siedzę – dla rozgrzewki - znajomy smak księżycówy
+Coraz częściej dobrze mi pod drzewkiem - znajomy smak księżycówy
+[ref]
+@repeat chorus
+A smaka mam, smaka mam jak fiks!
+Wypiłbym całe morze wódki!
+Wlewam w siebie bez umiaru, piwo, wino, bimber, charę,
+bo rajd jest krótki!
+@end
+[zwr]
+Am C G Am
+Jak się tutaj wziąłem – nie pamiętam! - znajomy smak księżycówy
+Wiem, że ciągle deptał mi po piętach - znajomy smak księżycówy
+Nogi wcale mnie nie bolą, nie! - znajomy smak księżycówy
+Za to w głowie huczy, szumi, wre - znajomy smak księżycówy
+[ref]
+@repeat chorus
+Ech, kaca mam, kaca mam jak fiks!
+Żołądek nęka, głowa mi pęka!
+Gadaj, bracie, jak to było, jak do domu się wróciło?
+nic nie pamiętam!
+@end
+[ref]
+@repeat chorus
+Lecz smaka mam, smaka mam jak fiks!
+Na kacu tylko smak mi został!
+Gadaj szybko, do cholery, gdzie następny rajd i kiedy,
+bo smak jest constans!
+@end
+[zwr]
+Am C G Am
+Piosenka ta dedykowana jest turystom przez duże „tfu”, których jednak
+wędrowcami nazwać nie można i trzeba by im było zaśpiewać np. tak:
+[ref]
+@repeat chorus
+Wypijże se, byku, w domu! Na szlaku nie rzygaj,
+na szlaku nie rzygaj, na szlaku nie rzygaj!
+Bo jak złapię Cię na szlaku -
+nie daj Boże! – po pijaku,
+@end
+nogi z dupy powyrywam!!!

@@ -1,0 +1,85 @@
+---
+title: Małe kina
+artist: sł. Konstanty Ildefons Gałczyński, muz. Jacek Małecki
+key: C
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+C
+Najlepsze te małe kina
+Dm
+W rozterce i w udręce
+F
+Z krzesłami wyściełanymi
+C
+Pluszem czerwonym jak serce.
+[zwr]
+@repeat verse
+Na dworze jeszcze widno
+A już się lampa kołysze
+I cienie meandrem biegną
+Nad zwiastującym afiszem.
+@end
+[ref]
+Dm
+Chłopcy drą się wniebogłosy
+F
+W promieniach sztucznego światła,
+Dm
+Sprzedają papierosy,
+F
+Irysy i sznurowadła.
+C Dm
+O, już się wieczór zaczyna!
+F C G C
+O, już księżyc wyciąga ręce.
+C Dm
+Najlepsze te małe kina
+F C G C
+W rozterce i udręce.
+C Dm
+Łaaaj, łaba, łaba daj.
+F C G C
+Łaba, łabada, badałabada, łabada, badałabada łaj.
+C Dm
+Łaaaj, łaba, łaba daj.
+F C G C
+Łaba, łabada, badałabada, łabada, badałabada łaj.
+[zwr]
+@repeat verse
+O, jakże tu miło się wtulić
+I deszcz, zawieruchę przeczekać,
+I nic, i nic nie mówić,
+I trwać, i nie uciekać.
+@end
+[zwr]
+@repeat verse
+Srebrzysta smuga płynie
+Przez umęczone serce.
+Drzemiesz w tym małym kinie
+Jak list miłosny w kopercie:
+@end
+[zwr]
+@repeat verse
+"Ty moje śliczne śliczności!
+Znów się do łóżka sam kładę.
+Na jakim spotkam cię moście?
+Twój pluszowy niedźwiadek”.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wychodzisz zatumaniony,
+Zasnuty, zakiniony
+Przez wietrzne peryferie
+Wędrujesz i myślisz, że…
+@end
+[zwr]
+@repeat verse
+Najlepsze te małe kina,
+Gdzie wszystko się zapomina,
+Że to gospoda ubogich,
+Którym dzień spłynął źle.
+@end
+[^ref]

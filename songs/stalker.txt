@@ -1,0 +1,37 @@
+---
+title: Stalker
+artist: Zbigniew Hołdys
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am G Em D C
+Przepraszam cię, za to że, wywróciłem całe życie twe
+Am G Em D C
+I wybacz mi każdą rzecz, którą kiedyś przeraziłem cię
+Am Em G D C
+Pamiętam jak przez ulicę z wielką gracją szłaś
+Am Em G D C
+Pamiętam jak na mój widok odwróciłaś twarz
+[ref]
+G D Am Em G D Am
+Weź mnie we śnie, ze mną bądź
+G D Am Em G D Am
+We śnie weź mnie całą noc.
+[zwr]
+@repeat verse
+Pamiętam dzień w muzeum tamta pani aż otarła łzy
+Upadłem na linoleum, serce czegoś odmówiło mi
+A wtedy ty pochyliłaś się by pomóc mi
+I wtedy ty powiedziałaś mi że muszę żyć.
+@end
+[^ref]
+[zwr]
+@repeat verse
+A teraz chodź tu do mnie będę opowiadał czary ci
+I tylko siądź koło mnie, takiej rzeczy nie usłyszał nikt
+Zamienię cię w koraliki które zawsze mam
+I nie bój się, nie zostawię cię w ciemnościach złych.
+@end
+[^ref]

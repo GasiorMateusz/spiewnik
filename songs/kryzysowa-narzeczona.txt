@@ -1,0 +1,32 @@
+---
+title: Kryzysowa narzeczona
+artist: Lady Pank
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am F G
+Mogłaś moją być kryzysową narzeczoną
+Am F G
+Razem ze mną pić to co nam tu nawarzono
+Am F G
+Mogłaś moją być przy zgłuszonym odbiorniku
+Am F G Am
+Aż po blady świt słuchać nowin i uderzać w gaz
+C Am C
+Nie jeden raz, nie jeden raz, nie jeden raz
+[ref]
+Dm B C
+Mogłaś być już na dnie, a nie byłaś
+Dm B C
+Nigdy nie dowiesz się, co straciłaś
+[zwr]
+@repeat verse
+Mogłaś moją być kryzysową narzeczoną
+Pomalutku żyć, tak jak nam tu naznaczono
+Mogłaś moją być jakoś ze mną przebiedować
+Zamiast życzyć mi na pocztówce nie wiadomo skąd
+Wesołych świąt, wesołych świąt, wesołych świąt
+@end
+[^ref]

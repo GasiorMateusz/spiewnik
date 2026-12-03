@@ -1,0 +1,65 @@
+---
+title: Pa, pa, pa
+artist: Akurat
+key: "G#4"
+tags: [Polski rock]
+---
+[zwr]
+G#4 G# F#4 F#
+[zwr]
+@pattern verse
+F#m A
+Jest już bardzo późno
+E4 E E4 E
+Pora już spać
+F#m A
+Jutro do przedszkola
+E4 E E4 E
+Będę musiał wstać
+F#m A
+Jestem tak szczęśliwy
+E4 E E4 E
+Bo w dzisiejszym dniu
+F#m A
+Sam zawiązałem
+E4 E E4 E
+Na kokardkę but
+[ref]
+C#m Hm
+Kiedy o tym myślę
+C#m F#m4 F#m
+Nie chce mi się spać
+[ref]
+@pattern chorus
+D E
+A księżyc opowiada mi
+C#m D
+Najpiękniejsze w jego życiu sny
+D E
+Na suficie dobrze widzę je
+C#m D
+Są takie kolorowe | x2
+[zwr]
+@repeat verse
+Jest już bardzo późno
+Chcę jeszcze spać
+Zaraz do przedszkola
+Będę musiał wstać
+Jedno co mnie cieszy
+To radosna myśl
+Sam zawiążę buty
+I podreptam w nich
+@end
+[^ref]
+[ref]
+@repeat chorus
+A słońce opowiada mi
+Najcieplejsze w jego życiu dni
+Na błękicie dobrze widzę je
+Są takie kolorowe | x2
+@end
+[zwr]
+D E C#m D
+Pa, pa, pa...
+[zwr]
+G#4 G# F#4 F#

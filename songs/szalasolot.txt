@@ -1,0 +1,35 @@
+---
+title: Szałasolot
+artist: Bez Zobowiązań
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G D C2 G
+Przed zaklęsłą stromizną urwiska
+Em D C2 D
+szałasolot ulatuje w nieznane.
+G D C2 G
+Skrzydłem dachu zagarnia krajobraz
+Em D C2 D
+Płyną przezeń śródleśne przestrzenie.
+[ref]
+Am Hm C2 G
+Leśna mądrość obdarzyła go ciszą.
+Em D C2 D
+Chore drzewo w daremnej podróży.
+Am Hm C2 G
+Brakło ognia, aby spełnił się żywot
+Em D
+pustych piersi, pełnych wciąż
+C2 D
+wietrznych marzeń.
+[zwr]
+@repeat verse
+Przed zaklęsłą stromizną urwiska
+szałasolot - wystrzępione lotki gontów
+rozpościera - szykując się w ciszy
+do niemożliwej podniebnej żeglugi.
+@end
+[^ref]

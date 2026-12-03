@@ -1,0 +1,38 @@
+---
+title: Bukowina I
+artist: Wolna Grupa Bukowina
+key: Am
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+@pattern verse
+Am Dm7 Em7 Am7
+W Bukowinie góry w niebie postrzępionym
+Am Dm7 Em7 Am7
+W Bukowinie rosną skrzydła świętym bukom
+Cmaj7 G Cmaj7 Am7
+Minął dzień wiatrem z hal rozdzwoniony
+Dm7 Em7 Am7
+I nie mogę znaleźć Bukowiny
+Dm7 Em7 Am7
+I nie mogę znaleźć
+Dm7 Am7 Em7 Am7
+Chociaż gwiazdy mnie prowadzą ciągle szukam
+[zwr]
+@repeat verse
+W Bukowinie zarośnięte echem lasy
+W Bukowinie liść zieleni się i złoci
+Śpiewa czasem banior ciepłym basem
+I nie mogę znaleźć Bukowiny
+I nie mogę znaleźć
+Choć już szukam godzin krocie i dni krocie
+@end
+[zwr]
+@repeat verse
+W Bukowinie deszczem z chmur opada
+Okrzyk ptasi zawieszony w niebie
+Nocka gwiezdną gadkę górom gada
+I nie mogę znaleźć Bukowiny
+I nie mogę znaleźć
+Choć mnie woła Bukowina wciąż do siebie
+@end

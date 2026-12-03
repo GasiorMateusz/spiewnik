@@ -1,0 +1,43 @@
+---
+title: Przeżyj to sam
+artist: Lombard
+key: C
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C E Am
+Na życie patrzysz bez emocji
+Dm G G7
+Na przekór czasom i ludziom wbrew
+C E Am
+Gdziekolwiek jesteś, w dzień czy w nocy
+Dm G G7
+Oczyma widza oglądasz grę
+C E Am
+Ktoś inny zmienia świat za ciebie
+Dm G G7
+Nadstawia głowę, podnosi krzyk
+C E Am
+A ty z daleka, bo tak lepiej
+Dm G G7
+I w razie czego nie tracisz nic
+[ref]
+C E Am Dm G
+Przeżyj to sam, przeżyj to sam
+C E Am
+Nie zamieniaj serca w twardy głaz
+Dm G G7
+Póki jeszcze serce masz
+[zwr]
+@repeat verse
+Widziałeś wczoraj znów w dzienniku
+Zmęczonych ludzi wzburzony tłum
+I jeden szczegół wzrok twój przykuł
+Ogromne morze ludzkich głów
+A spiker cedził ostre słowa
+Od których nagła wzbierała złość
+I począł w tobie gniew kiełkować
+Aż pomyślałeś milczenia dość
+@end
+[^ref]

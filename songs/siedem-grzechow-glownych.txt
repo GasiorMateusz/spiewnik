@@ -1,0 +1,99 @@
+---
+title: Siedem grzechów głównych
+artist: Jacek Kaczmarski, Przemysław Gintrowski
+key: "F#m"
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+F#m G A G F#m
+Wielkich upadków więcej widzieliśmy niż wzlotów,
+F#m G A G F#m
+Byliśmy oczywiście na uczcie Baltazara,
+Em F#m G F#m Em
+Uczyliśmy się mowy zwycięskich Wizygotów
+F#m G A G F#m
+Na służbie ostatniego przepiwszy żołd Cezara.
+[zwr]
+@repeat verse
+Przeżyliśmy Rolanda, by świadczyć śmierć Karola,
+Pozostałościom mocarstw nie oczekiwać łaski.
+Razem z Ludwikiem Świętym widząc się w aureolach
+Wyrzygiwaliśmy krew w jerozolimskie piaski.
+@end
+[zwr]
+@repeat verse
+Co było wszechpotężne – zdaje się niedorzeczne.
+Gdzie słodka woń Arabii? Gdzie tajemniczy Syjam?
+Religie tysiącletnie też nie są dla nas wieczne
+I demokracja kwitnie, dojrzewa i przemija…
+@end
+[ref]
+G D Em
+A nas wiedzie siedem demonów, co nami się karmią:
+G D Am C Em
+Na przedzie pycha podąża z tańczącą latarnią,
+G D Am C Em
+Chciwość wczepiła się w siodło i grzebie po sakwach,
+C G Am
+Broi pod zbroją lubieżność, pokusa niełatwa.
+G D Am C Em
+Bandzioch domaga się płynów i straw do przesytu,
+G D Am C Em
+Wabi rozkoszne lenistwo do łóż z aksamitu,
+C G Am
+Gniew zrywa ze snu i groźbą na oślep wywija,
+G D Am C Em
+A zazdrość nie wie, co sen i po cichu zabija.
+G D Em
+Tak zbrojni w moce, na które nie ma lekarstwa
+G D Em
+Stawiamy nadal i obalamy mocarstwa.
+[zwr]
+Em F#m G A Em
+Każdemu więc z imperiów bezsprzecznie zasłużeni
+G A Hm A Hm
+My – ludzie pióra, miecza lub zajęczego lęku
+D C Hm C Am
+Jesteśmy grabarzami swych własnych dzieł stworzenia,
+C Hm Am Hm G
+Zajęczym lękiem niszcząc je, mieczem lub piosenką.
+[zwr]
+Hm A G A F#m
+Samotnie wędrujemy po dawnych bitew szlakach,
+Am G F#m G Em
+Którymi dzisiaj rządzi chwast, kamień lub jaszczurka.
+Em F#m G A Em
+Wierzchowiec się potyka, bo ciąży mu kulbaka
+G A Hm A Hm
+I jeździec w pełnej zbroi błądzący po pagórkach.
+[zwr]
+D C Hm C Am
+Jesteśmy jak zwierzęta – z rytmami śmierci zżyte,
+C Hm Am Hm G
+Choć człowiek w nas – do Nowej wciąż prze Jerozolimy;
+Hm A G A F#m
+Więc nastawiamy ucha na echa nowych bitew,
+Am G F#m G Em
+Bo wiemy, że na pewno je w końcu usłyszymy…
+[ref]
+G D Em
+I wiedzie nas siedem demonów, co nami się karmią:
+G D Am C Em
+Na przedzie pycha podąża z tańczącą latarnią,
+G D Am C Em
+Chciwość wczepiła się w siodło i grzebie po sakwach,
+C G Am
+Broi pod zbroją lubieżność, pokusa niełatwa.
+G D Am C Em
+Bandzioch domaga się płynów i straw do przesytu,
+G D Am C Em
+Wabi rozkoszne lenistwo do łóż z aksamitu,
+C G Am
+Gniew zrywa ze snu i groźbą na oślep wywija,
+G D Am C Em
+A zazdrość nie wie, co sen i po cichu zabija.
+C G Am
+Tak zbrojni w moce, na które nie ma lekarstwa
+G D Em
+Będziemy nadal stawiać i zwalać mocarstwa

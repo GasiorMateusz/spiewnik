@@ -1,0 +1,55 @@
+---
+title: Alleluja
+artist: Leonard Cohen, tłum. Maciej Zembaty
+key: C
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C Am
+Tajemny akord kiedyś brzmiał
+C Am
+Pan cieszył się, gdy Dawid grał
+F G C G
+Ale muzyki dziś tak nikt nie czuje
+C F G
+Kwarta i kwinta, tak to szło
+Am F Bmaj7
+Raz wyżej w dur, raz niżej w moll
+G E
+Nieszczęsny król ułożył Alleluja...
+[ref]
+Am F
+Alleluja...
+Am F
+C G C Am
+[zwr]
+@repeat verse
+Na wiarę nic nie chciałeś brać
+Lecz sprawił to księżyca blask
+Że piękność jej na zawsze Cię podbiła
+Kuchenne krzesło tronem twym
+Ostrzygła Cię, już nie masz sił
+I z gardła ci wydarła Alleluja
+@end
+[^ref]
+[zwr]
+@repeat verse
+Dlaczego mi zarzucasz wciąż
+Że nadaremno wzywam Go
+Ja przecież nawet nie znam Go z imienia
+Jest w każdym słowie światła błysk
+Nieważne czy usłyszy dziś
+Najświętsze czy nieczyste Alleluja
+@end
+[^ref]
+[zwr]
+@repeat verse
+Tak się starałem, ale cóż
+Dotykam tylko, zamiast czuć
+Lecz mówię prawdę, nie chcę was oszukać
+I chociaż wszystko poszło źle
+Przed Panem Pieśni stawię się
+Na ustach mając tylko Alleluja
+@end
+[^ref]

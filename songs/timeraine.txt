@@ -1,0 +1,42 @@
+---
+title: Timeraine
+artist: Ryczące Dwudziestki
+key: D
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+D F# Hm
+Spokojnie, bez strzałów z setki luf
+G E B A
+Na holu z żagli swych odarty
+@end
+Tak dostojnie jak tylko mógł
+Zmierzchem wpłynał na historii karty
+Liniowiec co sie zwał‚ "Timeraine"
+Nie wróci już do domu
+U kresu swej drogi zapadł w sen
+W cichym doku, niepotrzebny już nikomu
+[ref]
+Dm C
+Skonczył się liniowców czas
+Odpłyneły w porty zapomnienia
+Maszty nocą nie muskają gwiazd
+B A
+Huk dział już tylko we wspomnieniach
+B C F
+Z burt nie slychać "God save queen", "Viva la France"
+B C F
+Nie ma już liniowców na La Manche
+[zwr]
+@repeat verse
+Dziś nikt nie pamięta barwy flag
+Ni imion kapitanów
+@end
+Nazwy okrętów zatarł czas
+Wraki rzucił na dno oceanów
+A liniowiec co zwał‚ się "Timeraine"
+Nie odszedł w morskie głębie
+Zmierzchem w ostatni wyszedł rejs
+Gdzie już żadna kula go nie sięgnie
+[^ref]

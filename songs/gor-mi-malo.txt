@@ -1,0 +1,58 @@
+---
+title: Gór mi mało
+artist: sł. Tomasz Borkowski, muz. Wojtek Szymański
+key: C
+tags: [Piosenki turystyczne]
+---
+[zwr]
+C Dm G A G
+[zwr]
+@pattern verse
+C G
+Drogi Mistrzu - Mistrzu mojej drogi
+Dm G
+Mistrzu Jerzy i Mistrzu Wojciechu
+C G
+Przez was w górach schodziłem nogi
+Dm G
+Nie mogąc złapać oddechu
+[zwr]
+@repeat verse
+Gór co stoją nigdy nie dogonię
+Znikających punktów na mapie
+Jakie miejsce nazwę swym domem
+Jakim dotrę do niego szlakiem
+@end
+[ref]
+C G
+Gór mi mało i trzeba mi więcej
+Am Em
+Żeby przetrwać od zimy do zimy
+F C
+Ktoś mnie skazał na wieczną wędrówkę
+Dm G
+Po śladach które sam zostawiłem
+C G
+Góry góry i ciągle mi nie dość
+Am Em
+Skazanemu na gór dożywocie
+F C
+Świat na dobre mi zbieszczadział
+Dm G
+Szczyty wolnym mijają mnie krokiem
+C Dm G A G
+[zwr]
+@repeat verse
+Pańscy święci i święci bezpańscy
+Święty Jerzy Mikołaju Michale
+Starodawni gór świętych mieszkańcy
+Imię wasze pieśniami wychwalam
+@end
+[zwr]
+@repeat verse
+Gór co stoją nigdy nie dogonię
+Znikających punktów na mapie
+I chaty by nazwać ją swym domem
+Do której żaden szlak by nie trafił
+@end
+[^ref]

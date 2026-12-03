@@ -1,0 +1,95 @@
+---
+title: Awionetka
+artist: Czyści Jak Łza
+key: A
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+A
+Silnik wydusił dziwny ton,
+Śmigło jakby nagle zastygło
+H
+Pan Benek strasznie, strasznie zbladł,
+E
+a potem nagle zawirował świat
+[zwr]
+A
+Znajomy z Niemiec bardzo, bardzo chciał,
+Zobaczyć z góry Warmię i Mazury
+H
+Pan Benek się namówić dał
+E
+A doświadczenie miał jak mało który
+[zwr]
+A
+Weźmiemy jeszcze moją ciotkę i
+Dzieciaki brata z przodu się posadzi
+H
+Trzeba się upchnąć żeby zamknąć drzwi
+E
+Pójdziemy w górę, tam poprowadzi
+[ref]
+@pattern chorus
+A
+Awionetka, Awionetka, jaka zwinna, jaka lekka
+H E
+Ja kaleka, ty kaleka, bo nas wiozła Awionetka
+[zwr]
+A
+Stalowy ptak wolno wyniósł nas
+Ponad kominy fabryki opon
+H
+I wtedy ciotka podniosła wrzask
+E
+No w życiu nie byłam jeszcze tak wysoko
+[zwr]
+A
+Znajomy z Niemiec nad jezioro chciał
+Polecieć w górę, skręcić kilka ujęć
+H
+Pan Benek Karolkowi dał drążek
+E
+Niech chłopak popilotuje
+[^ref]
+[zwr]
+A
+Co było dalej, chyba każdy wie,
+Biegu wydarzeń domyślacie się sami
+H
+W jednej chwili, jak w koszmarnym śnie
+E
+Niebo się z ziemią zamieniło miejscami
+[zwr]
+A
+Znajomy z Niemiec krzyknął: "O mein Got"
+Ciotka ugryzła w ucho Pana Benka
+H
+Pamiętam koszący lot
+E
+A potem noga, ręka, głowa, głowa, noga, noga, ręka
+[ref]
+@repeat chorus
+Awionetka, Awionetka tu półbucik, tu saszetka
+Okulary, bransoletka - rozrzut na pół kilometra
+@end
+[zwr]
+A
+W finale na sygnale przez ulic gąszcz
+Powiozła nas karetka pogotowia
+H
+Kierowca jak rajdowiec przyspieszał
+E
+Wciąż kopyta z gazu nie zdejmował
+[zwr]
+A
+Parę skrzyżowań, potem zakręt oooo...
+Odrobinę chyba za ostry
+H
+Pisk opon i tłuczone szkło
+E
+I patrzę pod sufitem - nogi siostry
+[ref]
+@repeat chorus
+Ta karetka, ta karetka, jaka zwinna, jaka lekka
+Ja kaleka, ty kaleka, bo nas wiozła dziś karetka
+@end

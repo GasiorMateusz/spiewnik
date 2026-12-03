@@ -1,0 +1,49 @@
+---
+title: Jesienne wino
+artist: Andrzej Koczewski, Zbigniew Bogdański
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em D Em D
+Z brzękiem ostróg wjechałem do miasta
+Em D G
+Pod jesień było czas złotych liści nastał
+Am G D Em
+W kieszeni worek srebra czas do domu
+D C Am Em
+Wtem za plecami woła głos
+[ref]
+Em G D G
+Usiądź razem ze mną spróbuj mego wina
+Am G
+Z czereśni, wiśni resztek lata
+D C
+Choć jesień się zaczyna
+Em G D G
+Tyle tej jesieni jeszcze jest przed nami
+Am G
+Zdążysz wrócić do domu
+D C D Em
+Nim noc zawita nad drogami, hej
+[zwr]
+@repeat verse
+Słońce stało w zenicie, bił południowy żar
+A w gardle kurz przebytych dróg
+Co tam spocznę chwilę przecież nie zaszkodzi
+Do przejścia niedaleką drogę jeszcze mam.
+@end
+D Em
+A ona kusi
+[^ref]
+[zwr]
+@repeat verse
+Zbudziłem się w czerwieniach zachodu
+Pod starą karczmą co rynek zamyka
+Zabrała moje srebro duszę i ostrogi
+Zostało pragnienie i tępy głowy ból
+@end
+D Em
+I pamięć jej słów
+[^ref]

@@ -1,0 +1,62 @@
+---
+title: Pańska 7 8 2
+artist: Słodki Całus od Buby
+key: G
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+G C
+Nad Gdańskiem słońce zachodzi,
+G C
+Nad Gdańskiem budzi się nuda.
+A D
+I tak tu jest prawie co dzień,
+A D
+No, chyba, że coś nam się uda...
+[ref]
+@pattern chorus
+E
+Na nie dopite pół litra
+D A
+I na zabawy szampańskie
+G C
+Mamy dom, mamy dom,
+F C G
+mamy dom przy ulicy Pańskiej.
+G C
+Mamy dom, mamy dom,
+F C G
+mamy dom przy ulicy Pańskiej.
+[zwr]
+@repeat verse
+Tu nasze stare przyjaźnie,
+Tu pierwsze wielkie miłości,
+To tu krzyżują się drogi
+Wydarzeń i wiadomości.
+@end
+[ref]
+@repeat chorus
+Na tłum znajomych do świtu
+I na wieczory bezpańskie
+Mamy dom, mamy dom,
+Mamy dom przy ulicy Pańskiej.
+Mamy dom, mamy dom,
+mamy dom przy ulicy Pańskiej.
+@end
+[zwr]
+@repeat verse
+Wolno zmieniają się czasy
+I domy rosną nam własne,
+I wszystko jest jakieś inne,
+I nic nie będzie jak dawniej...
+@end
+[ref]
+@repeat chorus
+Jedno musimy zachować
+Nieważne jaki to adres
+Mamy dom, mamy dom,
+Mamy dom przy ulicy Pańskiej.
+Mamy dom, mamy dom,
+mamy dom przy ulicy Pańskiej.
+@end

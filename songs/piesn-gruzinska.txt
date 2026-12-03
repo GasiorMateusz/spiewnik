@@ -1,0 +1,37 @@
+---
+title: Pieśń gruzińska
+artist: Bułat Okudżawa
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am Dm
+Spulchnię ziemię na zboczu i pestkę winogron w niej złożę
+G7 C E7
+A gdy winnym owocem gronowa obrodzi mi wić
+Am Dm
+Zwołam wiernych przyjaciół i serce przed nimi otworzę...
+E7 Am E7
+Bo doprawdy - czyż warto inaczej na ziemi tej żyć?
+[zwr]
+@repeat verse
+Cóż, czym chata bogata! Darujcie, że progi za niskie
+Mówcie wprost, czy się godzi, siąść przy mnie, ucztować i pić
+Pan Bóg grzechy wybaczy i winy odpuści mi wszystkie...
+Bo doprawdy - czyż warto inaczej na ziemi tej żyć?
+@end
+[zwr]
+@repeat verse
+W czerni swej i czerwieni zaśpiewa mi znów moja Dali
+Runę w czerni i bieli do stóp jej, niech przędzie swą nić!
+I o wszystkim zapomnę i umrę z miłości i żalu...
+Bo doprawdy - czyż warto inaczej na ziemi tej żyć?
+@end
+[zwr]
+@repeat verse
+A gdy zmierzch się zakłębi i cienie po kątach się splotą
+Niech się cisną do oczu, niech wiecznie pozwolą mi śnić
+Płowy bawół i orzeł srebrzysty, i pstrąg szczerozłoty...
+Bo doprawdy - czyż warto inaczej na ziemi tej żyć?
+@end

@@ -1,0 +1,57 @@
+---
+title: Wspinaczka, czyli historia pewnej rewolucji
+artist: Lady Pank
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em C
+Porwaliśmy się na zdobycie wielkich gór
+D Hm
+Herosi z dawnych lat służyli nam za wzór
+@end
+Przez niebotyczną grań pięliśmy długo się
+Niejeden opadł tam, znajdując w dole śmierć
+Po drodze hulał wiatr i sypał w oczy śnieg
+Paraliżował strach, odbierał zmysły lęk
+Lecz nie ustawał nikt, nawet w godzinie złej
+Zaciskał pięści i ze śmiechem wołał Hej!
+[ref]
+@pattern chorus
+Em C
+Przepięknie jest
+D Hm
+I tylko tlenu mniej... /x2
+[zwr]
+@repeat verse
+A prowadziły nas Nadzieja, Wiara, Złość
+Bo tam na dole Zła naprawdę było dość
+@end
+I warto było iść, do góry wciąż się piąć
+By sobą wreszcie być, by przestać karki giąć
+I w czas wędrówki tej był każdy z nas jak brat
+Choć nie obyło się bez wiarołomnych zdrad
+Lecz nie ustawał nikt, nawet w godzinie złej
+Zaciskał pięści i ze śmiechem wołał: Hej!
+[ref]
+@repeat chorus
+Przepięknie jest
+I tylko tlenu mniej... /x4
+@end
+[zwr]
+@repeat verse
+Aż po tysiącach prób, przez przeraźliwą biel
+Opłacił się nasz trud - osiągnęliśmy cel
+@end
+Czuliśmy bicie serc i pod stopami szczyt
+Gdzie pewne było, że przed nami nie był nikt
+Lecz nie odezwał się tym razem żaden śmiech
+Bo wszyscy padli tu, zajadle łapiąc dech
+I dziwny jakiś był zwycięstwa słodki smak
+Minęło parę chwil, aż ktoś wychrypiał tak:
+[ref]
+@repeat chorus
+Przepięknie jest
+I tylko tlenu brak... /x4
+@end

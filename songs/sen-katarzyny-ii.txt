@@ -1,0 +1,61 @@
+---
+title: Sen Katarzyny II
+artist: Jacek Kaczmarski
+key: G
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+G D G
+Na smyczy trzymam filozofów Europy
+G D Em
+Podparłam armią marmurowe Piotra stropy
+C D Em
+Mam psy, sokoły, konie - kocham łów szalenie
+C D G
+A wokół same zające i jelenie
+F# Hm
+Pałace stawiam, głowy ścinam
+F# G D
+Kiedy mi przyjdzie na to chęć
+C D Em
+Mam biografów, portrecistów
+C D G
+I jeszcze jedno pragnę mieć
+[ref]
+Em Am Em Am
+Stój Katarzyno! Koronę Carów
+Em Am C D G
+Sen taki jak ten może Ci z głowy zdjąć!
+[zwr]
+@repeat verse
+Kobietą jestem ponad miarę swoich czasów
+Nie bawią mnie umizgi bladych lowelasów
+Ich miękkich palców dotyk budzi obrzydzenie
+Już wolę łowić zające i jelenie
+Ze wstydu potem ten i ów
+Rzekł o mnie - Niewyżyta Niemra!
+I pod batogiem nago biegł
+Po śniegu dookoła Kremla!
+@end
+[^ref]
+[zwr]
+@repeat verse
+Kochanka trzeba mi takiego jak imperium
+Co by mnie brał tak jak ja daję - całą pełnią
+Co by i władcy i poddańca był wcieleniem
+I mi zastąpił zające i jelenie
+Co by rozumiał tak jak ja
+Ten głupi dwór rozdanych ról
+I pośród pochylonych głów
+Dawał mi rozkosz albo ból!
+@end
+[ref]
+Em Am Em Am
+Stój Katarzyno! Koronę Carów
+Em Am C D Em
+Sen taki jak ten może Ci z głowy zdjąć!
+Em Am Em Am
+Gdyby się taki kochanek kiedyś znalazł
+Em Am C D G
+Wiem! Sama wiem! Kazałabym go ściąć!

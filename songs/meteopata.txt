@@ -1,0 +1,48 @@
+---
+title: Meteopata
+artist: Jagoda Ciszewska
+key: "F#m"
+tags: [Autorskie]
+---
+[zwr]
+@pattern verse
+F#m Hm
+Kiedy pada deszcz tracę wszystkie siły
+E F#m
+Nic na to nie poradzę, że jestem niemiły
+F#m Hm
+Gdy wygląda słońce radosnym się staję
+E F#m
+Wtedy za darmo uśmiechy rozdaję
+[ref]
+@pattern chorus
+F#m Hm
+Meteopatą muszę być,
+E F#m
+nie ma sensu dłużej się z tym kryć
+F#m Hm
+Meteopata zimny drań
+E F#m
+Tylko pogoda wpływa nań
+[zwr]
+@repeat verse
+Burza, piorun, grzmot, z moich oczu błyski
+Lepiej nie podchodźcie bo obiję pyski
+Ale kiedy wiatr chmury rozgoni
+Tęcza na niebie, ja serce jak na dłoni
+@end
+[^ref]
+[zwr]
+@repeat verse
+Tak naprawdę jestem strasznie wrażliwy
+Odwagi mi brak, by odrzucić wpływy
+Pogody, natury, nurty zmienne
+Które niczemu nie są wierne
+@end
+[ref]
+@repeat chorus
+Meteopatą nie chce być
+Pogoda niech nie mówi jak mam żyć
+Meteopata już nie ja
+Dajcie mi szansę odnajdę siebie sam
+@end

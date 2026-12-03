@@ -1,0 +1,68 @@
+---
+title: Między nami tyle śniegu
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: Dm
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Dm B
+Ślady twoje zasypało
+A Dm
+W śniegu całkiem się zgubiły
+B F
+Szukać trudno wszędzie biało
+C C7
+Czekać też nad moje siły
+[zwr]
+Dm A
+Gdzie cię poniosło na tych saniach
+B F
+Co ci się stało w środku zimy
+C C7
+A jeszcze latem byłaś ze mną
+A A7
+Czy w twoje życie wszedł ktoś inny
+[ref]
+Dm Gm
+Między nami tyle śniegu
+A Dm
+Między nami tyle lodu
+B F
+Czy trafimy znów na siebie
+C C7
+W naszych oknach szyby chłodu
+[ref]
+@pattern chorus
+Dm A
+Może wiosna cię odmieni
+B F
+Może lato da zapomnieć
+C C7
+Czekam tylko do jesieni
+Dm A7 Dm
+Więc przypomnij sobie o mnie
+[zwr]
+@repeat verse
+Mam po tobie listów kilka
+I krzyżówkę bez dwóch haseł
+Pięć biletów tramwajowych
+Pewnie dzisiaj też nie zasnę
+@end
+[zwr]
+Dm A
+Bo wciąż w myślach biję się z sobą
+B F
+Gdybyś dziś znów stanęła na progu
+C C7
+Ze śniegu pewnie bym się otrzepał
+A A7
+I dziękował sam nie wiem komu
+[^ref]
+[ref]
+@repeat chorus
+Może wiosna cię odmieni
+Może lato da zapomnieć
+Czekam tylko do jesieni
+Więc przypomnij sobie o mnie
+@end

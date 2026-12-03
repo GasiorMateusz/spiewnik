@@ -1,0 +1,49 @@
+---
+title: Chcemy być sobą
+artist: Perfect
+key: Em
+tags: [Polski rock]
+---
+[ref]
+Em
+Chciałbym być sobą
+Hm7 Am7 Hm7
+Chciałbym być sobą wreszcie
+Em
+Chciałbym być sobą
+Hm7 Am7 Hm7
+Chciałbym być sobą jeszcze
+[zwr]
+@pattern verse
+G D
+Jak co dzień rano bułkę maślaną
+C D
+Popijam kawą nad gazety plamą
+G D
+Nikt mi nie powie, wiem co mam robić
+C D
+Szklankę o ścianę rzucam, chcę wychodzić
+G D
+Na klatce stoi cieć, co się boi
+C D
+Nawet odkłonić, miotłę ściska w dłoni
+G D
+Ortalion szary chwyta, za bary
+C D
+I przerażonej twarzy krzyczę prosto w nos.
+[^ref]
+[zwr]
+@repeat verse
+Trzymam się ściany niczym pijany
+Tłum wkoło tańczy tangiem opętany
+Stopy zmęczone depczą koronę
+Król balu zwleka, oczy ma szalone
+Magda w podzięce chwyta me ręce
+I nie ma sprawy, ślicznie jej w sukience
+Po co się spieszysz, po co się spieszysz
+Przecież do końca życia mamy na to czas
+@end
+[ref]
+Aby być sobą...
+[ref]
+Chcemy być sobą...

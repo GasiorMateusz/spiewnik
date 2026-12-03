@@ -1,0 +1,41 @@
+---
+title: Bieszczadzki trakt
+artist: Bogusław Adamek
+key: G
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+G D C G
+Kiedy nadejdzie czas, wabi nas ognia blask
+D C G
+Na polanie, gdzie króluje zły
+G D C G
+Gwiezdny pył w ogniu tym, łzy wyciśnie nam dym
+D C G
+Tańczą iskry z gwiazdami, a my:
+[ref]
+C D G
+Śpiewajmy wszyscy w ten radosny czas
+C D Em
+Śpiewajmy razem, ilu jest tu nas
+C D G Em
+Choć lata młode szybko płyną, wiemy że
+C D G
+Nie starzejemy się!
+[zwr]
+@repeat verse
+W lesie, gdzie licho śpi, ma przygoda swe drzwi
+Pójdźmy tam, gdzie na ścianie lasu lśnią
+Oczy sów, wilcze kły, rykiem powietrze drży,
+Nawet gwiazdy przyjazne dziś są
+@end
+[^ref]
+[zwr]
+@repeat verse
+Dorzuć do ognia drew, w górę niech płynie śpiew
+Wiatr poniesie go w wilgotny czas
+Każdy z nas o tym wie - znowu spotkamy się,
+A połączy nas bieszczadzki trakt!
+@end
+[^ref]

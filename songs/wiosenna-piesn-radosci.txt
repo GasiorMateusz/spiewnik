@@ -1,0 +1,49 @@
+---
+title: Wiosenna pieśń radości
+artist: Kabaret Potem
+key: Hm
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+Hm Em
+Idzie sobie wiosna, słychać świergot ptaka
+Hm F#7
+Ładna to piosenka tylko głupia taka
+Hm Em
+Już przyleciał bocian i w kałuży dłubie
+Hm F#7
+Mi to nie przeszkadza, dalej będzie głupiej
+[ref]
+Em A D Hm
+A, a... już jest wiosna
+Em A D Hm
+A, a... dłuższe dnie
+Em A D Hm
+A, a... kwiaty rosną
+Em A D Hm
+A, a... głupie – nie?
+[zwr]
+@repeat verse
+Słońce raźniej świeci, dym się w polu snuje
+Zupełnie bez sensu, ale się rymuje
+Budzi się przyroda, już zielono wszędzie
+Bać się nie ma czego, zaraz refren będzie
+@end
+[^ref]
+[zwr]
+@repeat verse
+Rozmarzają rzeki, płynie kra do morza
+Zwrotka nie najgorsza, tylko rymu nie ma
+Drzewa mają pączki, w jajkach są pisklęta
+Przyroda jak zwrotka - niedorozwinięta
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wiosna jest po zimie w myśl ludowych przysłów
+Ja już nie mam głowy do tych idiotyzmów
+Kończy się piosenka śniegu nie mam prawie
+Śpiewać głupie teksty nawet ja potrafię
+@end
+[^ref]

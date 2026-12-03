@@ -1,0 +1,46 @@
+---
+title: Zapach róży
+artist: Łukasz Cieślak
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am F C G
+Wiem dobrze, co czujesz, te moje nastroje
+Am F Dm G
+Szybka zmiana zdania, zamknięte pokoje
+@end
+Może to zabawne, ale ja nie żartuję
+Chcę być sprawiedliwym, przecież ja też czuję
+[ref]
+Am F C G
+Też jestem człowiekiem, też serce posiadam
+Am F Dm G
+Także innych kocham, także innych zdradzam
+Też mnie nienawidzą, kochają niektórzy
+Też prawie jak każdy, lubię zapach róży
+[zwr]
+@repeat verse
+Też jestem samotny, czuję zapomnienie
+Dobrze wiesz, że miłość to moje zbawienie
+@end
+Niszczy mnie samotność, tak bardzo powoli
+Choć już zrozumiałem, że nienawiść boli
+[^ref]
+[zwr]
+@repeat verse
+Chociaż nie znalazłem duszy sobie bratniej
+Chcę tu jeszcze zostać do chwili ostatniej
+@end
+Smutno trochę było, trochę się zawiodłem
+Wtedy już wiedziałem, zostać tu nie mogę
+[^ref]
+[zwr]
+@repeat verse
+Teraz, gdy odszedłem kwiatom się spowiadam
+Z tego, że Cię kocham, że serce posiadam
+@end
+Z tego, że żałuję, nie brak mi sumienia
+Które mi wskazuje drogę do zbawienia
+[^ref]

@@ -1,0 +1,52 @@
+---
+title: Wędrujemy
+artist: Na Bani
+key: Am2
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Am2
+Wędruję ścieżką od ciebie do ciebie
+Am2 F#m F Am2
+Choć droga prowadzi tylko przez góry
+Am2
+Przez świat zatopiony wierzchołkami w niebie
+Am2 F#m F Am2
+Dwa światy znam - lecz ten mój to który?
+[zwr]
+D E7
+Góry rozpadły się w stos fotografii
+Am2 F#m F Am2
+Poprzecinane wąwozami miasta
+D E7
+Ale ty mój świat ułożyć potrafisz
+Am2 F#m F Am2
+I świat znów zaczyna w góry się zrastać
+[ref]
+C G Am F
+Góry to nasze spiętrzone marzenia
+W górach ludzie jak one rosną ku niebu
+Morze szczytów nas w żeglarzy przemienia
+Sterujących coraz dalej od brzegu
+C G Am F
+Góry to ludzie, którzy je niosą w plecaku
+Ludzie są jak góry, które noszą w sobie
+Gdzie oczy poniosą wędrujemy szlakiem
+A u celu i tak czeka drugi człowiek
+[zwr]
+@repeat verse
+Wędruję ścieżką od ciebie do ciebie
+Choć nie ma już drogi poza górami
+Już poza tobą świata nie dostrzegam
+Zawieszony między dwoma światami
+@end
+[zwr]
+D E7
+Tęsknię za tobą na pustych szczytach
+Am2 F#m F Am2
+Lecz mój wzrok nie sięga w doliny
+D E7
+U świata krawędzi z chmur skłębionych czytam
+Am2 F#m F Am2
+Świat na tobie się kończy, na tobie zaczyna

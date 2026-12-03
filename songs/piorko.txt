@@ -1,0 +1,51 @@
+---
+title: Piórko
+artist: muz. trad.
+key: Dm
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Dm C Dm
+Z tamtej strony po środku wsi
+Dm C Dm
+Jeden chłopak o mnie myśli
+Dm C F
+Myśli, myśli zagaduje
+F C Dm
+Ożenić się obiecuje
+[zwr]
+@repeat verse
+Pójdź ma Maryś po ogrodzie
+Weź to piórko puść po wodzie
+Jak to piórko pójdzie do dna
+Ty mnie wtedy będziesz godna
+@end
+[zwr]
+@repeat verse
+Młode dziewczę mądre było
+Złotem piórko pokropiło
+Piórko piórko idźże do dna
+Zobacz Jasiu żem Cię godna
+@end
+[zwr]
+@repeat verse
+Pójdź ma Maryś po ogrodzie
+Weź ten kamień puść po wodzie
+Jak ten kamień będzie pływał
+Ja u Ciebie będę bywał
+@end
+[zwr]
+@repeat verse
+Młode dziewczę mądre było
+Woskiem kamień oblepiło
+Ciężki kamień pływaj pływaj
+A Ty Jasiu u mnie bywaj
+@end
+[zwr]
+@repeat verse
+Jam szczęśliwie się wydała
+Bom się w siedmiu nie kochała
+Kochałam się, ale w jednym
+Nie bogatym, ale biednym
+@end

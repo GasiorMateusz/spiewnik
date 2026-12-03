@@ -1,0 +1,51 @@
+---
+title: Chrystus bieszczadzki
+artist: sł. Kamil Patora, muz. Michał Łangowski
+key: Hm
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Hm A
+Siedzisz na swym pniaczku jak bieszczadzki gazda
+G D A
+Błogosławisz ptakom wracającym do gniazda
+Hm A
+Tym, co przyszli tutaj, bo z serca chcieli
+G A
+I co wśród pożogi odejść stąd musieli
+[ref]
+D Hm A
+Wskaż nam Panie drogę po Bieszczadzkich szlakach
+G A D
+Zagubionym bądź echem w strumieniach i ptakach
+D Hm A
+I światłem w ciemności, jak twój księżyc blady
+G A D
+Gdzie umilkły cerkwie i zdziczały sady
+[zwr]
+@repeat verse
+Tym, co przyszli tutaj by prawem zwyczaju
+Podziękować Tobie za przedsionek raju
+Za ptasie koncerty o porannym brzasku
+Za lipcowe noce przy księżyca blasku
+@end
+[^ref]
+[zwr]
+C#m H
+Zieleń skryła blizny zostały wspomnienia
+A E H
+W sercach został smak tamtego cierpienia
+C#m H
+Znad tych samych ognisk inne pieśni płyną
+A H
+Gnane ciepłym wiatrem do wzgórz nad Soliną
+[ref]
+E C#m H
+Wskaż nam Panie drogę po Bieszczadzkich szlakach
+A H E
+Zagubionym bądź echem w strumieniach i ptakach
+E C#m H
+I światłem w ciemności, jak twój księżyc blady
+A H E
+Gdzie umilkły cerkwie i zdziczały sady

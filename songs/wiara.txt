@@ -1,0 +1,30 @@
+---
+title: Wiara
+artist: Grzmiąca Półlitrówa
+key: A
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+A E
+Mam jeszcze dosyć wiary
+D A
+W Ciebie w Siebie i w nas
+A E
+Wziąłem ją z mojej gitary
+D E A
+Tego nauczył mnie czas
+[zwr]
+@repeat verse
+Teraz popłynę z powietrzem
+Światłem opadłym z gwiazd
+Dni ponazywam odeszłe
+Z naszych podniebnych lat
+@end
+[zwr]
+@repeat verse
+Ty ze swej drogi nie wracaj
+Choćby dogonił Cię krzyk
+Słowa nic przecież nie znaczą
+To tylko umarł nikt
+@end

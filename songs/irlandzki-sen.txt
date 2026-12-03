@@ -1,0 +1,57 @@
+---
+title: Irlandzki sen
+artist: sł. P. Rozenek, muz. A. Stolarski
+key: Hm
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Hm
+Tylko konia osiodłać i przez wrzosowiska
+A Hm
+Tam gdzie elfy i czarownice
+Hm A
+A przydrożne kamienie imiona celtyckie
+G A Hm
+Dumnie noszą jak tajemnice
+[zwr]
+@repeat verse
+Tylko konia osiodłać i przez wrzosowiska
+Myślą z samym ścigać się Bogiem
+Czarne myśli podkładać jak drwa do ogniska
+Gdy noc chmurna zastąpi ci drogę
+@end
+[ref]
+Hm A
+Ach, śnij mi się, śnij irlandzki śnie
+G A Hm
+Całego porwij mnie, ach, porwij mnie
+Hm A
+A od morza wiatr niech niesie mnie gdzieś
+G A Hm
+W irlandzki zielony sen
+[zwr]
+@repeat verse
+Tylko konia osiodłać i przez wrzosowiska
+Nad leśnego ruczaju kryształem
+Woda moc ma czarowną, koń siły odzyska
+Nad bezdrożem przeleci jak strzała
+@end
+[^ref]
+[zwr]
+@repeat verse
+Tylko konia osiodłać i przez wrzosowiska
+Jak przez miłość do rudej dziewczyny
+Kiedy w dali zabłyśnie nadzieja jak iskra
+Spadła gwiazda czy wioska w dolinie
+@end
+[^ref]
+[zwr]
+@repeat verse
+W końcu konia przywiązać i do drzwi zapukać
+Ucałować twe włosy jak płomień
+I w dziękczynnej modlitwiej spokoju poszukać
+I w ciemności zapłakać jak człowiek
+@end
+[ref]
+Ach śnij mi się śnij irlandzki śnie...

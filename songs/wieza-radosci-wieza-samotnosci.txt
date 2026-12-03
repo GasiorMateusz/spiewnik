@@ -1,0 +1,33 @@
+---
+title: Wieża radości, wieża samotności
+artist: Sztywny Pal Azji
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am C F G
+Mieszkam w wysokiej wieży otoczonej fosą
+Am C F G
+Mam parasol, który chroni mnie przed nocą
+Am C F G
+Oddycham głęboko, stawiam piedestały
+Am C F G
+Jutro będę duży, dzisiaj jestem mały
+[ref]
+Em Am
+Stawiam świat na głowie do góry nogami
+Em Am
+Na odwrót i wspak bawię się słowami
+Em Am
+Na białym czarnym kreślę jakieś plany
+F G Am
+Jutro będę duży, dzisiaj jestem mały
+[zwr]
+@repeat verse
+Mieszkam w wysokiej wieży, ona mnie obroni
+Nie walczę już z nikim, nie walczę już o nic
+Palą się na stosie moje ideały
+Jutro będę duży, dzisiaj jestem mały
+@end
+[^ref]

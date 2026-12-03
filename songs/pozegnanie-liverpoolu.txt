@@ -1,0 +1,49 @@
+---
+title: Pożegnanie Liverpoolu
+artist: Cztery Refy
+key: C
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+C C7 F C
+Żegnaj nam dostojny, stary porcie,
+C G
+Rzeko Mersey żegnaj nam!
+C C7 F C
+Zaciągnąłem się na rejs do Kalifornii,
+C G7 C
+Byłem tam już niejeden raz.
+[ref]
+G F C
+A więc żegnaj mi, kochana ma!
+C G
+Za chwilę wypłyniemy w długi rejs.
+C C7 F C
+Ile miesięcy Cię nie będę widział, nie wiem sam,
+C G7 C
+Lecz pamiętać zawsze będę Cię.
+[zwr]
+@repeat verse
+Zaciągnąłem się na herbaciany kliper,
+Dobry statek, choć sławę ma złą,
+A że kapitanem jest tam stary Burgess,
+Pływającym piekłem wszyscy go zwą.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Z kapitanem tym płynę już nie pierwszy raz,
+Znamy się od wielu, wielu lat.
+Jeśliś dobrym żeglarzem - radę sobie dasz,
+Jeśli nie - toś cholernie wpadł.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Żegnaj nam dostojny, stary porcie,
+Rzeko Mersey żegnaj nam.
+Wypływamy już na rejs do Kalifornii,
+Gdy wrócimy - opowiemy wam.
+@end
+[^ref]

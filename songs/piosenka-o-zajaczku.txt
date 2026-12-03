@@ -1,0 +1,50 @@
+---
+title: Piosenka o zajączku
+artist: Wolna Grupa Bukowina
+key: G
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+G F C G
+[zwr]
+@pattern verse
+G F C G
+Mam mało czasu tak mało jak piachu
+D A G
+W dziecięcej garści nad rzeką
+G F C G
+Zwieram powieki zatrzymać obraz
+D A G
+Co z moich wspomnień ucieka
+[ref]
+@pattern chorus
+G DF
+Bledną kolory i płynie, płynie
+C G
+Rzeka po szarej łące
+G DF
+I płynie płynie nie realniejąc
+C G
+Rzeką zielony zajączek
+[zwr]
+@repeat verse
+Biegnę wciąż biegnę przed siebie w siebie
+Tęczę rozgarniam rękami
+Letnim upałem wytrzeć do sucha
+Spotniałą wilgotną pamięć
+@end
+[^ref]
+[zwr]
+@repeat verse
+Rzeki jaszczurka w trawie się wije
+Słońce się chyli zrudziałe
+Wieczną zieloność zachować w oczach
+Tak wiele pragnę tak mało
+@end
+[ref]
+@repeat chorus
+Bledną wspomnienia i płynie rzeka
+Bez końca i bez początku
+Nasyć me oczy kolorem rosy
+I drzwi mi otwórz zajączku
+@end

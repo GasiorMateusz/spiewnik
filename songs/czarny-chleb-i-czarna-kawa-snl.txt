@@ -1,0 +1,56 @@
+---
+title: Czarny chleb i czarna kawa (SnL)
+artist: sł. Jerzy Filas, muz. Strachy na Lachy
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am
+Jedzie pociąg, złe wagony
+C
+Do więzienia wiozą mnie,
+G
+Świat ma tylko cztery strony,
+Am
+A w tym świecie nie ma mnie.
+[zwr]
+@repeat verse
+Gdy swe oczy otworzyłem
+Wielki żal ogarnął mnie,
+Po policzkach łzy spłynęły,
+Zrozumiałem wtedy, że...
+@end
+[ref]
+Am
+Czarny chleb i czarna kawa
+C
+Opętani samotnością,
+G
+Myślą swą szukają szczęścia,
+Am
+Które zwie się wolnością. | x2
+[zwr]
+@repeat verse
+Młodsza siostra zapytała:
+"Mamo, gdzie braciszek mój?"
+Brat twój w ciemnej celi siedzi,
+Odsiaduje wyrok swój.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wtem do celi klawisz wpada
+I zaczyna więźnia bić
+Młody więzień na twarz pada
+Serce mu przestaje bić
+@end
+[zwr]
+@repeat verse
+I nadejdzie chwila błoga,
+Śmierć zabierze oddech mój,
+Moje ciało stąd wyniosą,
+A pod celą będą znów...
+@end
+[ref]
+Inny czarny chleb i czarna kawa...

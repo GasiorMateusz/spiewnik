@@ -1,0 +1,110 @@
+---
+title: Let It Be
+artist: The Beatles
+key: A
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+A E F#m D
+A E
+[zwr]
+@pattern verse
+A E
+When I find myself in times of trouble
+F#m D
+Mother Mary comes to me
+A E
+Speaking words of wisdom
+D A E A
+Let it be
+A E
+And in my hour of dark ness
+F#m D
+She is standing right in front of me
+A E
+Speaking words of wisdom
+D A E A
+Let it be
+[ref]
+F#m E D A
+Let it be, let it be, let it be, let it be
+A E
+Whisper words of wisdom
+D A
+Let it be
+[zwr]
+@repeat verse
+And when the broken hearted people
+Living in the world agree
+There will be an answer
+Let it be
+For though they may be parted there is
+Still a chance that they will see
+There will be an answer
+Let it be
+@end
+[ref]
+F#m E
+Let it be, let it beeee,
+D A
+Let it be, let it be
+A E
+Yeah, there will be an answer
+D A E A
+Let it be medskip
+F#m E
+Let it be, let it beee,
+D A
+let it be, let it be
+F#m E
+Whisper words of wisdom
+D A E A
+Let it be
+[zwr]
+A E D A E A
+[ref]
+@pattern chorus
+F#m E
+Let it be, let it beeee,
+D A
+Let it be, let it be,
+A E
+Whisper words of wisdom
+D A E A
+Let it be
+[zwr]
+@repeat verse
+And when the night is cloudy
+There is still a light that shines on me
+Shine until tomorrow
+Let it be
+I wake up to the sound of music
+Mother Mary comes to me
+Speaking words of wisdom
+Let it be
+@end
+[ref]
+@repeat chorus
+Let it be, let it beeee,
+Let it be, let it be
+Yeah, there will be an answer
+Let it be medskip
+@end
+F#m E
+Let it be, let it beeee,
+D A
+Let it be, let it be
+A E
+Yeah, there will be an answer
+D A E A
+Let it be
+F#m E
+Let it be, let it be,
+D A
+Let it be, yeah, let it be
+A E
+Whisper words of wisdom
+D A E A
+Let it be
+[zwr]
+D A E D A

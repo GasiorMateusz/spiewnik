@@ -1,0 +1,54 @@
+---
+title: Znów wędrujemy
+artist: sł. K. K. Baczyński, muz. Grzegorz Turnau
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+Em Hm
+Znów wędrujemy ciepłym krajem
+Cmaj7 D
+Malachitową łąką morza
+Em Hm
+Ptaki powrotne umierają
+Cmaj7
+Wśród pomarańczy na rozdrożach
+Cmaj7 D
+Na fioletowo-szarych łąkach
+G F# Em
+Niebo rozpina płynność arkad
+Cmaj7 Em
+Pejzaż w powieki miękko wsiąka
+Cmaj7 Hm Em
+Zakrzepła sól na nagich wargach
+[zwr]
+@pattern verse
+Em Hm
+A wieczorami w prądach zatok
+Cmaj7 D
+Noc liże morze słodką grzywą
+Em Hm
+Jak miękkie gruszki brzemieje lato
+Cmaj7
+Wiatrem sparzone jak pokrzywą
+Cmaj7 D
+Przed fontannami perłowymi noc
+G F# Em
+Winogrona gwiazd rozdaje
+Cmaj7 Em
+Znów wędrujemy ciepłą ziemią
+Cmaj7 Hm
+Znów wędrujemy ciepłym -
+[zwr]
+@repeat verse
+- krajem
+Malachitową łąką morza
+Ptaki powrotne umierają
+Wśród pomarańczy na rozdrożach
+Przed fontannami perłowymi noc
+Winogrona gwiazd rozdaje
+Znów wędrujemy ciepłą ziemią
+Znów wędrujemy ciepłym
+@end
+Em
+Krajem

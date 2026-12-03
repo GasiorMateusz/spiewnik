@@ -1,0 +1,53 @@
+---
+title: Blues dla Małej
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: C
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+C G
+Wystukaj po torach do mnie list
+Am G
+Wtedy na pewno nie wyjedziesz cała.
+F C
+Niech będzie w nim lokomotywy gwizd
+Dm E Am
+Tylko zrób to jeszcze dla mnie Mała.
+C G
+Wystukaj po torach do mnie list -
+Am G
+Choćby w alfabecie Morse'a.
+F C
+Moja ulica jeszcze twardo śpi.
+Dm E Am
+Jeśli tak chcesz - w liście zostań.
+[ref]
+Hm7/5-
+A mogliśmy Mała razem łąką iść,
+Am
+Świt witać po kolana w rosie.
+G
+A mogliśmy Mała razem piwo pić,
+E
+Dom nasz zamienić na sto pociech.
+F
+A mogliśmy Mała konie kraść
+C
+Z niebieskiego, boskiego pastwiska.
+Hm7/5-
+A mogliśmy Mała w środku lata
+Ea
+Zbudować słoneczną przystań.
+[zwr]
+@repeat verse
+Napisz od serca do mnie list
+I zamieszkaj w tym liście cała.
+Niech śmiechu dużo będzie w nim.
+Obiecaj mi to dzisiaj Mała.
+Napisz od serca do mnie list
+Lecz proszę nie wysyłaj go nigdy.
+W szufladzie zamknij go na klucz
+Niech czeka wciąż lepszych dni.
+@end
+[^ref]

@@ -1,0 +1,53 @@
+---
+title: Kebab w cienkim cieście
+artist: Zacier
+key: Dm
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+Dm Dm
+Wyszedłem dzisiaj z roboty, gdyż nie miałem co robić w robocie
+Gm
+Poszedłem do Turka na rogu i mówię mu:
+Gm
+"daj mi proszę kebab w cienkim cieście"
+D# F Gm Gm
+A on mi na to, że niestety zabrakło baraniny
+D# F Gm Gm
+A on mi na to, że niestety zabrakło baraniny
+[ref]
+Gm Gm
+Kebab w cienkim cieście,
+D# D#
+Po nocach mi się śni, po nocach mi się śni
+F Dm
+Kebab w cienkim cieście,
+Gm Gm
+Podajcież dzisiaj mi, podajcież mi dajcież mi
+Gm Gm
+Kebab w cienkim cieście
+D# D#
+Po nocach mi się śni, o dibi dibi di
+F Dm Gm
+Kebab w cienkim cieście dajcież mi
+[zwr]
+Dm Dm
+Odszedłem niepocieszony i do nocy włóczyłem się po moim mieście
+Gm
+Na zawsze zapadną w mej pamięci te słowa jakże okrutne i złowieszcze
+Gm
+Bo to dzisiaj, właśnie dzisiaj zabrakło baraniny
+D# F Gm Gm
+Bo to dzisiaj, właśnie dzisiaj zabrakło baraniny
+D# F Gm Gm
+[^ref]
+[zwr]
+@repeat verse
+Nie pójdę już więcej na kebab
+I do śmierci będę żywił się jajecznicą
+Lecz czasem serce moje zadrga i zaskowyczę niczym hiena nad Pilicą
+Bo to dzisiaj, właśnie dzisiaj zabrakło baraniny
+Bo to dzisiaj, właśnie dzisiaj zabrakło baraniny
+@end
+[^ref]

@@ -1,0 +1,37 @@
+---
+title: Ocean
+artist: Mirosław Hrynkiewicz
+key: A
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+@pattern verse
+A G D A
+Oceanie sinowłosy białe statki ku mnie wyślij
+A G D A
+Dwa kamyki moje myśli na otwartych dłoniach niosę
+A E G D
+Daj mi miejsce w głębi morza szczyptę lądu szczyptę skały
+A G D A
+Tu zbuduję zamek biały tutaj gniazdo swe założę
+[zwr]
+@repeat verse
+Gdzieś daleko w stu stolicach żyją ludzie biją w dzwony
+Niezliczone bataliony przyczajone na granicach
+Marszałkowie szklanoocy palą owce i dziewczęta
+Kto o kwiatach dziś pamięta szumią giełdy w głębi nocy
+@end
+[zwr]
+@repeat verse
+W głębi morza zabłąkany nie chcę nic o ludziach słyszeć
+Biały kolor, kolor ciszy w moim zamku białe ściany
+W moim zamku gdzieś w ogrodzie będę czytał wschodnie baśnie
+Zanim słońce w morzu zgaśnie żeby z morza powstać znowu
+@end
+[zwr]
+@repeat verse
+A gdy ludzie wypełnieni nienawiścią w jednej chwili
+Zniszczą wszystko co stworzyli wielkim ogniem z wnętrza ziemi
+Znikną lądy zniknie morze nie wie nikt co będzie potem
+W białych światach ja z powrotem w łonie matki się ułożę
+@end

@@ -1,0 +1,84 @@
+---
+title: Bracka
+artist: Grzegorz Turnau
+key: "G#m"
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G#m F#
+Na północy ściął mróz
+H E
+Z nieba spadł wielki wóz
+G D A Am2 Am
+Przykrył drogi pola i lasy
+D G
+Myśli zmarzły na lód
+H Em
+Dobre sny zmorzył głód
+F E
+Lecz przynajmniej się można przestraszyć
+[zwr]
+@repeat verse
+Na południu już skwar
+Miękki puch z nieba zdarł
+Kruchy pejzaż na piasek przepalił
+Jak upalnie mój boże
+Lecz przynajmniej być może
+Wreszcie byśmy się tam zakochali
+@end
+[ref]
+@pattern chorus
+Am G F G
+A w Krakowie na Brackiej pada deszcz
+F G Dm B
+Gdy konieczność istnienia trudna jest do zniesienia
+Am G F G
+W korytarzu i w kuchni pada też
+F G Dm B
+Przyklejony do ściany zwijam mokre dywany
+Am G F G
+Nie od deszczu mokre lecz od łez
+[zwr]
+@repeat verse
+Na zachodzie już noc
+Wciągasz głowę pod koc
+Raz zasypiasz i sprawa jest czysta
+Dłonie zapleć i złóż
+Nie obudzisz się już
+Lecz przynajmniej raz możesz się wyspać
+@end
+[zwr]
+@repeat verse
+Jeśli wrażeń cię głód
+Zagna kiedyś na wschód
+Nie za długo tam chyba wytrzymasz
+Lecz na wschodzie przynajmniej
+Życie płynie zwyczajnie
+Słońce wschodzi i dzień się zaczyna
+@end
+[ref]
+@repeat chorus
+A w Krakowie na Brackiej pada deszcz
+Przemęczony i senny zlew przecieka kuchenny
+Kaloryfer jak mysz się poci też
+Z góry na dół kałuże przepływają po sznurze
+Nie od deszczu mokrym lecz od łez
+@end
+[ref]
+@repeat chorus
+Bo w Krakowie na Brackiej pada deszcz
+Gdy zagadka istnienia zmusza mnie do myślenia
+W korytarzu i w kuchni pada też
+Przyklejony do ściany zwijam mokre dywany
+Nie od deszczu mokre lecz od łez
+@end
+[ref]
+Am G F G
+Bo w Krakowie na Brackiej pada deszcz
+Am G F G
+Bo w Krakowie na Brackiej pada
+F
+Pada deszcz
+Dm Am
+Pada deszcz

@@ -1,0 +1,71 @@
+---
+title: Wind of Change
+artist: Scorpions
+key: F
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+F Dm F Dm Am Dm Am G
+[zwr]
+@pattern verse
+C Dm C
+I follow the Moskva down to Gorky Park
+Dm Am G
+Listening to the wind of change
+C Dm C
+An August summer night, soldiers passing by
+Dm Am G
+Listening to the wind of change
+[zwr]
+F Dm F Dm Am Dm Am G
+[zwr]
+@repeat verse
+The world is closing in and did you ever think
+That we could be so close like brothers?
+The future's in the air, I can feel it everywhere
+Blowing with the wind of change
+@end
+[ref]
+@pattern chorus
+C G5 Dm G5
+Take me to the magic of the moment
+C G5
+On a glory night
+Dm G5 Am7
+Where the children of tomorrow dream away
+F G5
+In the wind of change
+[zwr]
+@repeat verse
+Walking down the street
+And distant memories are buried in the past forever
+I follow the Moskva and down to Gorky Park
+Listening to the wind of change
+@end
+[ref]
+@repeat chorus
+Take me to the magic of the moment
+On a glory night
+Where the children of tomorrow share their dreams
+With you and me
+@end
+[^ref]
+[zwr]
+Am7 G5
+The wind of change blows straight into the face of time
+Am7 G5
+Like a storm wind that will ring the freedom bell
+C
+For peace of mind
+Dm E7
+Let your balalaika sing what my guitar wants to say
+[ref]
+@repeat chorus
+Take me to the magic of the moment
+On a glory night
+Where the children of tomorrow share their dreams
+With you and me
+@end
+[^ref]
+[zwr]
+F Dm F Dm Am Dm Am G

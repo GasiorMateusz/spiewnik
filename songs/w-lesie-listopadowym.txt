@@ -1,0 +1,58 @@
+---
+title: W lesie listopadowym
+artist: sł. Jerzy Harasymowicz, muz. Zbigniew Bogdański
+key: Am
+tags: [Piosenki turystyczne]
+---
+[zwr]
+Am G Am G Am G Am E
+[ref]
+E7 Am
+Wokół góry, góry i góry
+E7 Am
+I całe moje życie jest w górach
+C G
+Ileż piękniej drozdy leśne śpiewają
+E7 A
+Niż śpiewak płatny na chórach
+E7 Am
+Wokół lasy, lasy i wiatr
+E7 Am
+I całe życie w wiatru świstach
+C G
+Wszyscy których kocham wita was
+E7 Am
+Modrzewia ikona złocista
+[zwr]
+@pattern verse
+Dm E7 Am
+Jak łasiczki ścieżka w śniegach
+Dm G C Am
+Droga życia była kręta
+Dm E7 Am
+Teraz z lasów zeszła na mnie
+E7 Am
+Młodych jodeł zieleń święta
+[zwr]
+@repeat verse
+Ważne są tylko kopuły pieśni
+Które na górze wysokiej zostaną
+Nikt nie szuka inicjałów cieśli
+Gdy cieśle dom postawią
+@end
+[^ref]
+[zwr]
+@repeat verse
+Nieludzką ręką malowany jest
+Wielki smutek duszy mojej
+Lecz nawet złockiej ikonie
+Ja nigdy nic nie powiem
+@end
+[zwr]
+@repeat verse
+Przyjaciele którzy jemiołę czcicie
+Dobrze że chodzicie światem
+Wkrótce jodełkę zieloną spalicie
+By darzyła was ciepłym latem
+@end
+[^ref]

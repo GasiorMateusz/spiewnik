@@ -1,0 +1,75 @@
+---
+title: Krowa
+artist: Jacek Kaczmarski
+key: Am
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+Am
+Gdzieś na wiosnę front już przeszedł, chłopcy poszli w trop - mnie w lesie
+A7 Dm
+Chłop rannego znalazł i się ulitował.
+Dm Am
+Młody był i niebogaty, trochę traw, coś na kształt chaty,
+E7 Am
+A w oborze jedna zabiedzona krowa.
+[ref]
+@pattern chorus
+Am
+Leżę w słomie, liżę rany, wtem chłop wpada zastrachany:
+A7 Dm
+- Idą Ruskie! - Woła - ale od zachodu!
+Dm Am
+- Cóżeś taki niespokojny? Może to już koniec wojny,
+E7 Am
+Albo władzę przysyłają dla narodu!
+[zwr]
+@repeat verse
+Podchodzimy na skraj lasu, A tam Ruskie - krowy pasą -
+Stado z tysiąc sztuk, dorodne, zdrowe, mleczne.
+Skoro trawę żre pod strażą, Znać - do Rosji je prowadzą
+Spod Poznania, więc zdobyczne - poniemieckie.
+@end
+[ref]
+@repeat chorus
+Słuchaj - mówię - coś tak czuję, Że tu sobie pohandlujesz.
+Idź po bimber, coś go za oborą schował -
+Ruski nie zje, a wypije a to bydło jest niczyje,
+Przecież przyda się w oborze - druga krowa!
+@end
+[zwr]
+@repeat verse
+Idzie chłop - i mowa krótka: wódka - krowa, krowa - wódka,
+Ale strażnik z karabinem - niet - powiada.
+Jak się krowy nie doliczą, to pod mur postawią z niczym.
+Nam się czisło, czyli liczba musi zgadzać!
+@end
+[ref]
+@repeat chorus
+Chłop pomyślał i zaradził, chudą krowę przyprowadził,
+Dodał bimber i zamienił ją - na tłustą.
+Mało ryczy, mleko daje, chłop się cieszy, a ja - wzajem,
+Żeśmy krową - świnię podłożyli Ruskom!
+@end
+[zwr]
+@repeat verse
+Jeszcze dobrze nie strzeźwieli - do zagrody przylecieli,
+Krowę w łańcuch, mnie na muszkę, chłop pobity -
+Tak napili się za darmo, odzyskali własność armii,
+I wykryli na dodatek - schron bandyty
+@end
+[ref]
+@repeat chorus
+Dziesięć lat ich kraj zwiedzałem, w jedenasty rok na stałe
+Powróciłem tu, gdzie z nimi handlowałem.
+Chłopu poszło nie tak gładko - żyje ponoć - pod Kamczatką,
+W każdym razie już go więcej nie widziałem.
+@end
+[zwr]
+@repeat verse
+Nasza krowa - jakby zgadła, co ją czeka - szybko padła,
+Nim przegnali ją na tamtą Bugu stronę.
+Pogrzeb miała uroczysty - w ziemi bliskiej, bo ojczystej
+Leżą kości jej - starannie ogryzione.
+@end

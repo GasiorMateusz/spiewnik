@@ -1,0 +1,65 @@
+---
+title: Rozmowa (Jano)
+artist: Nieznany wykonawca
+key: D
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+D Em G A
+Pytasz się mnie, Jano
+D Em G A
+Czy jeszcze śpiewamy
+D Em G A
+Czy ciągle jeździmy
+D Em G A
+Z pieśnią po kraju...
+[zwr]
+@repeat verse
+Ja już prawie zapomniałem, Jano
+Jakie to jest ważne,
+Żeby się ludzie
+Nawzajem słuchali.
+@end
+[ref]
+G
+Od Beskidu wiosna idzie
+D Hm
+Już ją czuć,
+D G A
+Chociaż góry otulone w biały puch.
+Em F#m Hm
+Obudź się, jeszcze wszystko możesz zmienić,
+D G Em D
+Głowę trzymaj wysoko w chmurach
+Nogi twardo na ziemi.
+[zwr]
+@repeat verse
+Pytasz się mnie, Jano
+Co tam u chłopaków
+Czy wszyscy szczęśliwi,
+czy są kochani...
+@end
+[zwr]
+@repeat verse
+Co mam ci powiedzieć, Jano
+tak właściwie - nie wiem,
+Jakoś nigdy o tym szczerze
+Nie rozmawiamy.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Tak sobie stoimy, Jano
+W biegu rozmawiamy,
+Nie mam nawet czasu,
+żeby cię odwiedzić...
+@end
+[zwr]
+@repeat verse
+Szczęście, że zostało, Jano
+jeszcze kilka marzeń
+Wierzę, przyjdzie czas,
+uda się je spełnić...
+@end
+[^ref]

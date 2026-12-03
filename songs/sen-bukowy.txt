@@ -1,0 +1,45 @@
+---
+title: Sen bukowy
+artist: Pod Jednym Dachem
+key: C
+tags: [Piosenki turystyczne]
+---
+[ref]
+@pattern chorus
+C G Am
+Kiedyś zbuduję dla nas dom
+F G C
+Z traw połonin i bukowych drzew
+C G Am
+Razem z tobą zamieszkam w nim
+F G C
+Tak się spełni nasz bukowy sen
+[ref]
+@repeat chorus
+Kiedyś zbuduję dla nas dom
+Z naszych snów i marzeń sprzed lat
+A gdy podasz mi rękę swą
+Roztańczymy w nas cały świat
+@end
+[zwr]
+Am G Am Em
+Lecz gdy wiatr połamie drzewa
+F G
+W swoich ramionach będziemy się kryć
+Am G Am Em
+Po wielkiej burzy nastanie noc
+F G
+A my będziemy znów śnić
+[^ref]
+[ref]
+@repeat chorus
+Że kiedyś zbuduję dla nas dom
+Z traw połonin i bukowych drzew
+Razem z tobą zamieszkam w nim
+Tak się spełni nasz bukowy sen
+@end
+[zwr]
+Am G Am Em F G
+(koniec staccato)
+Am G Am Em F G
+[^ref]

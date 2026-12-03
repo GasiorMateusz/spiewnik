@@ -1,0 +1,42 @@
+---
+title: Oprócz błękitnego nieba
+artist: Golden Life
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em D
+Kiedy jestem sam
+H7 C D
+Przyjaciele są daleko, ode mnie, ode mnie
+H7
+Gdy mam wreszcie czas dla siebie
+[zwr]
+@repeat verse
+Kiedy sobie wspominam
+Dawne, dobre czasy,
+Czuje się jakoś dziwnie, dzisiaj noc jest czarniejsza
+@end
+[ref]
+C D Em
+Oprócz błękitnego nieba
+Nic mi dzisiaj nie potrzeba
+[zwr]
+@repeat verse
+Gdzie są wszystkie dziewczęta,
+Które kiedyś tak bardzo kochałem, kochałem
+Kto z przyjaciół pamięta ile razy dla nich przegrałem
+@end
+[zwr]
+@repeat verse
+W gardle zaschło mi
+I butelka zupełnie, zupełnie, już pusta, już pusta
+Nikt do drzwi już dzisiaj nie zastuka
+@end
+[^ref]
+[ref]
+C D Em
+Oprócz drogi szerokiej, oprócz góry wysokiej
+Oprócz kawałka chleba, oprócz błękitu nieba
+[^ref]

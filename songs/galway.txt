@@ -1,0 +1,55 @@
+---
+title: Galway
+artist: Robert Kasprzycki i Carrantuohill
+key: Em7
+tags: [Robert Kasprzycki]
+---
+[zwr]
+Em7 G C2 G
+Hen daleko, gdzie nie sięga wzrok i pamięć,
+Jest mój dom, jest mój dom.
+W mech zaklęty, w szary progu kamień,
+Czeka wciąż, czeka wciąż.
+[ref]
+@pattern chorus
+D C2 G
+Ojciec mój, jeszcze wczoraj taki młody,
+D C2 G
+Dziś już tylko, z wiarą patrzy w dal.
+Em7 G C2 G
+Chce doczekać, uśmiechnąć się i odejść,
+Em7 G C2 G
+Wracać czas, wracać czas.
+[zwr]
+Em7 G C2 G
+Gdzie sokoły, wiją gniazda pośród skał,
+Jest mój dom.
+Słońca promień, srebrny skrzydeł blask,
+Wracać czas, wracać czas
+[ref]
+@repeat chorus
+Ostrza skał, spadają w czarne morze,
+Dumnie grzmi, oceanu dziki śpiew.
+Shannon, jak kochanka płyniesz,
+Gdzie Galway Bay, gdzie Galway.
+@end
+[zwr]
+Em7 G C2 G
+Nad wzgórzami, grzmią irlandzkie dudy,
+Wyje wiatr, wyje wiatr.
+Hen w dolinach, gaśnie płomień róż,
+Mgła opada.
+[ref]
+@repeat chorus
+Ojciec mój, znowu taki młody,
+Biegnie zboczem, ile w piersi tchu.
+I dziewczynie, pierwszy bukiet wrzosów,
+Niesie znów, niesie znów.
+@end
+[ref]
+@repeat chorus
+Ostrza skał, spadają w czarne morze,
+Dumnie grzmi, oceanu dziki śpiew.
+Shannon, jak czas wieczna płyniesz,
+Gdzie Galway Bay, gdzie Galway
+@end

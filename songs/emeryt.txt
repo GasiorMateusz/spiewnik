@@ -1,0 +1,46 @@
+---
+title: Emeryt
+artist: sł. Tomasz Piórski, muz. Ryszard Muzaj
+key: Dm
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Dm Am
+Leżysz wtulona w pościel, coś cichutko mruczysz przez sen
+F A
+Łóżko szerokie a pościel świeża - za oknem nowy dzień…
+Dm C
+A jeszcze niedawno koja, w niej pachnący rybą koc
+F A
+Fale bijące o pokład i bosmana zdarty głos
+[ref]
+Dm C G Dm
+To wszystko było, minęło - zostało tylko wspomnienie...
+Już nie poczuję wibracji pokładu, gdy kable grają…
+Już tylko dom i ogródek i tak aż do śmierci.
+A przecież stare żaglowce po morzach jeszcze pływają...
+[zwr]
+@repeat verse
+Nie gniewaj się kochanie, że trudno ze mną żyć
+Że zapomniałem kupić mleko i gary zmyć...
+Lecz jeszcze niedawno okręt mym drugim domem był
+Tam nie stało się w kolejkach, tam nie było miejsca dla złych
+@end
+[^ref]
+[zwr]
+@repeat verse
+Upłynie sporo czasu nim przyzwyczaję się
+Czterdzieści lat na morzu, zamkniętych w jeden dzień
+Skąd lekarz może wiedzieć, że za morzem tęskno mi?
+Że duszę się na lądzie, że śni mi się pokład pełen ryb?
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wiem, że masz do mnie żal, mieliśmy do przyjaciół iść
+Spotkałem kolegę z rejsu, on w morze idzie dziś...
+Siedziałem potem na kei, ze łzami patrzyłem w port
+Jeszcze przyjdzie dzień, że opuszczę go.. A narazie...
+@end
+[^ref]

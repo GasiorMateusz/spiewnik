@@ -1,0 +1,66 @@
+---
+title: Do lata
+artist: Bajm
+key: E
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+E C#m
+Znów przyjdzie maj
+F#m H
+A z majem bzy
+E C#m F#m H
+I czekać mam na lepsze dni
+E G#
+Znów przyjdzie mi
+C#m F#
+Nosić przykrótkie sny
+[ref]
+E C#m F#m
+Do lata, do lata, do lata
+H E
+Piechotą będę szła
+A7
+Ah, ah, ah, ah, ah
+E E7
+Yeah, yeah, yeah, uh, uh, uh
+[zwr]
+@repeat verse
+Znów kupisz mi
+Coś na imieniny
+Hm, ja to wiem i czuję, że
+Znów przyjdzie mi
+Nosić przykrótkie sny
+@end
+[^ref]
+[zwr]
+A
+Przykrótkie sny nie w porę
+C
+Zbyt lekko się ubiorę
+E
+Noc długa, świt w szronach
+E7
+I wiosna spóźniona
+[zwr]
+A
+I twoje słowa zimne
+C
+Że nie ma drogi innej
+H C
+Do lata, do lata, do lata
+C H
+Tak dłuży się czas
+H
+Gdybyś tylko chciał!
+[zwr]
+E C#m F#m H
+To byłoby lato już
+E C#m F#m H
+I słońce, i szaleństwo burz
+E G#
+Lecz dajesz mi
+C#m F#
+Tylko przykrótkie sny, więc
+[^ref]

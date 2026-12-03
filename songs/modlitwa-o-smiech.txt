@@ -1,0 +1,54 @@
+---
+title: Modlitwa o śmiech
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: Am
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+Am A2 Am A2
+F C Hm7/5- Am
+F C G
+Am Hm7/5- C G
+Am Hm7/5- C G
+Am
+[zwr]
+@pattern verse
+Am
+Śmiechu mi trzeba
+Hm7/5-
+Na te dziwne czasy
+C
+Śmiechu zdrowego
+G Am
+Jak źródlana woda
+[zwr]
+@repeat verse
+Niech mnie kołysze
+W tej wielkiej podróży
+I niech prowadzi
+Gdzie śmieszna gospoda
+@end
+[ref]
+F C
+Niech dźwięczy męczy
+Am Hm7/5-
+Aż do zadyszki
+C G
+Śmiechu mi trzeba
+Am Abmus2 Am Abmus2
+Przede wszystkim
+[zwr]
+@repeat verse
+Niech się zatrzęsą
+Od śmiechu ściany
+Niechaj na zawsze
+Będę nim pijany
+@end
+[zwr]
+@repeat verse
+Nie okrutnego
+Nie cynicznego
+Śmiechu mi trzeba
+Bardzo ludzkiego
+@end
+[^ref]

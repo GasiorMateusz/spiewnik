@@ -1,0 +1,46 @@
+---
+title: Wielorybnicy
+artist: EKT Gdynia
+key: Am
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Am Em Am Em
+Nasz diament prawie gotów już, w cieśninach nie ma kry.
+Am Em Dm Em Am
+Na kei piękne panny stoją, w oczach błyszczą łzy.
+@end
+Kapitan w niebo wbija wzrok – ruszamy lada dzień,
+Płyniemy tam gdzie słońca blask nie zmąci nocy cień.
+[ref]
+Am Em Am
+A więc krzycz O– ho!
+Am Em Am
+Odwagę w sercu miej!
+Am C G
+Wielorybów cielska groźne są,
+Dm Em Am
+Lecz dostaniemy je!
+[zwr]
+@repeat verse
+Hej panno powiedz po co łzy, nic nie zatrzyma mnie.
+Bo prędzej w morzach kwiat zakwitnie, niż wycofam się.
+@end
+No nie płacz mała, wrócę tu, nasz los nie taki zły,
+Bo da dukatów wór za tran i wieloryba kły.
+[^ref]
+[zwr]
+@repeat verse
+Na deku stary wąchał wiatr, lunetę w ręku miał.
+Na łodziach, co zwisały już, z harpunem każdy stał.
+@end
+I dmucha tu i dmucha tam ogromne stado wciąż.
+Harpuny, wiosła liny brać i ciągaj brachu ciąg!
+[^ref]
+[zwr]
+@repeat verse
+I dla wieloryba już ostatni to dzień,
+Gdy śmiały harpunnik uderza weń!
+@end
+[^ref]

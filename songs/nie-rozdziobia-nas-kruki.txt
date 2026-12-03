@@ -1,0 +1,41 @@
+---
+title: Nie rozdziobią nas kruki
+artist: sł. Edward Stachura, muz. Krzysztof Myszkowski
+key: D
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+D G0 Hm G
+Nie rozdziobią nas kruki
+F#m Em A A7/4
+Ni wrony, ani nic!
+D G0 Hm G
+Nie rozszarpią na sztuki
+D A G
+Poezji wściekłe kły!
+[ref]
+F# Hm
+Ruszaj się, Bruno, idziemy na piwo;
+G D A A7/4
+Niechybnie brakuje tam nas!
+F# Hm
+Od stania w miejscu niejeden już zginął,
+G D A D
+Niejeden zginął już kwiat!
+[zwr]
+@repeat verse
+Nie omami nas forsa
+Ni sławy pusty dźwięk!
+Inną ścigamy postać:
+Realnej zjawy tren!
+@end
+[^ref]
+[zwr]
+@repeat verse
+Nie zdechniemy tak szybko,
+Jak sobie roi śmierć!
+Ziemia dla nas za płytka,
+Fruniemy w górę gdzieś!
+@end
+[^ref]

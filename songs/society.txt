@@ -1,0 +1,66 @@
+---
+title: Society
+artist: Eddie Vedder
+key: C
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+C G Am
+Oh it's a mystery to me.
+C F G
+We have a greed, with which we have agreed...
+F G Am
+And you think you have to want more than you need...
+F G Am
+Until you have it all, you won't be free.
+[ref]
+@pattern chorus
+F C
+Society, you're a crazy breed.
+G Am
+I hope you're not lonely, without me.
+[zwr]
+@repeat verse
+When you want more than you have, you think you need...
+And when you think more then you want, your thoughts begin to bleed.
+I think I need to find a bigger place...
+Cause when you have more than you think, you need more space.
+@end
+[ref]
+@repeat chorus
+Society, you're a crazy breed.
+I hope you're not lonely, without me.
+@end
+F C
+Society, crazy indeed...
+G Am
+I hope you're not lonely, without me.
+[zwr]
+@repeat verse
+There's those thinkin' more or less, less is more,
+But if less is more, how you keepin' score?
+It means for every point you make, your level drops.
+Kinda like you're startin' from the top...
+@end
+Am
+And you can't do that.
+[ref]
+@repeat chorus
+Society, you're a crazy breed.
+I hope you're not lonely, without me.
+@end
+F C
+Society, crazy indeed...
+G Am
+I hope you're not lonely, without me
+[ref]
+@repeat chorus
+Society, have mercy on me.
+I hope you're not angry, if I disagree.
+@end
+F C
+Society, crazy indeed.
+G Am
+I hope you're not lonely...
+Without me.

@@ -1,0 +1,49 @@
+---
+title: Gdzie ta keja
+artist: Jerzy Porębski
+key: Am
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Am G Am
+Gdyby tak ktoś przyszedł i powiedział: Stary, czy masz czas?
+C G7 C
+Potrzebuję do załogi jakąś nową twarz,
+C C7 F Dm
+Amazonka, Wielka Rafa, oceany trzy,
+Am E7 Am
+Rejs na całość, rok, dwa lata - to powiedziałbym:
+[ref]
+Am G Am
+Gdzie ta keja, a przy niej ten jacht?
+C G C
+Gdzie ta koja wymarzona w snach?
+Gm A7 Dm A7 Dm
+Gdzie te wszystkie sznurki od tych szmat?
+Am E7 Am
+Gdzie ta brama na szeroki świat?
+Am G Am
+Gdzie ta keja, a przy niej ten jacht?
+C G C
+Gdzie ta koja wymarzona w snach?
+Gm A7 Dm A7 Dm
+W każdej chwili płynę w taki rejs,
+Am E7 Am
+Tylko gdzie to jest? No gdzie to jest?
+[zwr]
+@repeat verse
+Gdzieś na dnie wielkiej szafy leży ostry nóż,
+Stare dżinsy wystrzępione impregnuje kurz,
+W kompasie igła zardzewiała, lecz kierunek znam,
+Biorę wór na plecy i przed siebie gnam.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Przeszły lata zapyziałe, rzęsą porósł staw,
+A na przystani czółno stało - kolorowy paw.
+Zaokrągliły się marzenia, wyjałowiał step,
+Lecz ciągle marzy o załodze ten samotny łeb.
+@end
+[^ref]

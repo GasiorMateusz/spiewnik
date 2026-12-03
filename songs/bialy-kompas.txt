@@ -1,0 +1,41 @@
+---
+title: Biały kompas
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: Am
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Am G C
+Ciemna wódka nocy cieknie przez próg
+F C G
+I lepi się do nóg jak ślepy pies
+Am C G
+Biały kompas z białą gorączką
+F Em Am
+Wychyla się w stronę świtu
+[ref]
+F C G
+Niebo całe zapisane jest
+F C G
+Pismem obrazkowym gwiazd
+F C G
+Więc czytasz głośno aż puchną Ci oczy
+Em G Em Am
+Pod oknem drzewa chodzą na wietrze samotnie
+[zwr]
+@repeat verse
+Mroczna wódka toczy kamień przez noc
+Na trwogę bije dzwon ma ciemny ton
+Biały kompas nie da odpocząć
+Dobija się w stronę świtu
+@end
+[^ref]
+[zwr]
+@repeat verse
+W Krakowie powiedzieli mi
+Że jak ktoś jest wypity to nie wygwiżdże żadnej melodii
+W Krakowie powiedzieli mi też
+Że jak komuś dymi z czachy to też mu się to nie uda
+@end
+[^ref]

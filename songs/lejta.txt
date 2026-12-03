@@ -1,0 +1,48 @@
+---
+title: Lejta
+artist: Oreada
+key: Am
+tags: [Yapa 2024]
+---
+[zwr]
+@pattern verse
+Am G
+Pierwszy łyk, by prawdę wyznać,
+Am
+Drugi by na nogach stać,
+C G
+Chociaż wiesz, że to trucizna
+Am
+Wciąż ochotę masz ją lać
+[zwr]
+@repeat verse
+Szkło napełnia się co chwilę,
+Coraz lepszy ma to smak,
+Świat piększniejszy się wydaje,
+Liczyć się przestaje czas
+@end
+[ref]
+@pattern chorus
+F2
+Dobrze, że my wczoraj nic,
+G
+Byśmy się źle czuli,
+Am
+Wczoraj nic a nic,
+A B C A
+Tylko grzecznie spać
+[ref]
+@repeat chorus
+Dobrze, że my wczoraj nic,
+Byśmy się tym struli,
+Wczoraj nic a nic,
+Cała nasza brać
+@end
+[zwr]
+@repeat verse
+Chociaż smutki, troski żale,
+Co dzień towarzyszą nam
+Teraz nas nie martwią wcale,
+Hej karczmarzu, polej nam
+@end
+[^ref]

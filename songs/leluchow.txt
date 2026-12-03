@@ -1,0 +1,48 @@
+---
+title: Leluchów
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: Am
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Am C G
+Wyjedź ze mną dziś jeszcze
+Am C G
+Przecież blisko jest dworzec
+Am C G
+Wyjedź ze mną natychmiast
+Am C D D7
+Tylko to nam pomoże
+[ref]
+G
+W Leluchowie miła
+C G
+Czereśnie dziko krwawią
+C
+Tam granicy pilnuje
+G Am D7
+Całkiem wesoły anioł
+G
+W Leluchowie miła
+C G
+Zaczyna się koniec świata
+C G
+Tam anioł traci głowę
+Am C G
+Z brzozami się brata
+[zwr]
+@repeat verse
+Wyjedź ze mną do lata
+Przecież jeszcze nie koniec
+Schowaj trochę uśmiechu
+Na naszą wspólną drogę
+@end
+[zwr]
+@repeat verse
+Kiedy będziesz już ze mną
+To nikomu nie powiem
+Że szczęśliwi byliśmy
+Kiedyś w Leluchowie
+@end
+[^ref]

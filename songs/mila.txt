@@ -1,0 +1,49 @@
+---
+title: Miła
+artist: oryg. Karel Kryl, wersja polska Antonina Krzysztoń, EKT Gdynia
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em
+Szczur kończy gulasz mdły już pora wyjść z kantyny
+H7
+Karcianej zapis gry na liście od dziewczyny
+Am
+Przed nami długa noc ruszamy jutro z rana
+G H7
+Pod szary wpełzasz koc co skrywa grzech Onana
+[ref]
+Em Am H7
+Miła nie przychodź na wołanie
+Em Am H7
+Miła wojenka moja pani
+G D Em
+Z nią się kochać chcę
+D H7
+Gdy w nocy się budzę
+Em Am H7
+Miła twą postać widzę we śnie
+Am H7
+Miła dojrzałe dwie czereśnie
+G D Em
+Weźmiesz z dłoni mej
+D H7 Em
+Gdy kiedyś powrócę
+[zwr]
+@repeat verse
+Dwadzieścia prawie lat i w czapkę znaczek wpięty
+Papieros w kącie warg niedbale uśmiechniętych
+Obija się o bok nabite parabellum
+Śpiewamy idąc w krok dwa metry od burdelu
+@end
+[^ref]
+[zwr]
+@repeat verse
+Już dojadł resztki szczur do koszar powracamy
+Na ścianach latryn wzór z napisów nie dla damy
+Na sen nam czasu brak kostucha kości liczy
+Pijani w drobny mak walimy się na prycze
+@end
+[^ref]

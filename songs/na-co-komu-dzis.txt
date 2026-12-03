@@ -1,0 +1,59 @@
+---
+title: Na co komu dziś
+artist: Lady Pank
+key: F
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+F Am F G
+Stała pod ścianą sącząc kakao
+F Am F G
+Kapela cięła walca na sześć
+F Am F G
+Spytałem skromnie "czy pójdziesz do mnie"
+F Am F G
+Kiwnęła głową zgadzając się
+[ref]
+@pattern chorus
+Am G C F
+Trzeba zawsze żyć biegnącą chwilą
+Am G C F
+Na co komu dziś wczorajszy dzień
+[zwr]
+@repeat verse
+Topiłem smutki w butelce wódki
+Obok Japończyk do lustra pił
+Pytam żółtego: "powiedz dlaczego,
+też jesteś smutny?" On na to mi
+@end
+[ref]
+@repeat chorus
+Na co komu dziś wczorajsza miłość
+Na co komu dziś wczorajszy sen
+@end
+Am G C F
+Po co dalej pić to samo piwo
+Am G C F
+Kiedy czujesz że uleciał gaz
+[zwr]
+@repeat verse
+Chciałem być sobą za wielką wodą
+Na czekoladę poczułem chęć
+Była namiętna, bardzo nieletnia
+I dobrze znała refrenu sens
+@end
+[ref]
+Na co komu dziś wczorajsza miłość...
+[ref]
+F G AmFG
+Spotkałem narzeczoną
+F G AmFG
+Taką ze szkolnych lat
+F G AmFG
+Próbowaliśmy mocno
+F G AmFG
+By taniec naszych ciał
+Rozgrzała jakaś iskra
+[ref]
+Na co komu dziś wczorajsza miłość...

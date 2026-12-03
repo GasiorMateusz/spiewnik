@@ -1,0 +1,65 @@
+---
+title: Jak
+artist: sł. Edward Stachura, muz. Krzysztof Myszkowski
+key: D
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+D A
+Jak po nocnym niebie sunące
+G D
+Białe obłoki nad lasem
+Em G
+Jak na szyi wędrowca apaszka
+D D4
+Szamotana wiatrem
+[zwr]
+@repeat verse
+Jak wyciągnięte tam powyżej
+Gwiaździste ramiona wasze
+A tu są nasze,
+A tu są nasze
+@end
+[zwr]
+@repeat verse
+Jak suchy szloch w tę dżdżystą noc
+Jak winny-li-niewinny sumienia wyrzut
+Że się żyje gdy umarło
+Tylu tylu tylu
+@end
+[zwr]
+@repeat verse
+Jak suchy szloch w tę dżdżystą noc
+Jak lizać rany celnie zadane
+Jak lepić serce w proch
+Potrzaskane
+@end
+[zwr]
+@repeat verse
+Jak suchy szloch w tę dżdżystą noc
+Pudowy kamień, pudowy kamień
+Ja na nim stanę, on na mnie stanie,
+On na mnie stanie, spod niego wstanę
+@end
+[zwr]
+@repeat verse
+Jak suchy szloch w tę dżdżystą noc
+Jak złota kula nad wodami
+Jak świt pod spuchniętymi
+Powiekami
+@end
+[zwr]
+@repeat verse
+Jak zorze miłe, śliczne polany
+Jak słońca pierś, jak garb swój nieść
+Jak do was, siostry mgławicowe,
+Ten zawodzący śpiew
+@end
+[zwr]
+@repeat verse
+Jak biec do końca potem odpoczniesz,
+Potem odpoczniesz, cudne manowce,
+Cudne manowce, cudne,
+Cudne manowce
+@end

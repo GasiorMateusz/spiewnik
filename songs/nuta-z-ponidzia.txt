@@ -1,0 +1,58 @@
+---
+title: Nuta z Ponidzia
+artist: Wolna Grupa Bukowina
+key: Am
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+Am Fmaj7 G Cmaj7 Dm7 G C Dm7 E7/4
+Am G6 Fmaj7 G6 Am G Em E
+[zwr]
+@pattern verse
+Am F G Cmaj7
+Polami, polami, po miedzach, po miedzach
+Dm7 G Cmaj7
+Po błocku skisłym w mgłę i wiatr
+Dm7 E7
+Nie za szybko kroki drobiąc
+Am G6 Fmaj7 G
+Idzie wiosna idzie nam
+Am G Em E Am
+Idzie wiosna idzie nam
+[zwr]
+Am F E Am F E
+[zwr]
+@repeat verse
+Rozłożyła wiosna spódnicę zieloną
+Przykryła błota bury błam
+Pachnie ziemia ciałem młodym
+Póki wiosna póki trwa
+Póki wiosna póki trwa
+@end
+[zwr]
+@repeat verse
+Rozpuściła wiosna warkocze kwieciste
+Zbarwiały łąki niczym kram
+Będzie odpust pod Wiślicą
+Póki wiosna póki trwa
+Póki wiosna póki trwa
+@end
+[zwr]
+Am F G Cmaj7
+Ponidzie wiosenne Ponidzie leniwe
+Dm7 G Cmaj7
+Prężysz się jak do słońca kot
+Dm7 E7
+Rozciągnięte po tych polach
+Hm7 E7
+Lichych lasach w pstrych łozinach
+Hm7 E7
+Skałkach w słońcu rozognionym
+Hm7 E7
+Nidą w łąkach roziskrzoną
+Am G6 Fmaj7 G
+Na Ponidziu wiosna trwa
+Am G6 Fmaj7 G
+Na Ponidziu wiosna trwa
+Am G Em E A
+Na Ponidziu

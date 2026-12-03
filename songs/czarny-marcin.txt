@@ -1,0 +1,48 @@
+---
+title: Czarny Marcin
+artist: Hard Times
+key: Dm
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Dm
+Gdy w mieście czarna noc zapada, czarna szajka budzi się.
+G7 Dm
+Czarne myśli w czarnych głowach, czarne plany rodzą złe.
+G7 Dm
+A wszystkiemu co dziś zrobią tam przyświeca jedna myśl.
+B A7 Dm
+By cię złapać za kark i kazać pić.
+[zwr]
+@repeat verse
+Czarny Andrzej na swym ciele mnóstwo tatuaży ma.
+Czarny Robert, chociaż mały niejednemu radę da.
+Czarny Marek dzierżąc wino z błyskiem w oku kręci wąs.
+W czarnej bramie się czai czarny Piotr.
+@end
+[ref]
+A7 Dm
+Lecz czarny Marcin najgorszy z nich,
+A7 Dm
+Lepiej nie przechodź z nim na ty.
+A7 Dm
+Bo czarny Marcin - najgorszy drań,
+B A7 Dm
+Nic nie pomoże gdy dopadnie Cię ten pan.
+[zwr]
+@repeat verse
+Gdy cie spotka czarny Waldek, moc kłopotów masz na bank.
+Z czarną Sylwią ja ci radzę nie zostawaj sam na sam,
+bo z nienacka się pojawi czarny Łukasz niczym duch
+i do gardła ci wleje litra pół.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Jeśli strach przed czarną szajką tobie też nie daje spać.
+Jeśli z domu wyjść się boisz bo grasuje czarna brać.
+Niech jednego cię nauczy ta złowroga czarna pieśń.
+Najbiezpieczniej przestać pić i zacząć jeść.
+@end
+[^ref]

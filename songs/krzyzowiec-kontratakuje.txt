@@ -1,0 +1,46 @@
+---
+title: Krzyżowiec kontratakuje
+artist: Leszek Błaszczyk
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em
+Wolniej, wolniej, wstrzymaj konia
+A
+Dokąd pędzisz pośród nocy
+C
+Pewnie wysłał cię Lord Vader
+D
+Władca ciemnej strony mocy
+Em
+Byś podbijał tę planetę
+A
+Posłał z tobą pułk szperaczy
+C
+Tylko strzeż się Skywalkera
+D
+By cię czasem nie zobaczył
+[zwr]
+@repeat verse
+Wolniej, wolniej, wstrzymaj konia
+Byłem dzisiaj na pustyni
+Bliski koniec jest Imperium
+Luke do tego się przyczyni
+Choć myśliwców przeciw niemu
+Milion leci i pół ćwierci
+Luke odwraca dumnie głowię
+I uderza w Gwiazdę Śmierci
+@end
+[zwr]
+@repeat verse
+Wolniej, wolniej, wstrzymaj konia
+Porzuć walkę niepotrzebną
+Porzuć świetlny miecz i radar
+I leć ze mną, i leć ze mną
+Bo Imperium słabnie w oczach
+Czy nie zastanawia to cię?
+Gwiazda Śmierci pada
+Przez korupcję oraz bezrobocie
+@end

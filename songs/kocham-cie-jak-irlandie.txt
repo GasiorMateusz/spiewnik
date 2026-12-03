@@ -1,0 +1,49 @@
+---
+title: Kocham Cię jak Irlandię
+artist: Kobranocka
+key: C
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+C Em
+Mieszkałaś gdzieś w domu nad Wisłą
+G0 Dm
+Pamiętam to tak dokładnie
+B F
+Twoich czarnych oczu bliskość
+C G
+Wciąż kocham cię jak Irlandię
+[ref]
+C Em
+A ty się temu nie dziwisz
+G0 Dm
+Wiesz dobrze co byłoby dalej
+B F
+Jak byśmy byli szczęśliwi
+C G C
+Gdybym nie kochał cię wcale
+[zwr]
+@repeat verse
+Przed szczęściem żywić obawę
+W nadziei, że mi ją skradniesz
+Wlokę ten ból przez Włocławek
+Kochając cię jak Irlandię
+@end
+[^ref]
+[zwr]
+@repeat verse
+Gdzieś na ulicy Fabrycznej
+Spotkać nam się wypadnie
+Lecz takie są widać wytyczne
+Bym kochał cię jak Irlandię
+@end
+[^ref]
+[zwr]
+@repeat verse
+Czy mi to kiedyś wybaczysz
+Działałem tak nieporadnie
+Czy to dla ciebie coś znaczy
+Że kocham cię jak Irlandię
+@end
+[^ref]

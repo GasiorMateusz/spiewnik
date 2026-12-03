@@ -1,0 +1,42 @@
+---
+title: Jeśli zechcesz odejść, odejdź
+artist: Kult
+key: Cm
+tags: [Polski rock]
+---
+[zwr]
+Cm G
+Znowu dom pusty dziś nocą, cisza aż grzmi.
+Cm G
+Świec płomienie próżno się złocą, nie skrzypną drzwi.
+[zwr]
+Fm Cm
+Milczeć będzie moja gitara, słychać będzie bicie zegara.
+Fm G Cm
+Ja rozumieć wszystko się staram, mówiłem Ci.
+[ref]
+@pattern chorus
+Cm G
+Jeśli zechcesz odejść – odejdź. Jeśli zechcesz wróć.
+G Cm
+Nic się przecież nie zmieni przez te dni.
+Cm G
+Wciąż tak samo serca będzie czas tęsknotą truć.
+G Cm
+Świat jak był zostanie zły.
+[zwr]
+G# Cm
+Choć to dziś żar rąk splecionych czuje każdy nerw.
+G# Cm
+Choć w pamięci pięknych wspomnień moc.
+G# Cm
+Nie umkniemy samotności co nas żre jak czerw,
+D G
+Odkąd spadła na nas w tamtą noc.
+[ref]
+@repeat chorus
+Jeśli zechcesz wrócić, wracaj. Jeśli odejść – idź.
+To nie ważne z kim i wszystko jedno gdzie.
+Już na zawsze tamto będzie w sercach nam się tlić,
+Jak neonowy szyld: "Gdzie jesteś?".
+@end

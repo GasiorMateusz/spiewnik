@@ -1,0 +1,46 @@
+---
+title: Ona ma Ajfona
+artist: "Maciej \"Canton\" Piotrowski"
+key: G
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[ref]
+G D G D
+Bo ona ma iPhone'a, a ja Samsunga i to właśnie w tym jest sęk,
+C D G Em
+Czy iOS i Android mogą z sobą się zestroić?
+C D G
+O tym opowiada piosnka i ten brzdęk.
+[zwr]
+@pattern verse
+G Em
+Szczerze nie wiem, kto do tego ją namówił
+C D
+Wydać tyle na telefon nie jest łatwo
+G H7 Em C
+Trudno oprzeć się biblijnym skojarzeniom:
+D G D
+Baba, no i ugryzione jabłko
+[zwr]
+@repeat verse
+Wymieniamy spotrzeżenia, lecz nie pliki
+Często ją częstuję moim wściekłym wzrokiem
+Gdy nie mogę jej nic wysłać przez bluetooth'a
+Ona także nic nie prześle mi airdropem
+@end
+[^ref]
+[zwr]
+@repeat verse
+Dawniej było jeszcze gorzej w kwestii złączy
+Ajfon zmienił się na lepsze od piętnastki
+Apple wreszcie dał łaskawie USB C
+Korzystamy w końcu z jednej ładowarki
+@end
+[zwr]
+@repeat verse
+Nasza miłość wystawiona jest na próbę
+Przez smartfony i te nowe technologie
+Jak się wnerwię, to wyrzucę je za okno
+I nam kupię tradycyjne stare Nokie
+@end
+[^ref]

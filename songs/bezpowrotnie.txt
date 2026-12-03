@@ -1,0 +1,86 @@
+---
+title: Bezpowrotnie
+artist: Na Bani
+key: "C#m"
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+C#m
+W niebie czas nie istnieje,
+A
+A wszystkie anioły są wolne.
+C#m
+Mogą żyć tylko dla siebie,
+A
+Dlatego sypiają spokojnie.
+G#m
+Co który, gdy zapadnie
+A
+Na miłość z nieznanej przyczyny,
+G#m
+W nagłym ataku euforii
+A G#m
+Podcina sobie skrzydła.
+C#m
+I rzuca się głową w dół,
+A
+W wir ludzkich namiętności.
+G#m
+A gdy uderza o bruk,
+A G#m
+Budzi się nagle z miłości.
+[ref]
+@pattern chorus
+C#m
+Głową chmury nie przebijesz,
+C#m
+Nie podskoczysz zbyt wysoko.
+C#m
+Nie powrócisz, skąd przybyłeś,
+C#m
+Tęsknie patrzysz ku obłokom.
+A H
+Tu masz swoje miejsce w świecie,
+C#m
+Tu wybudowałeś dom.
+A H
+Tam cię nikt nie wpuści,
+C#m
+Przecież one śpią.
+[zwr]
+@repeat verse
+Na ziemi życie upływa
+Płynąc od troski do troski.
+Wąwozy zmarszczek wymywa
+Wspomnienie dawnej wolności.
+Dopiero nagi, bezbronny,
+Do skóry odarty z piór
+Umiesz odczuwać szczęście,
+Lecz wiesz też czym jest ból.
+A blizny na plecach bolą
+Zwłaszcza gdy przyjdzie noc.
+Wiercisz się dzieląc na dwoje
+Jeden zbyt mały koc.
+@end
+[^ref]
+[zwr]
+C#m
+A kiedy starość pokryje
+A
+Białym puchem twe skronie
+G#m
+Odzyskasz swoją wolność
+A G#m
+Choć już nie tęsknisz do niej.
+[ref]
+@repeat chorus
+Wolność i samotność tylko
+Zaczynają się inaczej.
+Obie stają ością w gardle;
+To odwieczna wojna znaczeń.
+Tu masz swoje miejsce w domu
+Tu na ciebie czekam ja.
+Porzuć sny i ocal to,
+Co jeszcze trwa.
+@end

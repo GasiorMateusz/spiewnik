@@ -1,0 +1,58 @@
+---
+title: Nie brookliński most
+artist: sł. Edward Stachura, muz. Krzysztof Myszkowski
+key: Dm
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Dm
+Rozdzierający
+C
+Jak tygrysa pazur
+Dm
+Antylopy plecy
+C Dm
+Jest smutek człowieczy.
+[ref]
+@pattern chorus
+C Dm
+Nie brookliński most
+C Dm
+Ale przemienić w jasny, nowy dzień
+C Dm
+Najsmutniejszą noc
+C Dm
+To jest dopiero coś!
+[zwr]
+@repeat verse
+Przerażający
+Jak ozdoba świata
+Co w malignie bredzi
+Jest obłęd człowieczy.
+@end
+[ref]
+@repeat chorus
+Nie brookliński most
+Lecz na drugą stronę
+Głową przebić się
+Przez obłędu los -
+@end
+To jest dopiero coś!
+[zwr]
+C Dm
+Będziemy smucić się starannie!
+C Dm
+Będziemy szaleć nienagannie!
+C Dm
+Będziemy naprzód niesłychanie!
+C Dm
+Ku polanie
+[ref]
+@repeat chorus
+Nie brookliński most
+Lecz na drugą stronę
+Głową przebić się
+Przez obłędu los -
+@end
+To jest dopiero coś!

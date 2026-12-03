@@ -1,0 +1,39 @@
+---
+title: Dzięki
+artist: sł. Mateusz Szwed, muz. Artur Wyrwol
+key: Am
+tags: [Autorskie]
+---
+[zwr]
+Am Am D C G
+[ref]
+F C G
+Dzięki Wam góry za to cudne zmęczenie,
+F C G
+Dzięki Ci ogniu, za ten jasny czar,
+F C G
+Dzięki Ci wodo, że gasisz pragnienie,
+F C G
+Dzięki wam wszystkim, za ten dar.
+[zwr]
+@pattern verse
+G
+Za to, że mogę...
+Am Am
+Rzucić to szare, smutne miasto,
+D C G
+Rzucić ten męczący zgiełk,
+Am Am
+Wzniecić na nowo, to co w nas zgasło,
+D C G
+Wyruszyć tam gdzie słychać śpiew
+[^ref]
+[zwr]
+@repeat verse
+Za to, że mogę...
+Bosą stopą poczuć ziemię,
+Zasnąć tam, gdzie żyją sny.
+Pośród ciszy zagrać siebie,
+Wtulić w kołnierz górskiej mgły
+@end
+[^ref]

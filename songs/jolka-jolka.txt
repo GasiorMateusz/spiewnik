@@ -1,0 +1,88 @@
+---
+title: Jolka, Jolka
+artist: Budka Suflera
+key: D
+tags: [Polski rock]
+---
+[zwr]
+D A
+Jolka, Jolka pamiętasz
+Hm
+Lato ze snu
+D A Hm
+Gdy pisałaś: tak mi źle
+D A
+Urwij się choćby zaraz
+Em Hm
+Coś ze mną zrób
+D A G
+Nie zostawiaj mnie samej, o nie.
+[zwr]
+@pattern verse
+D A
+Żebrząc wciąż o benzynę
+Hm
+Gnałem przez noc
+D A Hm
+Silnik rzęził ostatkiem sił
+D A Em Hm
+Aby być znowu w Tobie, śmiać się i kląć
+D A G
+Wszystko było tak proste w te dni.
+[zwr]
+@repeat verse
+Dziecko spało za ścianą
+Czujne jak ptak
+Niechaj Bóg wyprostuje mu sny!
+Powiedziałaś, że nigdy, że nigdy aż tak
+Słodkie były, jak krew Twoje łzy
+@end
+[ref]
+Em G D Em G D
+Emigrowałem z objęć Twych nad ranem
+Em G D Em G A
+Dzień mnie wyganiał, nocą znów wracałem
+Em G D Em G D
+Dane nam było, słońca zaćmienie
+Em G D Em G A
+Następne będzie, może za sto lat.
+[zwr]
+D A Hm
+Plażą szły zakonnice, a słońce w dół
+D A Hm
+Wciąż spadało nie mogło spaść
+D A Em Hm
+Mąż tam w świecie za funtem, odkładał funt
+D A G
+Na Toyotę przepiękną, aż strach.
+[zwr]
+D A Hm
+Mąż Twój wielbił porządek i pełne szkło
+D A Hm
+Narzeczoną miał kiedyś, jak sen
+D A Em Hm
+Z autobusem Arabów zdradziła go
+D A G
+Nigdy nie był już sobą, o nie
+[ref]
+Emigrowałem z ramion Twych nad ranem…
+[zwr]
+D A Hm
+W wielkiej żyliśmy wannie i rzadko tak
+D A Hm
+Wypełzaliśmy na suchy ląd
+D A Em Hm
+Czarodziejka gorzałka tańczyła w nas
+D A G
+Meta była o dwa kroki stąd.
+[zwr]
+D A Hm
+Nie wiem ciągle dlaczego zaczęło się tak
+D A Hm
+Czemu zgasło też nie wie nikt
+D A Em Hm
+Są wciąż różne koło mnie, nie budzę się sam
+D A G
+Ale nic nie jest proste w te dni.
+[ref]
+Emigrowałem z ramion Twych nad ranem…

@@ -1,0 +1,44 @@
+---
+title: In the Shadows
+artist: The Rasmus
+key: D
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+D F#m Hm F#m
+D F#m Hm F#m
+[zwr]
+@pattern verse
+Hm F#m Hm F#m
+No sleep, no sleep until I'm done with finding the answer
+Hm F#m Hm F#m
+Won't stop, won't stop before I find a cure for this cancer
+D F#m Hm F#m
+Sometimes I feel like goin' down, I'm so disconnected
+D F#m Hm F#m
+Somehow I know that I am haunted to be wanted
+[ref]
+D F#m
+I've been watchin', I've been waitin'
+Hm F#m
+In the shadows for my time
+D F#m
+I've been searchin', I've been livin'
+Hm F#m
+For tomorrows all my life
+[zwr]
+@repeat verse
+They say that I must learn to kill before I can feel safe
+But I, I´d rather kill myself than turn into their slave
+Sometimes, I feel that I should go and play with the thunder
+Somehow, I just don´t wanna stay and wait for a wonder
+@end
+[^ref]
+[zwr]
+D E
+Lately, I´ve been walking, walking
+F#m A
+In circles, watching, waiting for something
+Hm A F#m F#m Fm Em
+Feel me, touch me, heal me, come, take me higher
+[^ref]

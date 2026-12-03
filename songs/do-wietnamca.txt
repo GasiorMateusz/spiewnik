@@ -1,0 +1,48 @@
+---
+title: Do Wietnamca
+artist: sł. Kuśka Brothers, muz. Sting
+key: Em
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+Em A Hm
+Gdy poczujesz nagle ostry głód
+Em A Hm
+Azjatyckiej kuchni chcesz
+Em A Hm
+Zapach budy cię powali z nóg
+Em A Hm
+Do Wietnamca pójdziesz zjeść
+[ref]
+Em A
+oo, Do Wietnamca
+Hm
+Idę do Wietnamca
+Em A
+Kaczka hun
+Hm
+i grzyby mun
+[zwr]
+@repeat verse
+Waruj piesku pan twój idzie zjeść
+A ty grzecznie tutaj siedź
+Duże porcje zawsze tutaj są
+I am Englishman in New York
+@end
+[^ref]
+[zwr]
+D
+Kurczak słodko-kwasny,
+A
+I krewetki w maśle,
+Hm F#m
+Ryba w pięciu smakach tutaj jest.
+[zwr]
+G
+Może mi odpowie
+A
+Skośnooki człowiek
+F# Hm
+Co ja jem i gdzie się podział pies?!
+[^ref]

@@ -1,0 +1,134 @@
+---
+title: Wojtka Bellona ostatnia ziemska podróż do Włodawy
+artist: Stare Dobre Małżeństwo
+key: Dm
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Dm
+Z gitarą i piórem
+C
+kwietniowym wieczorem
+G
+jedziemy Wojtku
+G
+razem do Włodawy
+[zwr]
+F
+Stary bieszczadnik
+G
+Majster Bieda
+A
+wciąż wierny górom
+A
+jak zwykle jest z nami
+[zwr]
+Dm F
+I mówisz - wszystko się uda
+C A
+o to nie ma żadnej obawy
+B C
+przecież jedziemy dziś
+Dm C Dm
+na dwa dni do Włodawy
+[zwr]
+@repeat verse
+W przedziale po oczach
+mdli mleczna żarowka
+mała
+gwiazda betlejemska
+@end
+[zwr]
+F
+I pociąg lubelski
+G
+noc długą przecina
+A
+buntując się
+A
+na ostrych zakrętach
+[zwr]
+Dm F
+I mówisz - wszystko będzie dobrze
+C A
+opowiemy im nasze sprawy
+B C
+przecież po to jedziemy
+Dm C Dm
+na dwa dni do Włodaw
+[zwr]
+@repeat verse
+Z plecka chleb wyjęty
+garść soli
+kawałek sprytem zdobytej
+kiełbasy
+@end
+[zwr]
+F
+Chcemy noc przeskoczyć
+G
+ciemną i niepewną
+A
+z biletem kupionym
+A
+w nieznane
+[zwr]
+Dm F
+Lecz mówisz - znów musi się udać
+C A
+choć tyle podróży za nami
+B C
+przecież jedziemy dziś
+Dm C Dm
+na dwa dni do Włodawy
+[zwr]
+@repeat verse
+Dzisiaj się buntuje
+Czesiek król nad króle
+piekarz rodem z Buska
+wchodzi w układ
+@end
+[zwr]
+F
+Stawia pasjans z bułek
+G
+i gorzej się czuje
+A
+a w drewnie cierpliwym
+A
+został ślad
+[zwr]
+Dm F
+A Ty naprzekór wszystkim mówisz
+C A
+że się uda - nie ma obawy
+B C
+przecież jedziemy dziś
+Dm C Dm
+na dwa dni do Włodawy
+[zwr]
+@repeat verse
+I są pytania
+i są wciąż rozmowy
+ważne
+choć tylko przedziałowe
+@end
+[zwr]
+F
+I jak z każdej
+G
+wspólnej nam posiady
+A
+wygląda w przyszłość
+A
+zatroskany człowiek
+[zwr]
+Dm F
+Wyciągasz wiersz ciepły jeszcze
+C A
+wczoraj bodajże napisany
+B C
+i czytasz glośno go w przedziale
+Dm C Dm
+w naszej podróży do Włodawy

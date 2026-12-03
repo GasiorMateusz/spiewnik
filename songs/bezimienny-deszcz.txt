@@ -1,0 +1,36 @@
+---
+title: Bezimienny deszcz
+artist: Jagoda Ciszewska
+key: Dm
+tags: [Autorskie]
+---
+[zwr]
+@pattern verse
+Dm Am
+Kap po policzku płyną łzy
+Dm Am
+Kap kap deszcz przyłączył się do nich
+Gm Am B
+Z nim samotna nie będę
+B C Dm
+Już samotna nie będę
+[ref]
+@pattern chorus
+B C Am B
+Gm C Am Dm
+B C Am B
+Gm Am Dm
+[zwr]
+@repeat verse
+Zabrał łzy, w ich morzu utopił
+Smutek, tęsknotę, złudzenia, że kiedyś my…
+Odtąd jestem wolna
+Z nim wreszcie jestem wolna
+@end
+[ref]
+@repeat chorus
+Choć bezimienny i przelotny
+To on najlepiej mnie zna
+Zawsze wierny, słuchający
+Jak ty z dawnych lat
+@end

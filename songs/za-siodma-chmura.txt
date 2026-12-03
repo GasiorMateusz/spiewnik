@@ -1,0 +1,47 @@
+---
+title: Za siódmą chmurą
+artist: Kwiat Jabłoni
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am G C Dm
+Za siódmą chmurą, niejedną rzeką
+Am G Dm
+Jest świat, co się tylko w nadziei mieści
+Am G C Dm
+Dla jednych w życiu bywa pociechą
+Am G Dm
+Dla niego niejeden już stał się lepszy
+[zwr]
+@repeat verse
+Ten, który zamknie oczy zmęczone
+Otworzyć je może po tamtej stronie
+Na sercu ciężko, myśli zlęknione
+Że drogi nie ma w powrotną stronę
+@end
+[ref]
+F C G Am
+Na na na na na na na na
+F C G Am
+Na na na na na na na na
+F C G Am
+Na na na na na na na na
+F C E E7 Am
+Na na na na na na na na na na
+[zwr]
+@repeat verse
+Znalazł się jednak człowiek bezradny
+Spokoju nigdy nie umiał zaznać
+Strzelił i wydał oddech ostatni
+By swoje myśli daleko zabrać
+@end
+[zwr]
+@repeat verse
+Leciał wytrwale, okrążył chmury
+Rzeki przepłynął, wyprzedził światło
+Gdy ląd odnalazł, stanął na górze
+Oczy zamgliło, oddechu zabrakło
+@end
+[^ref]

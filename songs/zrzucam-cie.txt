@@ -1,0 +1,49 @@
+---
+title: Zrzucam cię
+artist: Lej Mi Pół
+key: Am
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+Am F C G
+Ostatniego dnia kolonii ja spojrzałem w twoją twarz,
+I wiedziałem, że pójdziemy sobie tam głęboko w las.
+Tam nad klif, gdzie piękne ptaki grają nuty z naszych snów,
+Będę Cię całować w usta, a Ty mnie też tu.
+[zwr]
+Am F C G
+Stoimy nad klifem, wszystko takie piękne,
+Ja patrzę w twoje oczy, Ty patrzysz w moje też,
+I już masz mnie całować, już Cię chwytam w me ramiona,
+A Ty się patrzysz w moje oczy...
+[ref]
+@pattern chorus
+Am
+A ja zrzucam Cię, zrzucam Cię,
+F
+Zrzucam w chuj...
+C
+Zrzucam Cię, zrzucam Cię
+G
+W chuj z klifu...
+[ref]
+@repeat chorus
+Zrzucam Cię, zrzucam Cię,
+Zrzucam w chuj...
+Rozpierdalasz się o skały,
+A na twoje martwe ciało, szcza bezdomny pies.
+@end
+[zwr]
+Am F C G
+I tak stoję nad tym klifem i spoglądam sobie w dal
+Podziwiam piękno tych spienionych fal
+Jak twe ciało bezwładnie odbija się od skał
+Wtem podeszła śliczna dama i już nie jestem sam
+[zwr]
+Am F C G
+Zapytała nieśmiało o to ciało tam tonące
+Ja mówię że miała choroby współistniejące
+Ona patrzy w moje oczy myśli że coś się wydarzy
+A ja chcę być tu sam na plaży...
+[ref]
+A ja zrzucam Cię, zrzucam Cię,

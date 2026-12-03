@@ -1,0 +1,40 @@
+---
+title: Pod kątem rozwartym
+artist: sł. Adam Ziemianin, muz. Roman Ziobro
+key: Cm
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Cm G7/4 G
+Jest jeszcze kąt, dla mnie na ziemi
+G7 Cm
+Kąt jak Twe ramiona rozwarty
+G#6 A#
+I zawsze można biec do Ciebie
+D#9 D#
+Przeczekać burze ostre wiatry
+[ref]
+@pattern chorus
+G# A#
+Jestem dla Ciebie piorunochronem
+D# G7/4 G
+I gradobicie świata tego zbieram
+Cm G#6
+Chcę chronić nas jak tylko umiem
+C0 G7/4 G
+Gdy na zakręcie nasza ziemia
+[zwr]
+@repeat verse
+Dobrze ze jest kąt na tej ziemi
+Kąt jak Twe ramiona rozwarty
+Bo razem raźniej nam rozegrać
+Tak dziwnie rozdane karty
+@end
+[ref]
+@repeat chorus
+I lampą ci jestem która oświetla
+Gościniec mroczny i wciąż wyboisty
+Bo trzeba krok za krokiem iść by być
+dla siebie jeszcze bliższym
+@end

@@ -1,0 +1,48 @@
+---
+title: 10 w skali Beauforta
+artist: Krzysztof Klenczon
+key: Am
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Am Dm
+Kołysał nas zachodni wiatr,
+E7 Am
+Brzeg gdzieś za rufą został.
+Dm Am
+I nagle ktoś, jak papier zbladł
+H7 E7
+Sztorm idzie, panie bosman!
+[ref]
+@pattern chorus
+F C F C
+A bosman tylko zapiął płaszcz
+F E7 Am
+I zaklął - Ech, do czorta!
+F G Am E7 Am
+Nie daję łajbie żadnych szans,
+F E7 Am
+Dziesięć w skali Beauforta!
+[zwr]
+@repeat verse
+Z zasłony ołowianych chmur
+Ulewa spadła nagle.
+Rzucało nami w górę, w dół
+I fala zmyła żagle.
+@end
+[^ref]
+[zwr]
+@repeat verse
+O pokład znów uderzył deszcz
+I padał już do rana.
+Diabelnie ciężki to był rejs,
+Szczególnie dla bosmana.
+@end
+[ref]
+@repeat chorus
+A bosman tylko zapiął płaszcz
+I zaklął - Ech, do czorta!
+Przedziwne czasem sny się ma,
+Dziesięć w skali Beauforta!
+@end

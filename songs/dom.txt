@@ -1,0 +1,65 @@
+---
+title: Dom
+artist: sł. Aleksandra Sawicka, muz. Aleksandra Sawicka, Szymon Jasiński
+key: A
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+A
+W tym moim domu wyśnionym
+C#m
+co stać będzie na skraju łąki
+F#m
+Gdy sięgnę ręką za okno
+F E
+Leżąc w łóżku zerwę poziomki
+[zwr]
+@repeat verse
+Zegar spieszyć nie będzie się wcale
+Wskazówkom damy odpocząć
+A kukułka, co etat tam miała
+Wyfrunie w niebo nocą
+@end
+[ref]
+A
+Bo taki dom mi się marzy
+C#m
+Co adres wreszcie ma jeden
+F#m
+Gdzie każdy gość i wędrowiec
+D E
+Zostanie przyjacielem
+A
+Gdzie góry pukać mi do okien
+C#m
+Będą na każde spotkanie
+F#m
+Nocą zaś przykryją mgłami
+D A
+Przygotowane dla mnie posłanie
+[zwr]
+@repeat verse
+Goście wciąż do mych drzwi będą pukać
+Choć nie muszą, bo drzwi są otwarte
+Usiądziemy razem przy stole
+Kiedy słońce zakończy swą wartę
+@end
+[zwr]
+@repeat verse
+I gdy wieczór zacznie się tulić
+Chłodem do okien i w kątach się mościć
+Rozgrzejemy ściany muzyką
+Nuty będą się mogły rozgościć
+@end
+[^ref]
+[zwr]
+C#m7 F#m
+I czy jesienią, zimą, czy wiosną
+C#m7 F#m
+Dom ten będziesz chciał znaleźć
+Hm7 F#m
+To wystarczy, że o nim pomyślisz
+F E
+Bo przecież tak pięknie jest marzyć
+[^ref]

@@ -1,0 +1,84 @@
+---
+title: Czas płynie i zabija rany
+artist: sł. Edward Stachura, muz. Krzysztof Myszkowski
+key: Hm
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Hm D
+Posłuchaj porzucony przez nią
+A A7
+Nieznany mój przyjacielu
+G
+W rozpaczy swojej
+D A A7
+Nie wychodź na balkon nie wychodź
+G
+Do bruku z góry
+D A A7
+Nie przychodź nie przychodź nie przychodź
+Hm D
+Na smugę cienia nie wbiegaj
+G D A D
+Zaczekaj trochę zaczekaj
+[zwr]
+@repeat verse
+Posłuchaj porzucona przezeń
+Nieznana mi przyjaciółko
+W rozpaczy swojej
+Nie wychodź na balkon nie wychodź
+Do bruku z góry
+Nie przychodź nie przychodź nie przychodź
+Na smugę cienia nie wbiegaj
+Zaczekaj trochę zaczekaj
+@end
+[zwr]
+Hm D
+Przysięgam wam że płynie czas
+G D
+Że płynie czas i zabija rany
+Hm A
+Przysięgam wam przysięgam wam
+Hm D
+Przysięgam wam że płynie czas
+G D A
+Że zabija rany przysięgam wam
+[zwr]
+Hm
+Tylko dajcie mu czas
+A Hm
+Dajcie czasowi czas
+G D A
+Zwólcie czarnym potoczyć się chmurom
+G D
+Po was przez nas i między ustami
+G D A
+I oto dzień przychodzi nowy dzień
+G D A
+One już daleko daleko za górami
+Hm
+Tylko dajcie mu czas
+A Hm
+Dajcie czasowi czas
+[zwr]
+G
+Bo bardzo bardzo
+D
+Bardzo szkoda
+A
+Byłoby nas
+G
+Bo bardzo bardzo
+D
+Bardzo szkoda
+A
+Byłoby nas
+G
+Bo bardzo bardzo
+D
+Bardzo szkoda
+A
+Byłoby nas
+Hm
+Tylko dajcie mu czas

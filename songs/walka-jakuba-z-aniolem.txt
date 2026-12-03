@@ -1,0 +1,57 @@
+---
+title: Walka Jakuba z Aniołem
+artist: Jacek Kaczmarski, Przemysław Gintrowski
+key: A
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+A
+A kiedy walczył Jakub z aniołem
+E
+I kiedy pojął, że walczy z Bogiem
+F#m
+Skrzydło świetliste bódł spoconym czołem
+C#m
+Ciało nieziemskie kalał pyłem z drogi
+D E
+I wołał – Daj mi Panie, bo nie puszczę
+Hm E
+Błogosławieństwo na teraz i na potem
+[ref]
+@pattern chorus
+Hm E
+A kaftan jego cuchnął kozim tłuszczem
+Hm E
+A szaty Pana mieniły się złotem
+[zwr]
+A
+On sam zaś Pasterz lecz o rękach gładkich
+E
+W zapasach wołał – łamiesz moje prawa
+F#m C#m
+I żądasz jeszcze abym sam z nich zakpił
+D E
+Ciebie co bluźnisz grozisz błogosławił
+[ref]
+@repeat chorus
+A szaty Pana mieniły się złotem
+Kaftan Jakuba cuchnął kozim tłuszczem
+@end
+[zwr]
+A
+– W niewoli praw twych i w ludzkiej niewoli
+E
+Żyłem wśród zwierząt obce karmiąc plemię
+F#m C#m
+Jeśli na drodze do wolności stoisz
+Dcisfis Dcisfis
+Prawa odrzucę precz a Boga zmienię
+[ref]
+A E
+I w tym spotkaniu na bydlęcej drodze
+F#m C#m
+Bóg uległ i Jakuba błogosławił
+D E
+Wprzód mu odjąwszy władzę w jednej nodze
+Hm E
+By wolnych poznać po tym że kulawi

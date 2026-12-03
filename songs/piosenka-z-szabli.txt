@@ -1,0 +1,51 @@
+---
+title: Piosenka z szabli
+artist: Paweł Orkisz
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em D Em D
+Niech w księgach wiedzy szpera rabin
+Em D H7
+Nauka to jest wymysł diabli
+G D Am
+Mądrością moją jest karabin karabin
+H7 Em
+I klinga ukochanej szabli
+[zwr]
+@repeat verse
+Nie dbam o szarżę ni o gwiazdkę
+Co kiedyś mi przystroją kołnierz
+Wy piszcie klechdy i powiastki powiastki
+Ja biję się jak musi żołnierz
+@end
+[zwr]
+@repeat verse
+Nie tęsknię do kawiarni gwarnej
+Gdzie mieszka banda dziwolągów
+Gardzę zapachem buduarów buduarów
+Gdzie Ania psoci wśród szezlongów
+@end
+[zwr]
+@repeat verse
+Nie nęcą mnie zalety babin
+Kobieta zdradną bierz ją diabli
+Kochanką moją jest karabin karabin
+I klinga ukochanej szabli
+@end
+[zwr]
+@repeat verse
+Niejeden wróg miał na mnie chrapkę
+A teraz jęczy w piekle na dnie
+Ze śmiercią igram w ciuciubabkę ciuciubabkę
+Więc może wkrótce mnie dopadnie
+@end
+[zwr]
+@repeat verse
+Ksiądz niech mnie grzebie albo rabin
+Żołnierza się nie czepią diabli
+Lecz w grób połóżcie mi karabin karabin
+I klingę ukochanej szabli
+@end

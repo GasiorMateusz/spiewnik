@@ -1,0 +1,57 @@
+---
+title: Titanium
+artist: David Guetta
+key: C
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+C G
+You shout it out
+Am
+But I can't hear a word you say
+C G Am
+I'm talking loud, not saying much
+C G Am
+I'm criticized, but all your bullets ricochet
+C G Am
+Shoot me down, but I get up
+[ref]
+F G Em
+I'm bulletproof, nothing to lose
+Am F
+Fire away, fire away
+G Em
+Ricochet, you take your aim
+Am F
+Fire away, fire away
+G Em
+You shoot me down, but I won't fall
+Am Am2 F
+I am titanium
+G Em
+You shoot me down, but I won't fall
+Am Am2 F
+I am titanium
+[zwr]
+@repeat verse
+Cut me down
+But it's you who'll have further to fall
+Ghost town and haunted love
+Raise your voice
+Sticks and stones may break my bones
+@end
+Talking loud, not saying much
+[^ref]
+[zwr]
+F G Em
+Stone-hard, machine gun
+Am
+Firing at the ones who run
+F G Am
+Stone-hard as bulletproof glass
+[ref]
+F G Em
+You shoot me down, but I won't fall
+Am Am2 F
+I am titanium

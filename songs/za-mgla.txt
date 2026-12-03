@@ -1,0 +1,45 @@
+---
+title: Za mgłą
+artist: KSU
+key: "F#m"
+tags: [Polski rock]
+---
+[zwr]
+F#m E D2
+Dosyć często rozważam
+Co jest warte me życie
+Setka zgranych kawałków
+Miraż bycia na szczycie
+W takich chwilach najczęściej
+Ruszam gdzieś w Połoniny
+Tam zmęczony wspinaczką
+Człowiek staje się inny
+[ref]
+@pattern chorus
+Hm D
+Tam na dole zostało
+A F#m
+Wszystko to co cię męczy
+Hm D
+Patrząc z góry wokoło
+A F#m
+Świat wydaje się lepszy
+[ref]
+@repeat chorus
+Tam na dole zostało wszystko
+Wszystko to co cię męczy
+Patrząc z góry wokoło
+Świat wydaje się lepszy
+@end
+[zwr]
+F#m E D2
+Uczesane przez wiatry
+Gołe szczyty Połonin
+Proszą byś po nich poszedł
+Biesom, Czadom się skłonił
+Z twarzą mokrą od deszczu
+Przeziębnięty, zmęczony
+Od złych rzeczy na dole
+Jesteś mgłą oddzielony
+[ref]
+Tam na dole... | 2x

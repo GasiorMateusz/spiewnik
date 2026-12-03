@@ -1,0 +1,57 @@
+---
+title: Country Roads
+artist: John Denver
+key: A
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+A F#m
+Almost heaven, West Virginia,
+E D A
+Blue Ridge Mountains, Shenandoah River.
+A F#m
+Life is old there, older than the trees,
+E D A
+Younger than the mountains growin' like a breeze
+[ref]
+A E
+Country Roads, take me home
+F#m D
+To the place I belong:
+A E
+West Virginia, mountain momma,
+D A
+Take me home, Country Roads.
+[zwr]
+@repeat verse
+All my memories gather 'round her,
+Miner's lady, stranger to blue water.
+Dark and dusty, painted on the sky,
+Misty taste of moonshine, teardrop in my eye.
+@end
+[ref]
+F#m E A
+I hear her voice, in the mornin' hours she calls me,
+D A E
+The radio reminds me of my home far away,
+F#m G
+And drivin' down the road
+D A
+I get a feelin' that I should have been home
+E E7
+yesterday, yester day.
+[ref]
+H F#
+Country Roads, take me home
+G#m E
+To the place I belong:
+H F#
+West Virginia, mountain momma,
+E H
+Take me home, Country Roads.
+[zwr]
+H F#
+West Virginia, mountain momma,
+E H
+Take me home, Country Roads

@@ -1,0 +1,50 @@
+---
+title: Kolory miasta
+artist: Myśli Rozczochrane Wiatrem Zapisane
+key: "C#m"
+tags: [Polski rock]
+---
+[ref]
+C#m G#m
+Kolorami miasta namaluję cię
+A E H7
+W kolorach miasta zamknę dłonie dwie
+C#m G#m
+W kolorach miasta wyczaruję nasz świat
+A H7 C#m
+Choć od kolorów miasta uciekam od lat
+[zwr]
+@pattern verse
+C#m G#m
+Wiosna tu pachnie spaliną
+A E H7
+Choć zapach wolności za bramą ukryty
+C#m G#m
+Wyrzeźbiona szarością
+A H7 C#m
+Za szybą tramwaju cień twój rozmyty
+[^ref]
+[zwr]
+@repeat verse
+Szaleństwo chodzi ulicą
+Biegnie i biegnie wciąż goni i goni
+Wzroku podnieść się boję
+Nade mną stukot szlabanu szydercze neony
+@end
+[^ref]
+[zwr]
+@repeat verse
+Kropla pragnienia upadła
+O płyty blokowisk odbiła się echem
+Anonimowym bezładem witają mnie ludzie
+Szarym uśmiechem
+@end
+[^ref]
+[zwr]
+@repeat verse
+Cisza na placu zaległa
+Księżyc z chodnikiem tango zatańczył
+Włóczy się bladym przedświtem
+Szukając po miejsku połówki pomarańczy
+@end
+[^ref]

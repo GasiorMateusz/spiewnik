@@ -1,0 +1,42 @@
+---
+title: Man Who Sold the World
+artist: David Bowie
+key: A
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+A Dm F Dm
+[zwr]
+@pattern verse
+A Dm
+We passed upon the stair, we spoke of was and when
+A F
+Although I wasn't there, he said I was his friend
+C A
+Which came as a surprise, I spoke into his eyes
+Dm C
+I thought you died alone, a long long time ago
+[ref]
+@pattern chorus
+C F
+Oh no, not me
+C# F
+I never lost control
+C F
+You're face to face
+C# A
+With the Man Who Sold the World
+[zwr]
+@repeat verse
+I laughed and shook his hand, and made my way back home
+I searched a foreign land, for years and years I roamed
+I gazed a gazeless stare, I walked a million hills
+I must have died alone, a long long time ago
+@end
+[ref]
+@repeat chorus
+Who knows? Not me
+I never lost control
+You're face to face
+With the Man Who Sold the World
+@end

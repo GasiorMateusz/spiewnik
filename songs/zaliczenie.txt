@@ -1,0 +1,63 @@
+---
+title: Zaliczenie
+artist: sł. Mikołaj Radojewski, muz. Czerwony Tulipan
+key: Am
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[ref]
+Am Em Am Em
+Jedyne co mam to złudzenie,
+Am G Am Em
+że mogę mieć zaliczenie
+Dm
+Jedyne co mam to złudzenie,
+Am G Am Em Am Em
+że mogę je mieć.
+[zwr]
+@pattern verse
+Am Em Am Em
+Miałem własne notatki,
+Am Em Am Em
+pożyczył je Typ ukradkiem
+Dm Am
+Co mam zrobić bez tego jak zdać?
+G Am Em Am Em
+Jak teraz mam zdać?
+[zwr]
+@repeat verse
+Miałem iść do A-zero,
+lecz właśnie zamknęli mi ksero
+Co mam zrobić bez ksera jak zdać?
+Bez ksera mam zdać?
+@end
+[^ref]
+[zwr]
+@repeat verse
+Miałem zeszyt od Tomka,
+lecz zabrał mi go w końcu
+Co mam zrobić bez zeszytu jak zadać?
+Bez zeszytu jak zdać?
+@end
+[zwr]
+@repeat verse
+Miałem skrypt Pi'ema,
+lecz w nim nic k***a nie ma
+Co mam zrobić bez skryptu jak zdać?
+Bez skryptu jak zdać?
+@end
+[^ref]
+[zwr]
+@repeat verse
+Miałem sam trochę wiedzy,
+lecz spili mnie koledzy
+Co mam zrobić, bez wiedzy jak zdać?
+Bez wiedzy jak zdać?
+@end
+[zwr]
+@repeat verse
+Miałem ściągę w kieszeni,
+lecz wpadła mi pod siedzenie
+Co mam zrobić bez ściągi jak zdać?
+Bez ściągi jak zdać?
+@end
+[^ref]

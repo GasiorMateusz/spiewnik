@@ -1,0 +1,65 @@
+---
+title: Nie wydaj mnie na pożarcie smokom
+artist: Marek Tercz
+key: D
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+D D\G D
+Nie wydaj mnie na pożarcie smokom
+D D\G D
+Mniej na mnie oko
+D D\E D
+Od złego strzeż
+Am D
+A gdybym na laurach chciał spocząć
+G D
+Nie pozwól się pchać w takie błoto
+D A D
+Spraw bym te laury miał gdzieś
+[zwr]
+D D\G D
+Nie wydaj mnie w ręce Kaina
+D D\G D
+Od bólu się zżymam na samą myśl
+D D\E D
+A myśl ta przecież szalona
+Am D
+Nie daj mi skonać w jego szponach
+G D
+Nie daj mi skonać, nie daj zgnić
+D A D
+[zwr]
+D D\G D
+I nie budź mnie w noc niespokojną
+D D\G D
+Co tak jak wojna, od niej strzeż
+D D\E D
+Szaleńców trzymaj na wodzy
+Am D
+I nie daj im się narodzić
+G D
+Nie pozwól im narodzić się
+D A D
+[zwr]
+@repeat verse
+I nie każ iść tak bez celu
+Jak poszło wielu,
+w mroczną dal
+Gdy światłość wiekuista, otoczy Cię,
+spraw bym był jak kryształ,
+Jak woda czysta, jak łza
+@end
+[zwr]
+D D\G D
+Nie wydaj mnie na pożarcie smokom
+D D\G D
+Mniej na mnie oko
+D D\E D
+Od złego strzeż
+Am D
+A gdybym na laurach chciał spocząć
+G D
+Spraw bym te laury miał gdzieś....
+D A D

@@ -1,0 +1,44 @@
+---
+title: Wasted Years
+artist: Iron Maiden
+key: Em
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Em D
+From the coast of gold, across the seven seas
+Em D
+I'm travelin' on, far and wide
+C D Em
+But now it seems, I'm just a stranger to myself
+D C
+And all the things I sometimes do, it isn't me but someone else
+[zwr]
+@repeat verse
+I close my eyes and think of home
+Another city goes by in the night
+Ain't it funny how it is? You never miss it till it's gone away
+And my heart is lying there and will be till my dying day
+@end
+[ref]
+G C A D C A
+So, understand
+Em D C
+Don't waste your time always searching for those wasted years
+G C A D C A
+Face up, make your stand
+Em D C
+And realize you're living in the golden years
+[zwr]
+Em D
+Too much time on my hands, I got you on my mind
+Em D
+Can't ease this pain, so easily
+C
+When you can't find the words to say
+D Em
+It's hard to make it through another day
+D C
+And it makes me wanna cry, and throw my hands up to the sky
+[^ref]

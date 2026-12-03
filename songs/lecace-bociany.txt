@@ -1,0 +1,47 @@
+---
+title: Lecące bociany
+artist: U Pana Boga za Piecem
+key: G
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+G D G D Em
+Obudzić się rosie rozkażę
+C Hm7 Am7 D7
+Nawet, gdy dzień zaśpi
+G D G D Em
+A kiedy już wstaną pejzaże
+C Hm7 Am7 D7
+I zakwitnie jaśmin
+[ref]
+C D Em G D
+Wtedy ręce rozłożę jak bociek
+C D Em
+I jak Chrystus
+G D
+Zastygnę w locie
+C D Em
+Spojrzę na góry
+G D
+Jak na piersi dziewczęce
+C D7
+I znów jak bociek rozłożę ręce
+[zwr]
+@repeat verse
+Słońce przywitam jak gospodarz domu
+W którym garnki nie płaczą
+Zasieję pieśni i nie zdradzę nikomu
+Ile dla mnie znaczą
+@end
+[ref]
+Tylko ręce rozłożę jak bociek...
+[zwr]
+@repeat verse
+A kiedy noc uroczyście oblecze
+Swój czarny garnitur
+Rozpalę ogień i zaproszę wędrowców
+Pośpiewamy do świtu
+@end
+[ref]
+Tylko ręce rozłożę jak bociek...

@@ -1,0 +1,65 @@
+---
+title: Studia
+artist: Grzmiąca Półlitrówa
+key: A
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+A
+Czterech było nas w pokoju
+D
+Czterech wielkich piwopojów
+A E
+Kazek, Stacho, Zdzich i ja.
+A
+Co dzień czyjeś urodziny
+D
+Tańce, śpiewy i dziewczyny
+A E A
+Pierwszy odpadł Stach
+[ref]
+D A
+Studia – to były złudzenia
+D A
+Nikt cię bracie nie docenia
+D A F#m
+I nie będzie inżyniera
+Hm E A
+Studia – a niech to cholera
+[zwr]
+@repeat verse
+Zdzich jak mógł unikał szkoły
+Jednak podpadł docentowi
+Taki głupi traf
+Asystenci się uwzięli
+Nie zdał nic oprócz pościeli
+Poszedł w Staszka ślad
+@end
+[zwr]
+@repeat verse
+Kazek się najdłużej trzymał
+Lecz nadeszła sroga zima
+Sesja i komisy dwa
+Zmógł chłopaka srogi luty
+Teraz ma wojskowe buty
+Czapkę i zielony płaszcz (Lewa!)
+@end
+[zwr]
+@repeat verse
+Płyną lata krok za krokiem
+Ja wciąż walczę z pierwszym rokiem
+Bo to ważna gra
+Każdy wydział już poznałem
+Trzech rektorów przetrzymałem
+Każdy mnie tu zna
+@end
+[zwr]
+@repeat verse
+Odnowiłem kontakt z domem
+Piszą „Synu, co z dyplomem
+To już tyle trwa
+Pewno już niedługo skończysz
+Jak pozdajesz wszystko – odpisz
+Mama, tata, brat”
+@end

@@ -1,0 +1,44 @@
+---
+title: W domach z betonu
+artist: Martyna Jakubowicz
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em G
+Obudziłam się później niż zwykle
+Hm A Em
+Wstałam z łóżka, w radiu była muzyka
+Em G Hm
+Najpierw zdjęłam koszulę, potem trochę tańczyłam
+A Em
+I przez chwilę się czułam jak dziewczyny w "świerszczykach"
+[ref]
+C G
+W domach z betonu
+Hm A Em
+Nie ma wolnej miłości
+C G Hm
+Są stosunki małżeńskie oraz akty nierządne
+A Em
+Casanova tu u nas nie gości
+[zwr]
+@repeat verse
+Ten z przeciwka, co ma kota i rower
+Stał przy oknie nieruchomo jak skała
+Pomyślałam: "To dla ciebie ta rewia
+Rusz się, przecież nie będę tak stała"
+@end
+[^ref]
+[zwr]
+@repeat verse
+Po południu zobaczyłam go w sklepie
+Patrzył we mnie jak w jakiś obrazek
+Ruchem głowy pokazał mi okno
+Więc ten wieczór spędzimy znów razem
+@end
+[^ref]
+[zwr]
+C G Hm A Em
+Casanova tu u nas nie gości- nie gości (Tu).

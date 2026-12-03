@@ -1,0 +1,53 @@
+---
+title: Zielone szkiełko
+artist: Robert Kasprzycki
+key: D
+tags: [Robert Kasprzycki]
+---
+[zwr]
+@pattern verse
+D G A D
+Stoję na słońcu łapię w palce czas
+G A
+Nitki babiego lata
+D G A D
+Patrzę na świat przez szkło bez krat
+G A
+Przez dno butelki
+G D
+Włosy rozwiane głaszczą mi twarz
+G A
+Świat jest bez końca zielony
+G D
+Człowiek na słońcu to właśnie ja
+C A D
+A może nie człowiek
+[zwr]
+@repeat verse
+Leżę na ziemi wdycham zapach traw
+Obłoki skłębione
+Zielone szkiełko całą prawdę zna
+Wie dokąd idę schylony
+Palce mi ziębną gdy przyjdzie świt
+Nie wiem, od rosy czy wstydu
+Człowiek na ziemi to właśnie ja
+A może człowieka widmo
+@end
+[zwr]
+D G A D
+Lecę gdzieś w przepaść widzę czarne dno
+G A
+Słyszę jak krew stygnie w żyłach
+D G A D
+Spływa po twarzy powietrza prąd
+G A
+To cel mnie znalazł i wybrał
+G D
+Znalazłem drogę którą chcę
+G A
+Przejść aż na drugą snu stronę
+G D
+Zielone szkiełko przecina dłoń
+G A G D
+Spadam na ziemię, spadam na ziemię
+Jak promień

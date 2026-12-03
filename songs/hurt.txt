@@ -1,0 +1,77 @@
+---
+title: Hurt
+artist: Johnny Cash (oryg. Nine Inch Nails)
+key: C
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+C D Am
+I hurt myself today
+C D Am
+To see if I still feel
+C D Am
+I focus on the pain
+C D Am
+The only thing that's real
+[zwr]
+C D Am
+The needle tears a hole
+C D Am
+The old familiar sting
+C D Am
+Try to kill it all the way
+C D Am G
+But I remember everything
+[ref]
+Am F
+What have I become?
+C G
+My sweetest friend
+Am F
+Everyone I know
+C G
+Goes away in the end
+[ref]
+@pattern chorus
+Am F
+And you could have it all
+G
+My empire of dirt
+Am F
+I will let you down
+G Am
+I will make you hurt.
+[zwr]
+@repeat verse
+I wear this crown of thorns
+Upon my liars chair
+Full of broken thoughts
+I cannot repair
+@end
+[zwr]
+C D Am
+Beneath the stains of time
+C D Am
+The feelings disappear
+C D Am
+You are someone else
+C D Am G
+I am still right here.
+[^ref]
+[ref]
+@repeat chorus
+And you could have it all
+My empire of dirt
+I will let you down
+I will make you hurt.
+@end
+[ref]
+Am F
+If I could start again
+G
+A million miles away
+Am F
+I would keep myself
+G
+I would find a way.

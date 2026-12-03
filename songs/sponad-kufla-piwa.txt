@@ -1,0 +1,67 @@
+---
+title: Sponad kufla piwa
+artist: Na Bani
+key: E
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+E H F#m A
+Jak szczyty do wzięcia, kufle kudłate
+E H F#m A H
+Wynurzają się po sobie i piętrzą w oddali
+E H F#m A
+Wspinają się słowa starym znanym szlakiem
+E H F#m A H
+Szlakiem dawno zdobytych już szklanic
+[zwr]
+@repeat verse
+I wzrasta potem - słono potem okupiona
+Wiatrem odarta z drzew Jaworzyna
+Spojrzenie błądzi po szczytach zielonych
+Gubi się w mgłą zasnutych dolinach
+@end
+[ref]
+A H C#m G#m
+Wieczór gdzieś tam z wiatrem ku nocy odpływa
+A H E
+Po kamieniach pną się myśli w nieskończoność
+A H C#m D
+Ku lotom bez granic - sponad kufla piwa
+A H E
+Do bożych schronisk niepamięci drogą
+[zwr]
+@repeat verse
+Przewala się po kątach mej pijanej duszy
+Odchodzi i wraca, potyka i wstaje
+Grzmot dawno przebrzmiałej, radocyńskiej burzy
+I śmiech bez pamięci, i echa wołanie
+@end
+[zwr]
+E H F#m A
+Z każdym łykiem lżejszy wzbijam się nad domy
+E H F#m A H
+Ponad sady dolin i cerkiewne głowy
+E H F#m A
+W rozespanych wspomnieniach nieprzytomnie tonę
+C D Em
+Między drogą z Komańczy a bramą Lackowej
+C D Em
+C D E
+[^ref]
+[ref]
+A H C#m G#m
+Wieczór gdzieś tam z wiatrem ku nocy odpływa
+A H E
+Po kamieniach pną się myśli w nieskończoność
+A H C#m D
+Ku lotom bez granic - sponad kufla piwa
+A H
+Do bożych schronisk niepamięci
+A H
+Bożych schronisk niepamięci
+A H E
+Bożych schronisk niepamięci drogą
+C D Em
+C D Em
+C D E

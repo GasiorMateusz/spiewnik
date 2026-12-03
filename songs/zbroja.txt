@@ -1,0 +1,77 @@
+---
+title: Zbroja
+artist: Jacek Kaczmarski
+key: Em
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+Em D Em C D Em
+Dałeś mi Panie zbroję, dawny kuł płatnerz ją
+Em D Em C D Em
+W wielu pogięta bojach, w wielu ochrzczona krwią
+G Em G F# H
+W wykutej dla giganta potykam się co krok
+G F# F Em C D Em
+Bo jak sumienia szantaż uciska lewy bok
+[ref]
+@pattern chorus
+D G D
+Lecz choć zaginął hełm i miecz
+Am G
+Dla ciała żadna w niej ostoja
+Am H7 C Am Em H7 Em
+To przecież w końcu ważna rzecz - zbroja
+[zwr]
+@repeat verse
+Magicznych na niej rytów dziś nie odczyta nikt
+Ale wykuta z mitów i wieczna jest jak mit
+Do ciała mi przywarła, przeszkadza żyć i spać
+A tłum się cieszy z karła co chce giganta grać
+@end
+[zwr]
+@repeat verse
+A taka w niej powaga dawno zaschniętej krwi
+Że czuję jak wymaga i każe rosnąć mi
+Być może nadaremnie lecz stanę w niej za stu
+Zdejmij ją Panie ze mnie, jeśli umrę podczas snu
+@end
+[zwr]
+@repeat verse
+Wrzasnęli hasło wojna, zbudzili hufce hord
+Zgwałcona noc spokojna ogląda pierwszy mord
+Goreją świeże rany, hańbiona płonie twarz
+Lecz nam do obrony dany pamięci pancerz nasz
+@end
+[ref]
+@repeat chorus
+Więc choć za ciosem pada cios
+I wróg posiłki śle w konwojach
+Nas przed upadkiem chroni wciąż - zbroja
+@end
+[zwr]
+@repeat verse
+Wywlekli pudła z blachy natkali kul do luf
+I straszą sami w strachu strzelają do ciał i słów
+Zabrońcie żyć wystrzałem niech zatryumfuje gwałt
+Nad każdym wzejdzie ciałem pamięci żywej kształt
+@end
+[ref]
+@repeat chorus
+Choć słońce skrył bojowy gaz
+I żołdak pławi się w rozbojach
+Wciąż przed upadkiem chroni nas – zbroja
+@end
+[zwr]
+@repeat verse
+Wytresowali świnie kupili sobie psy
+I w pustych słów świątyni stawiają ołtarz krwi
+Zawodzi przed bałwanem półślepy kapłan-łgarz
+I każdym nowym zdaniem hartuje pancerz nasz
+@end
+[ref]
+@repeat chorus
+Choć krwią zachłysnął się nasz czas
+Choć myśli toną w paranojach
+Jak zawsze chronić będzie nas - zbroja
+@end

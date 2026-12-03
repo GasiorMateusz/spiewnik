@@ -1,0 +1,38 @@
+---
+title: Piosenka dla Wojtka Bellona
+artist: sł. Aleksandra Kiełb-Szawuła, muz. Krzysztof Myszkowski
+key: D
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+D G D
+Powiedz dokąd znów wędrujesz
+D G D
+Czy daleko jest twój sad
+C G D
+Hen w krainy buczynowe
+C G D
+Ze mną tam układa pieśni wiatr
+Em G D
+Hen w krainy buczynowe
+Em G D
+Ze mną tam nikogo tylko wiatr
+[zwr]
+@repeat verse
+Zmierzchy grają a przestrzenie
+Własny mi podają dźwięk
+Takie śpiewy z nimi lub milczenie
+W którym znika każdy dawny lęk
+W takich śpiewach lub milczeniu
+W szumie świętych buków zginął lęk
+@end
+[zwr]
+@repeat verse
+Zaszumiały cię powietrza
+I ruszyłeś sam na szlak
+Ten ostatni ten najlepszy
+Przyszedł czas Pan dał ci znak
+Ten ostatni ten najlepszy
+Przyszedł czas Pan dał ci znak
+@end

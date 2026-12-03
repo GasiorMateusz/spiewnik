@@ -1,0 +1,51 @@
+---
+title: Bukowina II
+artist: Wolna Grupa Bukowina
+key: C
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+@pattern verse
+C Dm F C
+Dość wytoczyli bań próżnych przed domy kalecy
+C Dm F C
+Żyją jak żyli - bezwolni, głusi i ślepi
+Dm G Em
+Nie współczuj – szkoda łez i żalu
+Dm G C Em Am
+Bezbarwni są, bo chcą być szarzy
+Em F F# G C
+Ty wyżej, wyżej bądź i dalej
+Dm G C
+Niż ci, co się wyzbyli marzeń
+[ref]
+C F G
+Niechaj zalśni Bukowina w barwie malin
+C F G
+Niechaj zabrzmi Bukowina w wiatru szumie
+C Dm C
+Dzień minął, dzień minął - nadszedł wieczór
+F G
+Świece gwiazd zapalił
+C Dm F C
+Siadł przy ogniu pieśń posłyszał i umilkł.
+[zwr]
+@repeat verse
+Po dniach zgiełkliwych, po nocach wyłożonych brukiem
+W zastygłym szkliwie gwiazd neonowych próżno szukać
+Tego, co tylko zielonością
+Na palcach zaplecionych drzemie
+Rozewrzyj dłonie mocniej, mocniej
+Za kark chwyć słońce, sięgnij w niebo
+@end
+[^ref]
+[zwr]
+@repeat verse
+Odnaleźć musisz - gdzie góry chmurom dłoń podają
+Gdzie deszcz i susza, gdzie lipce, październiki, maje
+Stają się rokiem, węzłem życia
+W swój dom bukowy zawieszony
+U nieba pnia, kroplą żywicy
+Błękitny, złoty i zielony
+@end
+[^ref]

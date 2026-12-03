@@ -1,0 +1,46 @@
+---
+title: Wzięli zamknęli mi klub (edit)
+artist: Kwiat Jabłoni + HK
+key: Dm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Dm
+Chcę dziś zwojować cały świat
+C G
+Właśnie dzisiaj udowodnię - jestem czegoś wart
+Dm
+Idę już Krakowskim zbliżam się
+C G
+Już niedługo, już za chwilę, za minuty dwie
+[ref]
+Dm
+I nagle serce staje i aż zapiera dech
+Dm A A C C#
+Świat szybko wiruje, a ja pewna jestem, że
+Dm
+Wzięli zamknęli dziś mój ulubiony klub
+C G
+Pod drzwiami ludzi tłum już się nie napije tu
+Dm
+Okna otwarte, fletu nie usłyszysz już
+C G
+Na blacie gruby kurz, do Rio nie płyniemy tu
+[zwr]
+@repeat verse
+Światła ulic wyznaczają szlak
+Wyobrażam sobie w głowie jak za dawnych lat
+Po zajęciach pójdę właśnie tam
+Miesiąc kończy się, no ale na jedno mnie stać
+@end
+[^ref]
+[ref]
+Dm
+Wzięli otwarli dziś mój ulubiony klub
+C G
+Pod drzwiami ludzi tłum, już się napije tu
+Dm
+Okno otwarte, fletu nie usłyszysz już
+C G
+Na blacie gruby kurz, do Rio popłyniemy tu

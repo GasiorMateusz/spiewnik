@@ -1,0 +1,56 @@
+---
+title: Czarny chleb i czarna kawa (Hetman)
+artist: sł. Jerzy Filas, muz. Hetman
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am
+Kiedy oczy swe otwarłem,
+C
+Jakiś żal ogarnął mnie,
+G
+Łzy po sercu popłynęły,
+Am
+Zrozumiałem wtedy że…
+Am
+Zapach murów, widok kraty,
+C
+Wietrze, ponieś moją pieśń,
+G
+Pieśń goryczy, pieśń rozpaczy,
+Am
+Matko moja, jest mi źle
+[zwr]
+@repeat verse
+Chciałem krzyczeć, lecz nie mogłem,
+Chciałem śpiewać, brak mi tchu,
+Serce moje mi wydarli,
+Serca mego nie ma już
+Chciałem tylko mówić prawdę,
+Lecz zamknięto usta mi
+Chciałem komuś podać ręce,
+Teraz ręce są we krwi
+@end
+[ref]
+Am
+Czarny chleb i czarna kawa,
+C
+Opętani samotnością,
+G
+Myślą swą szukają szczęścia,
+Am
+Które zwie się wolnością
+[zwr]
+@repeat verse
+Czemu świat zieje żarem
+A miłości tło jest fałszem
+Chciałbym zasnąć, lecz nie mogę
+Chciałbym zasnąć, lecz na zawsze
+Gdy nadejdzie chwila błoga
+I powstrzyma oddech mój,
+Ktoś wyniesie moje ciało,
+A na celi będzie znów
+@end
+[^ref]

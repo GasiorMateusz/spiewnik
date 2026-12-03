@@ -1,0 +1,67 @@
+---
+title: Lenin
+artist: Nieznany wykonawca
+key: Am
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+Am
+Spytała kiedyś mnie moja dziewczyna:
+A7 Dm
+Dlaczego ty nie przypominasz mi Lenina?
+[ref]
+Dm Am
+A ty maszeruj, maszeruj, głośno krzycz:
+H7 E Am E Am
+Niech żyje nam Wołodia Ilicz!
+[zwr]
+@repeat verse
+A kiedy rano nie chce ci się podnieść dupska,
+Przypomnij sobie jak walczyła Nadia Krupska.
+@end
+[zwr]
+@repeat verse
+A w Poroninie żyje jeszcze taki baca,
+Co Leninowi kwaśnym mlekiem leczył kaca
+@end
+[zwr]
+@repeat verse
+Do dzisiaj rośnie w Poroninie ta buczyna,
+którą olewał przesławny mocz Lenina.
+@end
+[zwr]
+@repeat verse
+Dziś w Poroninie stoi jeszcze ten piaskowiec,
+Z którego Lenin obserwował stado owiec.
+@end
+[zwr]
+@repeat verse
+Dziś wszystkie kwiaty, wszystkie ptaki, wszystkie drzewa,
+Cała przyroda o Leninie dzisiaj śpiewa
+@end
+[zwr]
+@repeat verse
+Wczoraj widziałem nowy western w kinie
+Wszyscy kowboje śpiewali o Leninie
+@end
+[zwr]
+@repeat verse
+Pewnego razu przywieziono mi trofeum:
+Czerwone ucho wywiezione z mauzoleum.
+@end
+[zwr]
+@repeat verse
+W mojej szafie leży szokująca fotografia
+Lenin bez czapki! Toż to czysta pornografia
+@end
+[zwr]
+@repeat verse
+Dziś cała nocka pełna jest polucji,
+na samą myśl o wielkim wodzu rewolucji.
+@end
+[zwr]
+@repeat verse
+Kiedy do łóżka wpycha ci się dziewczyna
+Przepędź ją i weź za dzieła się Lenina
+@end

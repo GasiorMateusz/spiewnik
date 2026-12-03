@@ -1,0 +1,116 @@
+---
+title: Jestem
+artist: Pasek i Paul, tłum. Dorota Kozielska
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G C D
+Już wiem, że nim włożę klucz,
+G C D
+Mocno hamulec wcisnąć mam.
+G C D
+Zanim popełnię znów błąd,
+G C D
+Tysiące razy się sprawdzam sam.
+[zwr]
+@repeat verse
+Schodzę im z oczu od lat
+I nie wychylam dawno już się.
+Uciekam w swój własny świat,
+Zanim osądzą znów mnie.
+@end
+[zwr]
+Am Em D
+I nie, nie wychodź już tam,
+G C
+Bo znów świat zrani Cię.
+Am Em D
+I nie, nie zbliżaj się tam,
+G C D
+Bo przecież wiesz, zbyt dobrze wiesz.
+[ref]
+@pattern chorus
+Em C
+Jestem tutaj, czy ktoś zauważy mnie
+G D
+Niech ktoś spojrzy, niech usłyszy mnie
+Em C
+Kiedy stuk, stuk , stukam w zimne szkło
+G D
+I macham Wam przez okno
+[ref]
+@repeat chorus
+I wołam Was, lecz nikt nie zatrzymuje się
+Czekam wciąż, choć na jeden mały gest,
+Ale znów, znów ktoś omija mnie,
+Gdy macham mu przez okno
+@end
+[ref]
+Em C
+Czy ktoś dostrzeże mnie
+G D
+Czy wreszcie ktoś odpowie... kiedyś mi?
+G C D
+[zwr]
+@repeat verse
+Rodzimy się wierząc w to,
+Że każdy swoje ma miejsce gdzieś
+Tak łatwo jednak o błąd
+I nikt nie powie co robisz źle
+@end
+[zwr]
+Am Em D
+Więc nie, nie wychodź już tam,
+G C
+Bo znów świat zrani Cię
+Am Em D
+I nie, nie zbliżaj się tam,
+G C D
+Bo przecież wiesz zbyt dobrze wiesz
+[^ref]
+[ref]
+@repeat chorus
+I wołam Was, lecz nikt nie zatrzymuje się
+Czekam wciąż, choć na jeden mały gest,
+Ale znów, znów ktoś omija mnie,
+Gdy macham mu przez okno
+@end
+[ref]
+Em C
+Czy ktoś dostrzeże mnie
+G D
+Czy wreszcie ktoś odpowie...
+[zwr]
+G C
+Kiedy spadasz w ciemnym lesie,
+D Em
+Ale nikt nie słyszy Cię
+G C
+Czy poczujesz jakiś ból,
+D Em
+Czy w ogóle wydasz dźwięk (x4)
+[zwr]
+G C
+Czy ktokolwiek słyszał mnie,
+D Em
+Czy ktokolwiek słyszał mnie
+G C
+I czy mój krzyk ma jakiś sens
+D Em
+I czy ktoś usłyszy mnie
+[^ref]
+[ref]
+@repeat chorus
+I wołam Was, lecz nikt nie zatrzymuje się
+Czekam wciąż, choć na jeden mały gest,
+Ale znów, znów ktoś omija mnie,
+Gdy macham mu przez okno
+@end
+[ref]
+Em C
+Czy ktoś dostrzeże mnie
+G D
+Czy wreszcie ktoś odpowie... kiedyś mi?
+G C D

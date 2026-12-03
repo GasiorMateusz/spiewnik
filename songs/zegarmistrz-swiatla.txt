@@ -1,0 +1,23 @@
+---
+title: Zegarmistrz światła
+artist: Tadeusz Woźniak
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am G
+A kiedy przyjdzie także po mnie
+D Am
+Zegarmistrz światła purpurowy
+C G
+By mi zabełtać błękit w głowie
+D Am
+To będę jasny i gotowy
+[zwr]
+@repeat verse
+Spłyną przeze mnie dni na przestrzał
+Zgasną podłogi i powietrza
+Na wszystko jeszcze raz popatrzę
+I pójdę nie wiem gdzie na zawsze
+@end

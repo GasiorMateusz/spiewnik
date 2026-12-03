@@ -1,0 +1,66 @@
+---
+title: Wojownicy wódy
+artist: Bracia Figo Fagot
+key: Dm
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+Dm Dm F C
+Dm Dm F C
+[zwr]
+@pattern verse
+Dm
+Piątkowa noc to wódy czas
+F C
+To jest wódy czas
+Dm
+100 złoty bierz, jak nie masz to miej
+F C
+Jak więcej, to jesteś zamożny
+Dm
+Wchodzę w cug weekendowy
+F
+Łoimy piwerka w pokoju
+C
+Gruby zeruje Harnasia
+Dm
+Ruszamy w miasto do boju
+[ref]
+Dm C F G
+Chlup do boju wojownicy wódy
+Dm C F G
+Jak marszałek pił wódki dużo
+Dm C F G
+Jeden za wszystkich i wszyscy za jednego
+Dm C F G
+A kto nie pije, ten chu-u-u-uj
+[zwr]
+Dm Dm F C
+Dm Dm F C
+[zwr]
+@repeat verse
+Na dyskotece dziewczynek od groma
+Którejś się w końcu spodobam
+Fakt, mógłbym zapłacić - nie jestem przesądny
+Lecz ostatnio krucho mam z kasą
+Wchodzę do dyskoteki
+Podchodzę do lady baruu
+Staję na rozstaju
+Już wóda, czy jeszcze piwerko
+@end
+[^ref]
+[zwr]
+Dm Dm F C
+Dm Dm F C
+[zwr]
+@repeat verse
+W klubie wiadomo, wódeczka za drogo
+Walimy swoją spod stołu
+Gdybym miał kasę, i tak bym to robił
+W końcu nie jestem frajerem
+Ochrona przyfilowała
+Szybciutko nas wyjebała
+Na zewnątrz trochę zgłodniałęm
+W kebabie się w końcu zrzygałem
+@end
+[^ref]

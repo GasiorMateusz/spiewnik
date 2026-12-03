@@ -1,0 +1,41 @@
+---
+title: Bellonika z miastem
+artist: Słodki Całus od Buby
+key: C
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+C G F C
+Która to znów piosenka, dla której Joanny...
+Am D7 F G
+Za oknem pierwszy tramwaj oddzwonił nowy dzień.
+C G F C
+Która to noc bezsenna, która kartka biała
+Am D7 F G
+Na wątłym płatku niesie jak ołów ciężką treść.
+[ref]
+C G
+Za oknem wielkiego miasta szum
+Am D7
+I uciec by się chciało,
+C G
+W ramionach twoich, jak w górach,
+Am D7
+Bezpiecznie schronić się.
+C G
+Za oknem wielkiego miasta chłód
+Am D7
+I tylko twoje ciało
+C G
+W półmroku obiecuje
+Am D7
+Bezpieczny, ciepły sen.
+[zwr]
+@repeat verse
+Która to znowu wojna, za jaką znów sprawę,
+Co nic nam nie przyniesie, prócz paru smutnych dat?
+Która to noc bezsenna, prześcieradło blade...
+Całując twoje włosy powoli zmieniam świat...
+@end
+[^ref]

@@ -1,0 +1,42 @@
+---
+title: Raz na walcu
+artist: Lubelska Federacja Bardów
+key: A
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[ref]
+@pattern chorus
+A
+Raz na walcu, raz pod walcem
+E
+Życie polega na walce
+D A
+Na walce lub na wyścigu
+E A
+Raz pod dźwigiem, raz na dźwigu
+[zwr]
+@pattern verse
+E
+Żeby płaszczyć i rozgniatać
+A E A
+Walec świetnie się nadaje
+A
+Kto na walec się nie wdrapał
+A E D A
+Ten już nijak nie odstaje
+[^ref]
+[zwr]
+@repeat verse
+Kto pod walcem ten przeminie
+W mieście, w cieście, w jednym placku
+Ciasno więc jest przy drabinie
+I miejsc nie ma już w kabinie
+@end
+[^ref]
+[ref]
+@repeat chorus
+Raz pod walcem, raz na walcu
+Życie polega na szmalcu
+Na szmalcu lub na etacie
+Raz na stracie raz w senacie
+@end

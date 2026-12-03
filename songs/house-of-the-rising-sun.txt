@@ -1,0 +1,51 @@
+---
+title: House of the Rising Sun
+artist: The Animals
+key: Am
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Am C D F
+There is a house in New Orleans
+Am C E
+They call the Rising Sun
+Am C D F
+And it's been the ruin of many a poor boy
+Am E Am E
+And God I know I'm one
+[zwr]
+@repeat verse
+My mother was a tailor
+She sewed my new bluejeans
+My father was a gamblin' man
+Down in New Orleans
+@end
+[zwr]
+@repeat verse
+Now the only thing a gambler needs
+Is a suitcase and trunk
+And the only time he's satisfied
+Is when he's on a drunk
+@end
+[zwr]
+@repeat verse
+Oh mother tell your children
+Not to do what I have done
+Spend your lives in sin and misery
+In the House of the Rising Sun
+@end
+[zwr]
+@repeat verse
+Well, I got one foot on the platform
+The other on the train
+I'm goin' back to New Orleans
+To wear that ball and chain
+@end
+[zwr]
+@repeat verse
+Well, there is a house in New Orleans
+They call the Rising Sun
+And it's been the ruin of many a poor boy
+And God I know I'm one
+@end

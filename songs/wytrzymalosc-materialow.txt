@@ -1,0 +1,42 @@
+---
+title: Wytrzymałość materiałów
+artist: Bartłomiej Zgorzelski
+key: E
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[ref]
+E
+Wytrzymałość materiałów
+A
+Alternatywą jest czyszczenie kanałów
+H
+Jak się tego nie nauczę
+A E
+To ze studiów się sam wyrzucę
+[zwr]
+@pattern verse
+E H
+Pochodna siły normalnej względem odciętej
+C#m H
+W pręcie, w pręcie
+E H
+Równa jest ujemnemu natężeniu obciążenia ciągłego
+C#m H
+Działającego, równolegle do osi w pręcie
+[^ref]
+[zwr]
+@repeat verse
+Pochodna siły tnącej działającej
+W pręcie, w pręcie
+Równa jest ujemnemu natężeniu obciążenia ciągłego
+Działającego, prostopadle do osi w pręcie
+@end
+[^ref]
+[zwr]
+@repeat verse
+Pochodna momentu zginającego działającego
+W pręcie, w pręcie
+Równa jest sile tnącej działającej
+W pręcie, w pręcie
+@end
+[^ref]

@@ -1,0 +1,316 @@
+---
+title: Epitafium dla Włodzimierza Wysockiego
+artist: Jacek Kaczmarski
+key: Em
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+Em Em6 Em7
+To moja droga z piekła do piekła
+Em Em Em7 Em6
+W dół na złamanie karku gnam!
+Em Em6 Em7
+Nikt mnie nie trzyma, nikt nie prześwietla
+Em Em Em7 Em6
+Nie zrywa mostów, nie stawia bram!
+[zwr]
+Am Em
+Po grani! Po grani!
+Am C G
+Nad przepaścią bez łańcuchów, bez wahania!
+Am Em
+Tu na trzeźwo diabli wezmą
+H7 C
+Zdradzi mnie rozsądek - drań
+C
+W wilczy dół wspomnienia zmienią
+Am C H7
+Ostrą grań!
+[zwr]
+Am Em
+Po grani! Po grani! Po grani!
+Am C G
+Tu mi drogi nie zastąpią pokonani!
+Am Em
+Tylko łapią mnie za nogi,
+H7 C
+Krzyczą - nie idź! Krzyczą - stań!
+C
+Ci, co w pół stanęli drogi
+Am C H7 Em
+I zębami, pazurami kruszą grań!
+[zwr]
+@repeat verse
+To moja droga z piekła do piekła
+W przepaść na łeb na szyję skok!
+"Boskiej Komedii" nowy przekład
+I w pierwszy krąg piekła mój pierwszy krok!
+@end
+[zwr]
+Am Em
+Tu do mnie! Tu do mnie!
+Am C G
+Ruda chwyta mnie dziewczyna swymi dłońmi
+Am Em
+I do końskiej grzywy wiąże
+H7 C
+Szarpię grzywę - rumak rży!
+C
+Ona - co ci jest mój książę? -
+Am C H7
+Szepce mi...
+[zwr]
+Am Em
+Do piekła! Do piekła! Do piekła!
+Am C G
+Nie mam czasu na przejażdżki wiedźmo wściekła!
+Am Em
+- Nie wiesz ty co cię tam czeka -
+H7 C
+Mówi sine tocząc łzy
+C
+- Piekło też jest dla człowieka!
+Am C H7 Em
+Nie strasz, nie kuś i odchodząc zabierz sny!
+[zwr]
+@repeat verse
+To moja droga z piekła do piekła
+Wokół postaci bladych tłok
+Koń mnie nad nimi unosi z lekka
+I w drugi krąg kieruje krok!
+@end
+[zwr]
+Am Em
+Zesłani! Zesłani!
+Am C G
+Naznaczeni, potępieni i sprzedani!
+Am Em
+Co robicie w piekła sztolniach
+H7 C
+Brodząc w błocie, depcząc lód!
+C
+Czy śmierć daje ludzi wolnych
+Am C H7
+Znów pod knut!?
+[zwr]
+Am Em
+- To nie tak! To nie tak! To nie tak!
+Am C G
+Nie użalaj się nad nami - tyś poeta!
+Am Em
+Myśmy raju znieść nie mogli
+H7 C
+Tu nasz żywioł, tu nasz dom!
+C
+Tu nie wejdą ludzie podli
+Am C H7 Em
+Tutaj żaden nas nie zdziesiątkuje grom!
+[zwr]
+Em Am
+- Pani bagien, mokradeł i śnieżnych pól,
+H7 Em
+Rozpal w łaźni kamienie na biel!
+Em Am
+Z ciał rozgrzanych niech się wytopi ból
+H7 Em
+Tatuaże weźmiemy na cel!
+Em Am
+Bo na sercu, po lewej, tam Stalin drży,
+H7 Em
+Pot zalewa mu oczy i wąs!
+Em Am
+Jego profil specjalnie tam kłuli my
+H7 Em
+Żeby słyszał jak serca się rwą!
+[zwr]
+@repeat verse
+To moja droga z piekła do piekła
+Lampy naftowe wabią wzrok
+Podmiejska chata, mała izdebka
+I w trzeci krąg kieruję krok:
+@end
+[zwr]
+Am Em
+- Wchodź śmiało! Wchodź śmiało!
+Am C G
+Nie wiem jak ci trafić tutaj się udało!
+Am Em
+Ot jak raz samowar kipi, pij herbatę
+H7 C
+Synu, pij!
+C
+Samogonu z nami wypij!
+Am C H7
+Zdrowy żyj!
+[zwr]
+Am Em
+Nam znośnie! Nam znośnie!
+Am C G
+Tak żyjemy niewidocznie i bezgłośnie!
+Am Em
+Pożyjemy i pomrzemy
+H7 C
+Nie usłyszy o nas świat
+C
+A po śmierci wypijemy
+Am C H7 Em
+Za przeżytych w dobrej wierze parę lat!
+[zwr]
+@repeat verse
+To moja droga z piekła do piekła
+Miasto a w Mieście przy bloku blok
+Wciągam powietrze i chwiejny z lekka
+Już w czwarty krąg kieruję krok!
+@end
+[zwr]
+Am Em
+Do cyrku! Do cyrku! Do kina!
+Am C G
+Telewizor włączyć - bajka się zaczyna!
+Am Em
+Mama w sklepie, tata w barze
+H7 C
+Syn z pepeszy tnie aż gra!
+C
+Na pionierskiej chuście marzeń
+Am C H7
+Gwiazdę ma!
+[zwr]
+Am Em
+Na mecze! Na mecze! Na wiece!
+Am C G
+Swoje znać, nie rzucać w oczy się bezpiece!
+Am Em
+Sąsiad - owszem, wypić można
+H7 C
+Lecz to sąsiad, brat - to brat.
+C
+Jak świat światem do ostrożnych
+Am C H7 Em
+Zwykł należeć i uśmiechać się ten świat!
+[zwr]
+@repeat verse
+To moja droga z piekła do piekła
+Na scenie Hamlet, skłuty bok
+Z którego właśnie krew wyciekła -
+To w piąty krąg kolejny krok!
+@end
+[zwr]
+Am Em
+O Matko! O Matko!
+Am C G
+Jakże mogłaś jemu sprzedać się tak łatwo!
+Am Em
+Wszak on męża twego zabił
+H7 C
+Zgładzi mnie, splugawi tron
+C
+Zniszczy Danię, lud ograbi
+Am C H7
+Bijcie w dzwon!
+[zwr]
+Am Em
+Na trwogę! Na trwogę! Na trwogę!
+Am C G
+Nie wybieraj między żądzą swą a Bogiem!
+Am Em
+Póki czas naprawić błędy
+H7 C
+Matko, nie rób tego - stój!
+C
+Cenzor z dziewiątego rzędu:
+Am C H7 Em
+- Nie, w tej formie to nie może wcale pójść!
+[zwr]
+@repeat verse
+To moja droga z piekła do piekła
+Wódka i piwo, koniak, grog,
+Najlepszych z nas ostatnia Mekka
+I w szósty krąg kolejny krok!
+@end
+[zwr]
+Am Em
+Na górze! Na górze! Na górze!
+Am C G
+Chciałoby się żyć najpełniej i najdłużej!
+Am Em
+O to warto się postarać!
+H7 C
+To jest nałóg, zrozum to!
+C
+Tam się żyje jak za cara!
+Am C H7
+I ot co!
+[zwr]
+Am Em
+Na dole, na dole, na dole
+Am C G
+Szklanka wódki i razowy chleb na stole!
+Am Em
+I my wszyscy tam - i tutaj
+H7 C
+Tłum rozdartych dusz na pół,
+C
+Po huśtawce mdłość i smutek
+Am C H7 Em
+Choćbyś nawet co dzień walił głową w stół!
+[zwr]
+@repeat verse
+To moja droga z piekła do piekła
+Z wolna zapada nade mną mrok
+Więc biesów szpaler szlak mi oświetla
+Bo w siódmy krąg kieruję krok!
+@end
+[zwr]
+Am Em
+Tam milczą i siedzą
+Am C G
+I na moją twarz nie spojrzą - wszystko wiedzą
+Am Em
+Siedzą, ale nie gadają
+H7 C
+Mętny wzrok spod powiek lśni
+C
+Żują coś, bo im wypadły
+Am C H7
+Dawno kły!
+[zwr]
+Am Em
+Więc stoję! Więc stoję! Więc stoję!
+Am C G
+A przed nimi leży w teczce życie moje!
+Am Em
+Nie czytają, nie pytają -
+H7 C
+Milczą, siedzą - kaszle ktoś,
+C
+A za oknem werble grają -
+Am C H7 Em
+Znów parada, święto albo jeszcze coś...
+[zwr]
+Em Am
+I pojąłem co chcą ze mną zrobić tu
+H7 Em
+I za gardło porywa mnie strach!
+Em Am
+Koń mój zniknął a wy siedmiu kręgów tłum
+H7 Em
+Macie w uszach i w oczach piach!
+Em Am
+Po mnie nikt nie wyciągnie okrutnych rąk
+H7 Em
+Mnie nie będą katować i strzyc!
+Em Am
+Dla mnie mają tu jeszcze ósmy krąg!
+H7 Em
+Ósmy krąg, w którym nie ma już nic.
+[zwr]
+Em Am
+Pamiętajcie wy o mnie co sił! Co sił!
+H7 Em
+Choć przemknąłem przed wami jak cień!
+Em Am
+Palcie w łaźni, aż kamień się zmieni w pył -
+H7 Em
+Przecież wrócę, gdy zacznie się dzień!

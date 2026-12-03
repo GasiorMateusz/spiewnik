@@ -1,0 +1,46 @@
+---
+title: Jaworzyna
+artist: Jerzy Reiser
+key: Am
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+Am
+Letni deszcz po dachówkach szumi
+Em
+Spać się kładzie każdy, kto umie
+G Am F G
+Zasnąć, zasnąć gdy pada letni deszcz
+[zwr]
+@repeat verse
+Rzeki się pod mostami cisną
+Tysiące kropel drążą swe pismo
+Na szybach, na szybach kładzie cienie zmierzch
+@end
+[ref]
+C F C
+Jaworzyna górom się kłania
+C F C
+Spod obłoków szczyt odsłania
+G C F G
+Pogoda będzie, jutro będzie ładny świt
+C F C
+Rozchmurzyła się Jaworzyna
+C F C
+Już nie płacze, śmiać się zaczyna
+G C F G
+Pogoda będzie, jutro nie będzie smutny nikt
+[zwr]
+@repeat verse
+Noc się ściele na lasach mokrych
+Gasną światła w oknach domów
+Samotnych, w nocy samotność gorsza jest
+@end
+[zwr]
+@repeat verse
+Ludzie się kryją w swoich myślach
+Zamknięte drzwi, zamknięte oczy
+Sen blisko, blisko za oknem szczeka pies
+@end
+[^ref]

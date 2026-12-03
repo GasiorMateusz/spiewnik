@@ -1,0 +1,41 @@
+---
+title: Fale
+artist: Andrzej Korycki
+key: C
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+C G Am
+Późną nocą, pustym brzegiem idzie z nami mgła
+C G E
+Fale zaraz nas dostrzegą, spójrz, już pierwsza gna
+Am G Dm E C
+Chciała podbiec tu, ale podły los nie pozwolił jej zbyt długo żyć
+G E
+I zielone mokre serce już przestało bić
+[ref]
+C G
+Przez nikogo nie wołane przypływają
+Dm Am
+I u stóp niezrozumiane umierają
+C G
+Jeśli ktoś zna mowę tych upartych dziwnych fal
+Dm Am
+Niech pogada z nimi, bo mi ich naprawdę żal
+[zwr]
+@repeat verse
+Fale, czemu się godzicie na tę dolę złą?
+Czemu do nas przychodzicie porzucając dom?
+Choć być może przez was z rejsu ktoś pozdrowienia jak gołębiem śle
+Tutaj nikt was nie rozumie, trafiłyście źle
+@end
+[^ref]
+[zwr]
+@repeat verse
+Późną nocą gdzieś na brzegu, mówi do mnie mgła
+"Próżno chciałbyś je ostrzegać, spójrz następna gna!"
+Chciała podbiec tu, ale podły los nie pozwolił jej zbyt długo żyć
+I zielone, drugie serce już przestało bić
+@end
+[^ref]

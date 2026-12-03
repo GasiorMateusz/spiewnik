@@ -1,0 +1,57 @@
+---
+title: Nasze przebudzenie
+artist: Buzu Squat
+key: C
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C G Dm Am
+Słuchać w pełnym słońcu, jak pulsuje ziemia
+C G Dm Am
+Uspokoić swoje serce, niczego już nie zmieniać
+C G Dm Am
+I uwierzyć w siebie, porzucając sny
+C G Dm Am
+A twój bunt przemija, a nie ty.
+[ref]
+C
+I... nie wiesz
+G
+Nie wiesz
+Dm Am
+Nie rozumiesz nic /x2
+[zwr]
+@repeat verse
+Widzieć parę bobrów przytulonych nad potokiem
+Nie zabijać ich więcej, cieszyć się widokiem
+Nie wyjadać ich wnętrzności, nie wchodzić w ich skórę
+Stępić w sobie instynkt łowcy, wtopić w naturę.
+@end
+[ref]
+Nie wiesz...
+[zwr]
+@repeat verse
+Wybrać to co dobre, z mądrych starych ksiąg
+Uszanować swoją godność, doceniając ją
+A gdy wreszcie uda się, własne zło pokonać
+Żeby zawsze mieć przy sobie, czyjeś ramiona.
+@end
+[ref]
+Nie wiesz...
+[zwr]
+@repeat verse
+Wyczuć taką chwilę w której kocha się życie
+I móc w niej być stale na wieczność w zachwycie
+W pełnym słońcu dumnie, na własnych nogach
+Może wtedy będzie można ujrzeć uśmiech Boga.
+@end
+[ref]
+Nie wiesz...
+[zwr]
+G B C C
+[zwr]
+F C
+Przejść wielką rzekę
+Dm Am
+Bez bólu i wyrzeczeń

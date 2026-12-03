@@ -1,0 +1,113 @@
+---
+title: Nie dać się jesieni
+artist: Robert Kasprzycki
+key: D
+tags: [Robert Kasprzycki]
+---
+[zwr]
+@pattern verse
+D
+Mrok, bielą dyszy smogu smok
+A
+Czekał na to cały rok
+Hm G
+I znowu śledzi każdy krok
+D
+Ten pies, co czarnym cieniem u stóp legł
+A
+Dzień, a jakby minął wiek
+Hm G
+Od chwil, gdy świeciło słońce
+[zwr]
+D
+Mrok odbija się w kałużach
+A
+Noc uparcie się wydłuża
+Hm
+Ciężko z łóżka ci się zwlec
+G
+A do roboty trzeba biec
+D
+Łykać kawę w biegu i
+A
+W biegu spać i w biegu żyć
+Hm G
+A tak byś chciał...
+[ref]
+@pattern chorus
+D
+Nie dać się jesieni, sie jesie-
+A
+ni nie dać póki się
+Hm
+nie zmieni klimat swej
+G
+nie sprzedać skóry Ta-
+D
+nio kiedy z góry sią-
+A
+pi zimno w sieni Sie
+Hm
+jesieni nie dać się
+G
+jesieni
+[zwr]
+@repeat verse
+Nic, za oknem jakby świata szkic
+Świt, niewyraźnie szare dni
+Pod kołdrę tylko wpełznąć i
+I spać, lub jak niedźwiedź łapę ssać
+Bo znów musiałeś z siebie dać
+Wszystko albo jeszcze więcej
+@end
+[zwr]
+D
+Grasz ze światem w jego gierki
+A
+Prochy łykasz jak cukierki,
+Hm
+Albo cicho łykasz łzy i
+G
+nie wiesz, czy to jeszcze ty,
+D
+Czy ktoś ma twą twarz i głos
+A
+I za ciebie wybrał
+Hm G
+Los a tak byś chciał...
+[^ref]
+[zwr]
+@repeat verse
+Mrok, bielą dyszy smogu smok
+Czekał na to cały rok
+I znowu śledzi każdy krok
+Ten pies, co czarnym cieniem u stóp legł
+Dzień, a jakby minął wiek
+Od chwil, gdy świeciło słońce
+@end
+[zwr]
+D
+Grasz ze światem w jego gierki
+A
+Prochy łykasz jak cukierki,
+Hm
+Albo cicho łykasz łzy i
+G
+nie wiesz, czy to jeszcze ty,
+D
+Czy ktoś ma twą twarz i głos
+A
+I za ciebie wybrał
+Hm G
+Los a tak byś chciał...
+[ref]
+@repeat chorus
+Nie dać się jesieni, sie jesie-
+ni nie dać póki się
+nie zmieni klimat swej
+nie sprzedać skóry Ta-
+nio kiedy z góry sią-
+pi zimno w sieni Sie
+jesieni nie dać się
+jesieni nie dać się!
+@end

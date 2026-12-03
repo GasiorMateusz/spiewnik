@@ -1,0 +1,65 @@
+---
+title: Gwiazda z powiatu Down
+artist: "sł. Maciej Cylwik, muz. trad \"Star of the County Down\""
+key: Em
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Em G D
+Białej mewy krzyk ucho pieścił mi
+Em D
+Chłodny wiatr zapach morza niósł
+Em G D
+Poprzez zieleń traw, gdzieś od Banbridge Town
+Em
+Zobaczyłem ją pierwszy raz
+G D
+Ach, piękna tak, kiedy boso szła
+Em D
+Czarowała uśmiechem swym
+Em G D
+Zwinna niczym elf, zakochałem się
+Em D Em
+W rudowłosej Rosie McCann
+[ref]
+G D
+Od Bantry Bay aż po Derry Quay
+Em D
+Od Galway do Dublin Town
+Em G D
+Najpiękniejsza jest, każdy zgodzi się
+Em D Em
+Moja Rosie z powiatu Down
+G D
+Od Bantry Bay aż po Derry Quay
+Em D
+Od Galway do Dublin Town
+Em G D
+Najpiękniejsza jest, każdy zgodzi się
+Em D Em
+Moja Rosie z powiatu Down
+[zwr]
+@repeat verse
+Nie widziałem jej, kiedym poszedł w rejs
+Nie wiem, rok, może trochę mniej
+Lecz jej oczu blask podczas długich wacht
+Lepiej niż whisky budził mnie
+Gdym wreszcie już na nabrzeżu stał
+Uwierzyłem, że szczęście mam
+Czas nie liczył się, przywitała mnie
+Lśniły jak ogień włosy jej
+@end
+[^ref]
+[zwr]
+@repeat verse
+Cała Banbridge Town mej radości szał
+Niby burza, ogarnął wnet
+Dzwon kościoła bił, gdyśmy razem szli
+Skrzypce śpiewały swoją pieśń
+I teraz wiem, każdy długi rejs
+Choćby nie wiem, jak podły był
+Wreszcie skończy się i przywita mnie
+Moja gwiazda Rosie McCann
+@end
+[^ref]

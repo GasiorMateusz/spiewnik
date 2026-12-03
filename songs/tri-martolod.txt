@@ -1,0 +1,54 @@
+---
+title: Tri Martolod
+artist: Ryczące Dwudziestki
+key: Dm
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Dm F
+Stoję dzisiaj tu przed wami
+B Am
+wszyscy się zbierajcie
+Dm F
+Stoję dzisiaj tu przed wami
+B Am
+wszyscy się zbierajcie
+[ref]
+@pattern chorus
+Dm C
+Tri Martolod wiodą nas
+B Am
+Tra la la, la, la, la, la
+Dm C
+Tri Martolod wiodą nas
+B Am Dm
+Bez obawy... ruszać czas!
+[zwr]
+@repeat verse
+Świtem wypływamy
+Kto się boi niech zostanie
+Świtem wypływamy
+Kto się boi niech zostanie
+@end
+[ref]
+@repeat chorus
+Pożegnań znów przyszedł czas
+Tra la la, la, la, la, la
+Pożegnań znów przyszedł czas
+Może to ostatni raz
+@end
+[zwr]
+@repeat verse
+Niech bogowie będą z nami
+bronią nas i strzegą
+Niech bogowie będą z nami
+bronią nas i strzegą
+@end
+[ref]
+@repeat chorus
+I niechaj ta stara pieśń
+Tra la la, la, la, la, la
+I niechaj ta stara pieśń
+w sercach znów rozgrzeje krew
+@end

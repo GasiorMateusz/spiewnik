@@ -1,0 +1,53 @@
+---
+title: Irlandzki żeglarz
+artist: Sławomir Klupś
+key: C
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+C G C
+Wśród zielonych wzgórz ojciec mój zbudował dom
+F C G
+Wokół rosły krzewy bzu
+F C G Am
+Całe lata tam spędzaliśmy pośród łąk
+F G
+I torfowych grząskich pól
+C G C
+Miałem tego dość chciałem uciec chciałem biec
+F C G
+I jak ptaki z wiatrem gnać
+F C G Am
+Ludzie drzewom przecież nie podobni są
+F G
+Żeby w jednym miejscu stać
+[ref]
+Dm Am
+A ta łajba jest całym domem mym
+C G
+Gdy znika ląd
+Dm Am
+Ona serce ma które bije w nim
+F C G
+Ding dong ding dong
+Dm Am
+Jak wolności łyk tak jak wiatru szept
+C G
+Szczęśliwy ton
+Dm Am
+Morze wzywa mnie z całych swoich sił
+F C G
+Sercem jak dzwon
+[zwr]
+@repeat verse
+Tak z zielonych łąk los na morze rzucił mnie
+Na cedrowy stary jacht
+Trzeba było sił trzeba było wielu lat
+By się albatrosem stać
+Ten cedrowy ship już nie jeden przeżył sztorm
+Bawełnianą wożąc nić
+Teraz mimo lat wciąż gotowy jest jak ja
+W każdej chwili w morze iść
+@end
+[^ref]

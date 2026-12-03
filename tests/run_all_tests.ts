@@ -67,6 +67,9 @@ async function main() {
 
     // Chord Notation (International / Polish / European)
     { name: 'Chord Notation Unit Tests', entry: 'tests/chordNotation.test.ts', fnName: 'runChordNotationTests' },
+
+    // SNG Parser (matiusz/songbook .sng importer)
+    { name: 'SNG Parser Unit Tests', entry: 'tests/sng_parser.test.ts', fnName: 'runSngParserTests' },
   ];
 
   const inlineJsonPlugin = {

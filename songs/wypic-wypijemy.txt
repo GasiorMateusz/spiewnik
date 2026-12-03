@@ -1,0 +1,49 @@
+---
+title: Wypić wypijemy
+artist: Babsztyl
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em
+Spójrz jak życie przed tobą ucieka
+D
+Jak godziny cichaczem ci kradnie
+D7
+Jak szachruje pustymi losami
+H7
+Dobrze wie na kogo wypadnie
+[zwr]
+@repeat verse
+A tyle jeszcze chciałbyś zobaczyć
+Tyle nocy mogłoby wzruszyć
+Tyle dziewczyn by można rozkochać
+Tyle dzbanów pękatych osuszyć
+@end
+[ref]
+Em D Em G D G
+Wypić wypijemy jeszcze pożyjemy
+G D G D Em
+Za zdrowie w połowie śmierci na śmierć wypij
+Em D Em
+Jeszcze nam kapela zagra
+G D G
+Jeszcze się przydadzą gardła
+G D G D Em
+Zapadniemy w roztańczone sny
+[zwr]
+@repeat verse
+Spójrz jak życie przed tobą ucieka
+jak godziny cichaczem ci kradnie
+Jak szachruje pustymi losami
+dobrze wie na kogo wypadnie
+@end
+[zwr]
+@repeat verse
+A tyle jeszcze chciałbyś zapomnieć
+tyle listów do kosza wyrzucić
+Tyle razy z krzywym uśmiechem
+do faceta w lustrze zanucić
+@end
+[^ref]

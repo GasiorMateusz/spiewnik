@@ -1,0 +1,53 @@
+---
+title: Korowód
+artist: Marek Grechuta
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+Em C
+Kto pierwszy szedł przed siebie?
+H Em
+Kto pierwszy cel wyznaczył?
+C D
+Kto pierwszy w nas rozpoznał?
+G D
+Kto wrogów? Kto przyjaciół?
+A Em G D
+Kto pierwszy sławę wszelką i włości swe miał za nic?
+Em C H Em
+A kto nie umiał zasnąć nim nie wymyslił granic?
+[zwr]
+@pattern verse
+Em C H Em
+Kto pierwszy w noc bezsenną wymyślił wielką armię?
+C D G D
+Kto został bohaterem? Kto żył i umarł marnie?
+A Em G D
+Kto pierwszy został panem? Kto pierwszy został sługą?
+Em C H Em
+Kto musiał wstawać wcześnie, a kto mógł spać za długo?
+[ref]
+Em A Em A
+Zapatrzeni w tańcu, zapatrzeni w siebie
+F#m H F#m H
+Zapatrzeni w słońcu , zapatrzeni w niebie
+Em A Em A
+Wciąż niepewni siebie, siebie niewiadomi
+F#m H G D
+Pytać wciąż będziemy, pytać po kryjomu
+[zwr]
+@repeat verse
+Kto pierwszy szedł przed siebie? Kto pierwszy cel wyznaczył?
+Kto pierwszy w nas rozpoznał - Kto wrogów? Kto przyjaciół?
+Kto pierwszy sławę wszelką i włości swe miał za nic?
+A kto nie umiał zasnąć nim nie wymyślił granic?
+@end
+[zwr]
+@repeat verse
+Kto pierwszy był fakirem? Kto pierwszy astrologiem?
+Kto pierwszy został królem? A kto chciał zostać bogiem?
+Kto z gwiazdozbioru Vega patrząc na ziemię zgadnie
+Kto pierwszy był człowiekiem? Kto będzie nim ostatni?
+@end
+[^ref]

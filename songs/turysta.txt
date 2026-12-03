@@ -1,0 +1,47 @@
+---
+title: Turysta
+artist: Kwiat Jabłoni
+key: Dm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Dm
+Lubię mówić, lecz nie lubię słyszeć,
+C G
+Kiedy ktoś mówi i zakłóca moją cenną ciszę,
+Dm
+Lubię przejąć się na małą chwilę,
+C G
+Nie lubię kiedy ktoś zakłóca moją ciszę.
+[zwr]
+@repeat verse
+Widzę, jak się dookoła topią,
+Widzę jak chodzą szukać swego wybawienia boso,
+Wciąga cały świat ich aż po szyję,
+A ja nie pomogę, no bo lubię moją ciszę
+@end
+[ref]
+Dm C
+A gdybyś tak umiał czuć tak jak ja
+B A
+I chciałbyś sam się otworzyć na świat
+Dm C
+Oglądasz choć jest tak mało światła
+G A Dm
+Przestań zwiedzać świat
+[zwr]
+@repeat verse
+Słyszę, jak mi strasznie bije serce
+Ale nie widzę, że mam bardzo często brudne ręce
+Chodzę w koło i wszystko oglądam
+Jestem turystą, więc oglądam to, co spotkam
+@end
+[zwr]
+@repeat verse
+I czasem coś tam do mnie ludzie mówią
+Czasem rozumiem, czasem nie chcę, bo za bardzo trują
+Pomyśl, mówią, jak ich życie szare
+O czym tu myśleć, przecież głodu nie ma wcale
+@end
+[^ref]

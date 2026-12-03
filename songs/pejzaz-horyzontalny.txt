@@ -1,0 +1,43 @@
+---
+title: Pejzaż horyzontalny
+artist: sł. Wiesław Dymny, muz. Jan Kanty Pawluśkiewicz
+key: D
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+D Em
+Rośnie nam pejzaż za pejzażem.
+Hm Am Em
+Ziemia co chwilę zmienia twarze.
+Hm Am D
+Pejzaż zawiły jak poemat,
+Hm Am D
+A temat, taki zwykły temat.
+[ref]
+G D
+Pejzaż horyzontalny
+G D
+Horyzont różny, niebanalny
+Em C
+Człowiek jak stwórca
+C D G D G
+Nieobliczalny.
+[zwr]
+@repeat verse
+Rosną budowle na ugorach.
+Jest tylko jutro, nie ma wczoraj.
+Wiatr targa wiechy coraz to nowe
+I coraz większa trwa budowa.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Ta rzecz przyciąga jak magnesem
+Czasem zatęsknisz do pierzyny
+Ale przepadłeś już z kretesem
+Rzucisz to wszystko dla tej roboty,
+@end
+Am D
+jak dla dziewczyny
+[^ref]

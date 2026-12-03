@@ -1,0 +1,92 @@
+---
+title: Słynny niebieski prochowiec
+artist: Leonard Cohen, tłum. Maciej Zembaty
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am Fmaj7
+Jest czwarta nad ranem, już kończy się grudzień.
+Dm7 E
+List piszę do Ciebie: Czy dobrze się czujesz?
+Am Fmaj7
+W New Yorku jest zimno, poza tym w porządku
+Dm7 E
+Muzyka na Clinton Street gra na okrągło.
+[zwr]
+Am D
+Podobno budujesz
+Am D
+Swój własny dom w głębi pustyni.
+Am D
+Od życia nie chcesz już nic,
+Am D G
+Lecz musiałeś zachować wspomnienia.
+[ref]
+@pattern chorus
+C G
+A Jane do dziś kosmyk włosów ma Twych
+Am
+Wiem, że gdy dawałeś go jej
+G
+Myślałeś już o tym by zwiać,
+Fmaj7 E
+Lecz niełatwo jest zwiać…
+[zwr]
+@repeat verse
+Gdy tu byłeś ostatnio, wyglądałeś jak starzec:
+Podniszczyłeś swój słynny niebieski prochowiec.
+Do każdego pociągu wychodziłeś na dworzec-
+Bez swej Lili Marleen powracałeś do domu.
+@end
+[zwr]
+Am D
+Dałeś mojej kobiecie
+Am D
+Swego życia zaledwie strzęp;
+Am D
+Nie jest już moją żoną
+Am D G
+I Twoją też nie…
+[ref]
+@repeat chorus
+Ciągle widzę Cię z tą różą w zębach, choć wiem
+Że to tani był greps,
+Lecz spodobał się Jane…
+Jane pozdrawia Cię też.
+@end
+[zwr]
+@repeat verse
+Cóż mam Ci powiedzieć, mój bracie, mój kacie?
+Sam nie wiem, czy pisać, czy nie?
+Brakuje mi Ciebie, przebaczam od siebie
+To dobrze żeś w drogę mi wszedł…
+@end
+[zwr]
+Am D
+A może byś tak kiedyś wpadł
+Am D
+Do mnie lub do Jane,
+Am D
+Twój wróg sypia nadal twardo
+Am D G
+A jego żona nudzi się
+[ref]
+C G
+Więc dziękuję Ci, że wypędziłeś z jej z oczu ten strach
+Am
+Ja wiedziałem, to musi być tak
+G
+Nie starałem się więc
+[ref]
+C G
+A Jane do dziś kosmyk włosów ma Twych
+Am
+Wiem, że gdy dawałeś go jej
+G
+Myślałeś już o tym by zwiać
+Fmaj7 E
+[zwr]
+Z poważaniem,
+Leonard Cohen

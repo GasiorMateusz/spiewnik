@@ -1,0 +1,51 @@
+---
+title: Nigdy nie ulegnę
+artist: Maciej Balcar
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em
+Jedno wiem, nie poddam się
+D
+Galopem noc, pokonać chcę
+C
+Idźcie stąd, zostawcie mnie
+C
+Tam czeka dom, a tu jest mi źle
+Em
+Do swoich, wrócę stron
+D
+Mam twardy kark, nie złamią go
+C
+Jestem zdrów, zwyciężę znów
+C Hm
+Żadnej przegranej i szkoda słów
+[ref]
+Em
+Nie wiecie co w mym sercu się kryje
+C
+Chcę żyć i przeżyję
+G Hm
+Nigdy nie ulegnę, nigdy nie ulegnę, wam nie
+Em
+Kto nie dotrze do fal nie popłynie na ich grzbiecie
+C
+A wy tak właśnie chcecie
+G Hm
+Nigdy nie ulegnę, nigdy nie ulegnę wam nie
+Am7 Hm Em
+Chcę wolnym być, chcę żyć
+[zwr]
+@repeat verse
+To stale dręczy mnie
+Dlaczego wszystko poszło źle
+Chcę już odejść stąd
+Nie jestem tam, gdzie jest mój dom
+I jedno wiem, nie poddam się
+Ze wszystkich sil próbować chcę
+Ni kroku wstecz, to ważna rzecz
+Wy z drogi mej zabierajcie się precz
+@end
+[^ref]

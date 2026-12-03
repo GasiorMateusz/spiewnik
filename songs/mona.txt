@@ -1,0 +1,63 @@
+---
+title: Mona
+artist: sł. Anna Peszkowska
+key: Am
+tags: [Szanty]
+---
+[ref]
+Am G Am
+Był pięćdziesiąty dziewiąty rok.
+Am Em
+Pamiętam ten grudniowy dzień
+Am Em Am
+Gdy ośmiu mężczyzn zabrał sztorm
+Dm Em Am
+Gdzieś w oceanu wieczny cień.
+[zwr]
+@pattern verse
+Am G Am
+W grudniowy płaszcz okryta śmierć
+Am Em
+Spod czarnych nieba zeszła chmur.
+Am G Am
+Przy brzegu konał smukły bryg
+Dm Em Am
+Na pomoc "Mona" poszła mu.
+[zwr]
+@repeat verse
+Gdy przyszedł sygnał każdy z nich
+Wpół dojedzonej strawy dzban
+Porzucił, by na przystań biec,
+Wyruszyć w ten dziki z morzem tan!
+@end
+[^ref]
+[zwr]
+@repeat verse
+A fale wściekle biły w brzeg,
+Ryk morza tłumił chłopców krzyk,
+"Mona" do brygu dzielnie szła
+Lecz brygu już nie widział nikt.
+@end
+[zwr]
+@repeat verse
+Na brzegu kobiet niemy szloch,
+W ramiona ich nie wrócą już.
+Gdy oceanu twarda pięść
+Uderzy w ratowniczą łódź!
+@end
+[^ref]
+[zwr]
+@repeat verse
+I tylko krwawy słońca dysk
+Schyliło już po ciężkim dniu,
+Mrok okrył morze, niebo, brzeg
+Wiecznego całun ścieląc snu.
+@end
+[zwr]
+@repeat verse
+Wiem dobrze, że synowie ich
+Też w morze pójdą, kiedy znów
+Do oczu komuś zajrzy śmierć
+I wezwie ratowniczą łódź.
+@end
+[^ref]

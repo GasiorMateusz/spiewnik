@@ -1,0 +1,93 @@
+---
+title: Paparazzi
+artist: Lady Gaga
+key: Hm
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Hm
+We are the crowd
+Hm
+We're coming out
+Hm
+Got my flash on, it's true
+Hm
+Need that picture of you
+Hm G
+It's so magical
+G Hm
+We'd be so fantastical
+[zwr]
+Hm
+Leather and jeans
+Hm
+Garage glamorous
+Hm
+Not sure what it means
+Hm
+But this photo of us
+Hm G
+It don't have a price
+G Em
+Ready for those flashing lights
+'Cause you know that baby I
+[ref]
+G
+I'm your biggest fan
+D Em
+I'll follow you until you love me
+C
+Papa-paparazzi
+G D
+Baby, there's no other superstar
+Em
+You know that I'll be
+C
+Your papa-paparazzi
+G D
+Promise I'll be kind
+Em C
+But I won't stop until that boy is mine
+G
+Baby, you'll be famous
+D Em
+Chase you down until you love me
+C
+Papa-paparazzi
+[zwr]
+@repeat verse
+I'll be your girl
+Backstage at your show
+Velvet ropes and guitars
+Yeah 'cause you're my rock star
+In between the sets
+Eyeliner and cigarettes
+@end
+[zwr]
+Hm
+Shadow is burnt
+Hm
+Yellow dance and we turn
+Hm
+My lashes are dry
+Hm
+Purple teardrops I cry,
+Hm G
+It don't have a price
+G Em
+Loving you is cherry pie
+'Cause you know that baby I
+[^ref]
+[zwr]
+Hm
+Real good
+Hm
+We dance in the studio
+Hm
+Snap snap to that shit on the radio
+Hm
+Don't stop for anyone
+G
+We're plastic but we still have fun!
+[^ref]

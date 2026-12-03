@@ -1,0 +1,48 @@
+---
+title: Kiedy byłem małym chłopcem
+artist: Tadeusz Nalepa
+key: Hm
+tags: [Polski rock]
+---
+[zwr]
+Hm
+Em Hm
+F#m Em
+Hm
+[zwr]
+@pattern verse
+Hm
+Kiedy byłem,
+Hm
+Kiedy byłem małym chłopcem, hej!
+Em
+Wziął mnie ojciec,
+Em Hm
+Wziął mnie ojciec i tak do mnie rzekł:
+F#m
+Najważniejsze, co się czuje,
+Em Hm
+Słuchaj zawsze głosu serca, hej!
+[zwr]
+@repeat verse
+Kiedy byłem,
+Kiedy byłem dużym chłopcem, hej!
+Wziął mnie ojciec,
+Wziął mnie ojciec i tak do mnie rzekł:
+Głosem serca się nie kieruj,
+Tylko forsa ważna w życiu jest!
+@end
+[zwr]
+Hm
+Em Hm
+F#m Em
+Hm
+[zwr]
+@repeat verse
+Wicher wieje,
+Wicher słabe drzewa łamie, hej!
+Wicher wieje,
+Wicher silne drzewa głaszcze, hej!
+Najważniejsze, to być silnym,
+Wicher silne drzewa głaszcze, hej!
+@end

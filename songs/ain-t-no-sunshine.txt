@@ -1,0 +1,59 @@
+---
+title: Ain’t no Sunshine
+artist: Bill Withers
+key: Am
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Am Em G Am
+Ain't no sunshine when she's gone.
+Am Em G Am
+It's not warm when she's away.
+[ref]
+@pattern chorus
+Am Em
+Ain't no sunshine when she's gone,
+Em D#5 Dm
+And she's always gone too long,
+Am Em G Am
+Anytime she goes away.
+[zwr]
+@repeat verse
+Wonder this time where she's gone.
+Wonder if she's gone to stay.
+@end
+[ref]
+@repeat chorus
+Ain't no sunshine when she's gone,
+And this house just ain't no home,
+Anytime she goes away
+@end
+[ref]
+Am
+And I know, I know, I know, I know,
+Am
+I know, I know, I know, I know, I know,
+Am
+I know, I know, I know, I know, I know,
+Am Em D#5 Dm
+I know, I know... Hey, I oughta leave young thing alone,
+Am Em G Am
+But ain't no sunshine when she's gone.
+[zwr]
+@repeat verse
+Ain't no sunshine when she's gone,
+Only darkness everyday.
+@end
+[ref]
+@repeat chorus
+Ain't no sunshine when she's gone,
+And this house just ain't no home,
+Anytime she goes away.
+@end
+Am Em G Am
+Anytime she goes away.
+Am Em G Am
+Anytime she goes away.
+Am Em G Am
+anytime she goes away.

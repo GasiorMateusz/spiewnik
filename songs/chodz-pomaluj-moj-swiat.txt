@@ -1,0 +1,55 @@
+---
+title: Chodź pomaluj mój świat
+artist: Dwa Plus Jeden
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am Dm
+Piszesz mi w liście, że kiedy pada
+G Am
+Moje nasturcje na deszczu mokną.
+C G
+Siadasz przy stole, wyjmujesz kredki
+Dm E Am
+I kolorowe otwierasz okno.
+[zwr]
+@repeat verse
+Trawy i drzewa są takie szare,
+Barwę popiołu przybrały nieba.
+W ciszy tak smutno szepcze zegarek
+O czasie, co mi go nie potrzeba.
+@end
+[ref]
+C Dm
+Więc chodź, pomaluj mój świat
+F C
+Na żółto i na niebiesko.
+C Dm
+Niech na niebie stanie tęcza
+F G
+Malowana twoją kredką.
+C Dm
+Więc chodź pomaluj mi życie,
+F C
+Niech świat mój się zarumieni,
+C Dm
+Niech mi zalśni w pełnym słońcu
+F G
+Kolorami całej Ziemi.
+[zwr]
+@repeat verse
+Za siódmą górą, za siódmą rzeką
+Moje sny zamieniasz na pejzaże
+Niebem się wlecze wyblakłe słońce
+Oświetla ludzkie, wyblakłe twarze.
+@end
+[zwr]
+@repeat verse
+Trawy i drzewa są takie szare,
+Barwę popiołu przybrały nieba.
+W ciszy tak smutno szepcze zegarek
+O czasie, co mi go nie potrzeba.
+@end
+[^ref]

@@ -9,7 +9,8 @@
     "lint": "tsc --noEmit",
     "preview": "vite preview",
     "test": "node --experimental-strip-types tests/run_all_tests.ts",
-    "import:wywrota": "node --experimental-strip-types scripts/import_wywrota.ts"
+    "import:wywrota": "node --experimental-strip-types scripts/import_wywrota.ts",
+    "import:sng": "node --experimental-strip-types scripts/import_sng.ts"
   },
   "dependencies": {
     "@tombatossals/chords-db": "^0.5.1",

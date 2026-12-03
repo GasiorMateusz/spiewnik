@@ -1,0 +1,43 @@
+---
+title: Jak obłok
+artist: Marek Grechuta
+key: E
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+E H
+Świat wokół ciebie się zmienia
+A E
+Zmieniają się pory roku
+E H
+Stopy twe więzi ziemia
+A E
+A oczy magia obłoków
+[ref]
+E H
+Jak obłok wiedza tajemna
+A E
+Jak obłok fantasmagoria
+E H
+Jak obłok cudze spojrzenia
+A E
+Jak obłok pewność ulotna
+E H A E
+Jak obłok 8x
+[zwr]
+@repeat verse
+Jesteś mieszkańcem Ziemi
+A uczysz się od obłoków
+Swojej niepewnej nadziei
+Ulotnej jak pory roku
+@end
+[^ref]
+[zwr]
+@repeat verse
+Świat wokół ciebie się zmienia
+Przez ciebie płynie niepokój
+Płyną chmury po niebie
+Pod białą flagą obłoków
+@end
+[^ref]

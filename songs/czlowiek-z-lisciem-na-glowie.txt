@@ -1,0 +1,42 @@
+---
+title: Człowiek z liściem na głowie
+artist: Elektryczne Gitary
+key: G
+tags: [Polski rock]
+---
+[zwr]
+G F C F C
+G F C F C E7
+[zwr]
+Am Em
+Wsiadł do autobusu człowiek z liściem na głowie
+G D
+Nikt go nie poratuje nikt mu nic nie powie
+F G C F C E
+Tylko się każdy gapi, tylko się każdy gapi i nic
+[zwr]
+@pattern verse
+Am Em
+Siedzi w autobusie człowiek z liściem na głowie
+G D
+O liściu w swych rzadkich włosach nieprędko się dowie
+F G C F C
+Tylko się w okno gapi, tylko się w okno gapi i nic
+[ref]
+Dm G C F C
+Uważaj to nie chmury, to Pałac Kultury
+G F C F C E
+Liście lecą z drzew, liście lecą z drzew
+[zwr]
+@repeat verse
+I tak siedzi w autobusie człowiek z liściem na głowie
+Nikt go nie poratuje, nikt mu nic nie powie
+Tylko się każdy gapi i nic, tylko się każdy gapi i nic
+@end
+[zwr]
+@repeat verse
+Wsiadł drugi, podobny, nad człowiekiem się zlitował
+Tamten się pogłaskał w główkę, liścia sobie schował
+Bo ja, mówi jestem z lasu, bo ja, mówi jestem z lasu i już
+@end
+[^ref]

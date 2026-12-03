@@ -1,0 +1,29 @@
+---
+title: Jeleń (on mknie)
+artist: ukradzione od Malucha, który ukradł od Styków
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am
+Na horyzoncie pojawił się jeleń i mknie
+Am G
+Dokąd on mknie
+G Am
+Tego nikt nie wie
+[zwr]
+@repeat verse
+Przez pola, lasy, po łąkach zielonych gna
+Zaraz zrobi
+Kilometry dwa
+@end
+[ref]
+Am
+Jeleń
+G
+Jeleń
+F
+Jeleń
+Am
+On mknie!

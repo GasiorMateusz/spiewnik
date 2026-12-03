@@ -1,0 +1,70 @@
+---
+title: Za ostatni grosz
+artist: Budka Suflera
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em
+Jaki jest wynik gry
+D
+Nie wiem, nie pytaj mnie,
+Am
+Jak na imię tej grze,
+Em
+Tego nie wiem już też.
+Em
+Wczoraj tak było tak,
+D
+Nie znaczyło zaś nie,
+Am
+Nie mieszało się nam
+Em
+Czarne z białym co dzień.
+[zwr]
+@repeat verse
+Wczoraj niewinni tak,
+Dzisiaj pionki w grze,
+Wczoraj błękitny wiatr,
+Dzisiaj duszny zły sen.
+Z drugiej strony mych snów
+Wszystko lepszy ma smak,
+Bo w powietrzu jest luz
+I muzyka wciąż gra.
+@end
+[ref]
+@pattern chorus
+Am
+Za ostatni grosz
+D Em
+Kupię dziś chociaż cień tamtych dni
+Am
+Za ostatni grosz
+D Em
+Wino z zielonych lat chcę znów pić.
+[zwr]
+Em D
+Kiedy zaczął się wić kręty, pochyły szlak,
+Am Em
+Gdzie był pierwszy nasz krok w rozpadlinę bez dna
+Em D
+Gdy srebrników garść przekonała nas, że
+Am Em
+Kiedy dają, to brać, każdy głupi to wie.
+[zwr]
+Em D
+Bilans zysków i strat prowadzimy od lat,
+Am Em
+Nie ma czego w nim kryć, nie ma czego się bać.
+Em D
+Skąd więc na lustra dnie, z progu każdego dnia
+Am Em
+Wita cię najpierw wstręt, potem brat jego strach.
+[ref]
+@repeat chorus
+Za ostatni grosz
+Kupię dziś chociaż cień tamtych dni
+Za ostatni grosz
+Wino z zielonych lat chcę znów pić
+@end

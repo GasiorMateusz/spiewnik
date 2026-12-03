@@ -1,0 +1,37 @@
+---
+title: Góry i ludzie
+artist: sł. J. Harasymowicz, muz. tradycyjna
+key: E
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+E F#m
+Góry i ludzie z nieba schodzą,
+A E
+Trochanowscy prowadzą basy
+E F#m
+Przez wieś wiodą jak niedźwiedzia
+A E
+Jak jastrząb skrzypeczki płaczą
+[zwr]
+@repeat verse
+To Sławko gra skrzypce trzyma
+Smykiem zahacza o szczyty dalsze
+A bas Piotra jak wicher wydyma
+Banie na cerkwi na cerkwi w Bielance
+@end
+[zwr]
+@repeat verse
+Góry i ludzie z nieba schodzą
+na drodze życzliwa życzliwa ciemność
+wreszcie po latach tych przy stole
+zsiadło się ze mną morze Łemków.
+@end
+[zwr]
+@repeat verse
+Jedna nad nami Łemkowyna
+i jeden Święty Jerzy czuwa
+Jezus na tronie wypoczywa
+czesany w koki jak Samuraj
+@end

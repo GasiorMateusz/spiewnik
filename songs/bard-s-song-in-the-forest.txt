@@ -1,0 +1,91 @@
+---
+title: "Bard's Song (In the Forest)"
+artist: Blind Guardian
+key: Am
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+Am G
+Now you all know
+Em7 Am
+The bards and their songs
+Am G
+When hours have gone by
+Em7 Am
+I'll close my eyes
+Am G
+In a world far away
+Em7 Am
+We may meet again
+Am G
+But now hear my song
+Em7 Am
+About the dawn of the night
+C G Am G
+Let's sing the bards' song
+[ref]
+Dm Am Dm Am
+Tomorrow will take us away
+Dm Am
+Far from home
+Dm F G Dm
+No one will ever know our names
+Am G Am
+But the bards' songs will remain
+Dm Am Dm Am
+Tomorrow will take it away
+Dm Am
+The fear of today
+Dm F
+It will be gone
+C G Em
+Due to our magic songs
+[zwr]
+Am G Em7 Am
+[zwr]
+@repeat verse
+There's only one song
+Left in my mind
+Tales of a brave man
+Who lived far from here
+Now the bard songs are over
+And it's time to leave
+No one should ask you for the name
+Of the one
+Who tells the story
+@end
+[ref]
+Dm Am Dm Am
+Tomorrow will take us away
+Dm Am
+Far from home
+Dm F G Dm
+No one will ever know our names
+Am G Am
+But the bards' songs will remain
+Dm Am Dm Am
+Tomorrow all will be known
+Dm Am
+And you're not alone
+Dm F
+So don't be afraid
+G Dm
+In the dark and cold
+Am G C G Am
+'Cause the bards' songs will remain
+C G Am
+They all will remain
+[zwr]
+C G Am
+In my thoughts and in my dreams
+C G Am
+They're always in my mind
+C G Am
+These songs of hobbits, dwarfs and men
+C
+And elves
+G Am
+Come close your eyes
+C G Em7
+You can see them too

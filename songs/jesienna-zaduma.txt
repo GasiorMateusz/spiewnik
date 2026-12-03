@@ -1,0 +1,37 @@
+---
+title: Jesienna zaduma
+artist: sł. Jerzy Harasymowicz, muz. Elżbieta Adamiak
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Em
+Nic nie mam
+F Em
+Zdmuchnęła mnie ta jesień całkiem
+Em
+Nawet nie wiem
+F Em
+Jak tam sprawy za lasem
+G F# Hm
+Rano wstaję poemat chwalę
+Em G D H7 Em
+Biorę się za słowo jak za chleb
+[ref]
+Em H7 G
+Rzeczywiście tak jak księżyc
+Am Em
+Ludzie znają mnie tylko z jednej
+D Am Em
+Jesiennej strony
+[zwr]
+@repeat verse
+Nic nie mam
+Tylko z daszkiem nieba zamyślony kaszkiet
+Nie zważam
+Na mody byle jakie
+Piszę wyłącznie piszę wyłącznie
+Uczuć starym drapakiem
+@end
+[^ref]

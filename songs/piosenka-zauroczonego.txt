@@ -1,0 +1,47 @@
+---
+title: Piosenka zauroczonego
+artist: sł. Józef Baran, muz. Krzysztof Myszkowski
+key: Am
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Am
+Ciągnie mnie do ciebie
+Am
+Jak mnicha do nieba
+Em
+Cygana do skrzypiec
+Em
+Głodnego do chleba
+[zwr]
+@repeat verse
+Jak pijaka do szklanki
+Do miodu niedźwiedzia
+Na oślep, na pal licho
+Ciągnie mnie do ciebie
+@end
+[ref]
+Am G
+Ciągnie mnie do ciebie
+Am G
+Ciągnie mnie do ciebie
+Am G
+Ciągnie mnie do ciebie
+F E C Am
+Ciągnie mnie do ciebie
+[zwr]
+@repeat verse
+Jak wędrowca do drogi
+Karciarza do kart
+Na złe i na dobre
+I na Bóg wie jak
+@end
+[zwr]
+@repeat verse
+I jak wszyscy diabli
+I wszyscy anieli
+Co się w twoich oczach
+Tak na mnie zawzięli
+@end
+[^ref]

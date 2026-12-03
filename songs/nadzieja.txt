@@ -1,0 +1,45 @@
+---
+title: Nadzieja
+artist: Hey
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am G F
+Spróbuj powiedzieć to
+Am G F
+Nim uwierzysz że nie warto mówić kocham
+Am G F
+Spróbuj uczynić gest
+Am G F
+Nim uwierzysz że nic nie warto robić
+[ref]
+Am G F
+Nic naprawdę, nic nie pomoże
+Am G F
+Jeśli Ty nie pomożesz dziś miłości
+[zwr]
+@repeat verse
+Musisz odnaleźć nadzieję
+I nieważne że nazwą ciebie głupcem
+Musisz pozwolić by
+Sny sprawiły byś pamiętał, że
+@end
+[ref]
+Nic naprawdę nic...
+[zwr]
+Am G F G
+Moja i Twoja nadzieja
+Am G F G
+Uczyni realnym krok w chmurach
+[zwr]
+Am G F G
+Moja i Twoja nadzieja
+Am G F G
+Pozwoli uczynić dziś cuda
+[ref]
+Am G F G
+Nic naprawdę nic nie pomoże
+Am G F G
+Jeśli Ty nie pomożesz dziś miłości

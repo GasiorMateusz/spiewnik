@@ -1,0 +1,55 @@
+---
+title: Koniec
+artist: Elektryczne Gitar
+key: G
+tags: [Polski rock]
+---
+[ref]
+@pattern chorus
+G D
+To już jest koniec
+Em C
+Nie ma już nic
+G D
+Jesteśmy wolni
+Em C
+Możemy iść
+[ref]
+@repeat chorus
+To już jest koniec
+Możemy iść
+Jesteśmy wolni
+Bo nie ma już nic
+@end
+[zwr]
+@pattern verse
+G D
+Robaczek w swej dziurce jak docent za biurkiem
+Em C
+I pszczółka na kwiatkach jak kontrol w tramwaju
+G D
+Tak dłubie i gmera, napisze, wymyśli
+Em C
+obejdzie wokoło, zabrudzi, wyczyści
+[zwr]
+@repeat verse
+I krzaczek przy drodze, i brat przy maszynie
+Jak noga w skarpecie sprzedawca w kantynie
+Kamyczek na polu i strażnik na straży
+Lodówka wciąż ziębi, kuchenka wciąż parzy
+@end
+[zwr]
+@repeat verse
+A po co, a po co tak dłubie i dłubie
+A za co, a za co tak myśli i skubie
+I tak się przykłada i mówi z ekranu
+I bredzi latami, wieczorem i rano.
+@end
+[^ref]
+[ref]
+@repeat chorus
+To już jest koniec
+Możemy iść
+Jesteśmy wolni
+Bo nie ma już nic
+@end

@@ -1,0 +1,53 @@
+---
+title: Bez słów
+artist: Wolna Grupa Bukowina
+key: G
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+@pattern verse
+G D
+Chodzą ulicami ludzie
+Em Hm
+Maj przechodzą lipiec grudzień
+C G D
+Zagubieni wśród ulic bram
+G D
+Przemarznięte grzeją dłonie
+Em Hm
+Dokądś pędzą za czymś gonią
+C G D
+I budują wciąż domki z kart
+[ref]
+C G
+A tam w mech odziany kamień
+C G
+Tam zaduma w wiatru graniu
+C G D
+Tam powietrze ma inny smak
+C G
+Porzuć kroków rytm na bruku
+C G
+Spróbuj - znajdziesz jeśli szukać
+C G D
+Zechcesz nowy świat własny świat
+[zwr]
+@repeat verse
+Płyną ludzie miastem szarzy
+Pozbawieni złudzeń marzeń
+Omijają wciąż główny nurt
+Kryją się w swych norach krecich
+I śnić nawet o karecie
+Co lśni złotem nie potrafią już
+@end
+[^ref]
+[zwr]
+@repeat verse
+Żyją ludzie asfalt depczą
+Nikt nie krzyknie każdy szepcze
+Drzwi zamknięte zaklepany krąg
+Tylko czasem kropla z oczu
+Po policzku w dół się stoczy
+I to dziwne drżenie rąk
+@end
+[^ref]

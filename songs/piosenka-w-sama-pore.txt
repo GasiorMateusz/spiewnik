@@ -1,0 +1,65 @@
+---
+title: Piosenka w samą porę
+artist: Szymon Zychowicz, Jan Kondrak
+key: Hm
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Hm D
+Pozwól odejść już
+A F#
+Że nie całkiem zechciej wierzyć
+Hm D
+Pozwól odejść już
+A F#
+Najlepszemu z Twych żołnierzy
+Hm D
+Miejsce w szyku znam
+A F#
+Żołnierz mieszka w czasie przeszłym
+Hm A Hm
+Gdy w swojej roli ma trwać
+[zwr]
+@repeat verse
+Tam we mnie obłoki
+Obłoki gęstnieją
+Tam dzban przepełniony
+Lekko się chyli
+Tam para danieli
+Przykrywa się knieją
+Noc wróży z nocnych motyli
+@end
+[ref]
+Hm D
+Na mnie już pora
+A Em F#
+Nim słowo za ciasne
+Hm D A Em G
+Nim gest za obszerny nim karta znaczona
+Hm D A Em F#
+Nim zimna koszula obejmie całunem
+Hm A Hm
+Tę chwilę co w nas jak ikona
+[zwr]
+@repeat verse
+Tam we mnie granica
+Granica za cicha
+Tam grobla mizerna
+Nadmiaru nie zbiera
+Tam strażnik zakłada
+Łach przemytnika
+Noc wróży z ręki dżokera
+@end
+[^ref]
+[zwr]
+@repeat verse
+Pozwól odejść już
+Że nie całkiem możesz wierzyć
+Pozwól odejść już
+Najlepszemu z twych żołnierzy
+Miejsce w szyku znam
+Moje miejsce w czasie przeszłym
+Gdy w swojej roli mam trwać
+@end
+[^ref]

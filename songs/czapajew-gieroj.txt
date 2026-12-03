@@ -1,0 +1,71 @@
+---
+title: Czapajew Gieroj
+artist: Nieznany wykonawca
+key: Am
+tags: [Piosenki zagraniczne]
+---
+[ref]
+Am
+Ura ura ura
+Dm
+Czapajew gieroj
+E
+Za stalinu za rodinu
+E E7
+Na boj na boj na boj
+Am
+Za mir, za mir, za mir
+Dm
+My pajdiom na wraga
+E
+Za matuszku Rasiju
+Am
+Za bialego cara
+[ref]
+E Am
+I job twoju mat'
+Dm
+My kulturnyj narod
+E
+My giermancow nie boimsia
+E E7
+I wsiegda idiom wpieriod!
+Am Dm
+Rassija, Rassija, Rassija maja
+E Am
+Taka malieńka Polsza pobiediła tiebia.
+[zwr]
+@pattern verse
+Am
+Kagda ja byl mal`cziszkoj,
+Dm Am
+Nosil ja briuki-kliosz
+Dm Am
+Salamiennuju szliapu /
+E Am A7 Ea
+W karmanie finskij nozh / x2
+[^ref]
+[zwr]
+@repeat verse
+Da mat` byla artistkoj
+Otiec byl kapitan,
+Siestrica gimnazistkoj /
+A ja byl huligan / x2
+@end
+[^ref]
+[zwr]
+@repeat verse
+Ja mat` swoju zariezal,
+Otca ja zastrielil,
+Siestricu gimnazistku /
+W ubornoj utopil / x2
+@end
+[^ref]
+[zwr]
+@repeat verse
+Da mat` liezhit w bol`nice,
+Otiec w syroj ziemlie
+Siestrica gimnazistka, /
+Kaczajetsa w gownie / x2
+@end
+[^ref]

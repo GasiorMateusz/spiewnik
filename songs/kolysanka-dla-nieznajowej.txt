@@ -1,0 +1,41 @@
+---
+title: Kołysanka dla nieznajowej
+artist: Apolinary Polek, Niezwykle Smutna Ryba
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G D Em C D
+Zima powoli sunie w ciszy przez dolinę,
+G D C
+Kopczyki śniegu zamiast kwiatów na gałęziach.
+G D Em C D
+Uciekłem tam, gdzie można uciec najskuteczniej,
+Em D C
+Do tych kapliczek połemkowskich czas nie sięga.
+[ref]
+Em D C G
+Śpij, śpij, nadszedł czas,
+Em D C G
+W śniegu strumień, w słońcu las.
+Em D C G
+Śpij, śpij, nadszedł czas,
+Em D C G
+W śniegu strumień, w słońcu las.
+[zwr]
+@repeat verse
+Ktoś tu zbudował kiedyś piec z nierównych cegieł,
+Gliniane serce żar rozpala, że aż huczy.
+Zostało jeszcze kilka półek i obrazek,
+I coś, co każe "Encore jeszcze raz"zanucić.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Beskid nakryje tutaj mnie pokorną ciszą,
+Zima zasypie cicho ślady, zetnie chłodem.
+I to nie ja powrócę jutro przez Rozstajne,
+Siebie zostawię w białej pustce w Nieznajowej.
+@end
+[^ref]

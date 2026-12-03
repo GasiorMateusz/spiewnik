@@ -1,0 +1,46 @@
+---
+title: Jest już za późno
+artist: sł. Edward Stachura, muz. Krzysztof Myszkowski
+key: G
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+G Am G
+Jeszcze zdążymy w dżungli ludzkości siebie odnaleźć,
+C G Am D7
+Tęskność zawrotna przybliża nas.
+G Am G
+Zbiegną się wreszcie tory sieroce naszych dwu planet,
+C G Am D7
+Cudnie spokrewnią się ciała nam.
+[ref]
+Hm
+Jest już za późno!
+C
+Nie jest za późno!
+Hm
+Jest już za późno!
+C
+Nie jest za późno!
+Hm
+Jest już za późno!
+C Am D
+Nie jest za późno!
+[zwr]
+@repeat verse
+Jeszcze zdążymy tanio wynająć małą mansardę
+Z oknem na rzekę lub też na park,
+Z łożem szerokim, piecem wysokim, ściennym zegarem;
+Schodzić będziemy codziennie w świat.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Jeszcze zdążymy naszą miłością siebie zachwycić,
+Siebie zachwycić i wszystko w krąg.
+Wojna to będzie straszna, bo czas nas będzie chciał zniszczyć,
+Lecz nam się uda zachwycić go.
+@end
+[ref]
+Już jest za późno...

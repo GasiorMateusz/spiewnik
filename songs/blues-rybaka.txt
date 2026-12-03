@@ -1,0 +1,58 @@
+---
+title: Blues rybaka
+artist: Słodki Całus od Buby
+key: E
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+E
+Chciałbym być rybakiem
+D
+Zgubionym pośród mórz
+F#m
+Gdzie od lądu daleko
+A
+I od gorzkich wspomnień stu
+[zwr]
+@repeat verse
+Rozstanie miłości
+Odrzucić słodką sieć
+Bez ścian dławiących wokół
+W sufit gwiazd zapatrzeć się.
+@end
+[ref]
+E
+Ze światłem w mej duszy
+D F#m A
+I z Tobą w ramionach!
+[zwr]
+@repeat verse
+Chciałbym rozpalonym
+Parowozem pędzić w dal
+Sunąć poprzez kraj deszczowy
+Jak armatni pomknąć strzał
+@end
+[zwr]
+@repeat verse
+Z hukiem ognia w palenisku
+Pary czuć w maszynie moc
+Licząc znikające miasta
+W tę niesamowitą noc
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wiem, że wkrótce się uwolnię
+Z więzów, co krępują mnie
+I okowy wreszcie spadną-
+Przyjdzie ten wspaniały dzień
+@end
+[zwr]
+@repeat verse
+I w tej wyczekanej chwili
+Za rękę wezmę Cię
+I pojadę tym pociągiem
+I rybakiem stanę się
+@end
+[^ref]

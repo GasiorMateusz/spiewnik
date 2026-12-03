@@ -1,0 +1,73 @@
+---
+title: Few Days
+artist: Nieznany wykonawca
+key: F
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+F C F
+O Panie, czemu w ziemi tkwię,
+F B
+Hej raz, hej raz,
+F C F
+I macham szuflą cały dzień?
+Dm A7 Dm
+Hej, na morze czas.
+[ref]
+Dm A7 Dm
+Mogę kopać tu dalej,
+F B
+Few days, few days,
+F A7 Dm
+Mogę kopać przez dni parę,
+Dm A7 Dm
+Ale wracać chcę.
+[zwr]
+@repeat verse
+Tam każdy takie bajdy plótł
+Nie raz nie raz
+Przekroczysz Jukon złota w bród
+Hej na morze czas
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wykopię jeszcze parę dziur
+Hej raz hej raz
+Wtoczę płonnej skały wór
+Hej na morze czas
+@end
+[^ref]
+[zwr]
+@repeat verse
+Za żonę tu łopatę mam
+Już dość już dość
+A zysk że jej używam sam
+Hej na morze czas
+@end
+[^ref]
+[zwr]
+@repeat verse
+O Panie nie jest to Twój raj
+O nie o nie
+Nadzieję innym głupcom daj
+Ja na morze chcę
+@end
+[^ref]
+[zwr]
+@repeat verse
+Chociaż już mi wystarczy
+Few days few days
+Dam Ci jeszcze jedną szansę
+Potem wrócić chcę
+@end
+[^ref]
+[zwr]
+@repeat verse
+Mogę kochać się dalej
+Few days few days
+Mogę kochać przez dni parę
+Ale wracać chcę
+@end
+[^ref]

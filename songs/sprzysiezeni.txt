@@ -1,0 +1,63 @@
+---
+title: Sprzysiężeni
+artist: Wolna Grupa Bukowina
+key: Hm4/7
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+Hm4/7 Hm7 Hm2/7 Hm7
+[zwr]
+@pattern verse
+Hm A E
+Sprzysiężeni budząc się świtem
+G D F#
+Przykrywają palcami oczy
+Hm A E
+By zatrzymać chociaż przez chwilę
+D F# A
+Nić wysnutą z osnowy nocy
+D E
+Nić, co nieba barwą się mieniąc
+D E
+Diretissimę w ścianie kreśli
+C#m H
+Potem dnia zakładają brzemię
+D F#7 Hm
+I ruszają w drogę ku szczęściu
+[ref]
+Hm D A F#
+Mija dzień, koło się toczy
+Hm E G
+Marzeniami kładą się cienie
+Hm A F#
+I odradza się każdej nocy
+Hm D E G
+I odradza się każdej nocy
+D F# Hm
+Sprzysiężenie górskiego kamienia
+[zwr]
+@repeat verse
+Sprzysiężeni - przyjazne dłonie
+Plotą w węzeł nad ogniem watry
+I wpatrzeni w gasnący płomień
+Nucą pieśni pachnące wiatrem
+Nie rozplotą ni burze, ni waśnie
+Tego, co złączone przez ognień
+Słońce wokół - wciąż jaśniej i jaśniej
+Zakwitł kamień dziś górskim głogiem
+@end
+[^ref]
+[zwr]
+Hm D A Hm
+A gdy wiatrem sprzysiężonym w oczy zawieje
+Hm D A Hm
+Bliski uśmiech w cień nocy odejdzie
+Em Hm
+Bukowina opuszcza ramiona
+Em Hm F#
+Bukowina łeb pochyla siwy
+Hm D A
+Czas odpływa, z czasem smutek kona
+Hm F# Hm
+Lecz wspomnienia pozostają żywe
+[^ref]

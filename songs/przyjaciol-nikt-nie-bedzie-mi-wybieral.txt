@@ -1,0 +1,48 @@
+---
+title: Przyjaciół nikt nie będzie mi wybierał
+artist: Andrzej Garczarek
+key: G
+tags: [Piosenki różne]
+---
+[ref]
+G D
+Przyjaciół nikt nie będzie mi wybierał
+Em D
+Wrogów poszukam sobie sam.
+C Em Am
+Dlaczego kurwa mać bez przerwy
+G C2 G D
+Poucza ktoś w co wierzyć mam
+[zwr]
+@pattern verse
+Em D
+Niech się gazeta Neues Deutschland
+Em D
+Wstrzyma z wstępniakiem o pomocy
+C Em Am
+Bo tu są ludzie, którzy jeszcze
+G C2 G D
+Budzą się z krzykiem w środku nocy
+[zwr]
+@repeat verse
+Zaiste wierny to przyjaciel
+Wszak znów pucuje śniedź pomników
+Na wieczną chwałę i pamiątkę
+Pruskich kaprali, Fryderyków
+@end
+[^ref]
+[zwr]
+@repeat verse
+Jakim Wy prawem o wolności
+Głosicie bracia w Rudym Pravie
+Wszak to od waszej nie ostatni
+Zwariował pisarz Ota Pavel
+@end
+[zwr]
+@repeat verse
+Przebacz mi smutna Bratysławo
+Hradcu Kralowy, zlata Praho
+Za śmierć jaskółki tamtej wiosny
+I polskie tanki nad Wełtawą
+@end
+[^ref]

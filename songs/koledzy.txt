@@ -1,0 +1,58 @@
+---
+title: Koledzy
+artist: Maciek Maleńczuk
+key: Hm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Hm Em Hm Em
+Spotkałem się z kolegą, bo kolega jest od tego
+Hm Em Hm F#
+I wypada czasem spotkać się z nim
+Hm Em Hm Em
+Siedzieliśmy do rana a jego ukochana
+Hm Em Hm F#
+Donosiła ciągle nowy zestaw win
+[zwr]
+Em Am Em Am
+Przegadaliśmy nockę obrobiliśmy trochę
+Em Am G F#
+Innym tyły tak by spłacić dług
+Hm Em Hm Em
+I nie było mi przykro i było mi miło
+Hm Em Hm F#
+I dłużej tak bym siedzieć mógł
+[ref]
+@pattern chorus
+Hm Em Hm Em
+I więcej kręcę teraz głową
+Hm Em Hm F#
+Mniej więcej o połowę
+Hm Em Hm Em
+I mniej się tłucze w mojej duszy
+G F# Hm Em Hm Em
+I dusza mniej się dusi
+[zwr]
+@repeat verse
+Spotkałem się z kolegą, bo kolega jest od tego
+I wypada czasem spotkać się z nim
+Siedzieliśmy do rana a moja ukochana
+Donosiła ciągle nowy zestaw win
+@end
+[zwr]
+Em Am Em Am
+Kiedyś wina brakowało i ciągle było mało
+Em Am G F#
+A i chętny do sądzenia każdy był
+Hm Em Hm Em
+Było nie było lecz się wykruszyło
+Hm Em Hm F#
+Pewnie też gdzieś obrabiają nam tył
+[ref]
+@repeat chorus
+I więcej kręcę teraz głową
+Mniej więcej o połowę
+I mniej się tłucze w mojej duszy
+I dusza dusi się mniej
+@end

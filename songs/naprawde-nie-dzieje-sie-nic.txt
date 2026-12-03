@@ -1,0 +1,50 @@
+---
+title: Naprawdę nie dzieje się nic
+artist: Grzegorz Turnau
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em
+Czy zdanie okrągłe wypowiesz,
+Gm Dm
+Czy księgę mądrą napiszesz,
+Am Gm
+Będziesz zawsze mieć w głowie
+Dm
+Tę samą pustkę i ciszę.
+[zwr]
+@repeat verse
+Słowo to zimny powiew
+Nagłego wiatru w przestworze;
+Może orzeźwi cię, ale
+Donikąd dojść nie pomoże.
+@end
+[ref]
+Am G C G C F C F
+Zwieść cię może ciągnący ulicami tłum,
+Am G C F E E7
+Wódka w parku wypita albo zachód słońca,
+Dm Am Em Gm
+Lecz pamiętaj: naprawdę nie dzieje się nic
+Dm Em Am
+I nie stanie się nic - aż do końca.
+Dm Am Em Gm
+Dm Em Am Dm
+Am Dm Am Dm Em
+[zwr]
+@repeat verse
+Czy zdanie okrągłe wypowiesz,
+Czy księgę mądrą napiszesz,
+Będziesz zawsze mieć w głowie
+Tę samą pustkę i ciszę.
+@end
+[zwr]
+@repeat verse
+Zaufaj tylko warg splotom,
+Bełkotom niezrozumiałym,
+Gestom w próżni zawisłym,
+Niedoskonałym.
+@end
+[^ref]

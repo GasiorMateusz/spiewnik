@@ -1,0 +1,80 @@
+---
+title: My Life
+artist: Imagine Dragons
+key: D
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+@pattern verse
+D A
+Can I wish on a star for another life?
+Hm F#m
+'Cause it feels like I'm all on my own tonight
+G D A
+And I find myself in pieces
+D A
+There are pills on the table and a thought in my head
+Hm F#m
+And I walk through the halls where I used to be led
+G D A
+My heart is filled with reasons
+[zwr]
+D F#m
+I'm tryin' to be somebody else
+Gm D
+I'm findin' it hard to love myself
+D F#m
+I've wanted to be somebody new
+Gm D
+But that is impossible to do
+[ref]
+D A
+I'm runnin' out of my mind
+Hm G
+Is this really my life?
+D A
+I'm runnin' out of time
+Hm G
+Is this really my life? My life
+[zwr]
+@repeat verse
+I could run from it all but I'd only get lost
+Oh, I've walked on the bridge that I shouldn't have crossed
+And I find myself, a user
+Oh, I wake every day with addictions to feed
+They all call me a friend but I'll never be freed
+From the face of a faithless future
+@end
+[zwr]
+D F#m
+I'm tryin' to be somebody else
+Gm D
+I'm findin' it hard to love myself
+D F#m
+I've wanted to be somebody new
+Gm D
+But that is impossible to do
+[^ref]
+[zwr]
+D A Hm
+These years pass by and we're growin' older
+G
+And I think of you, all we've made it through
+D A
+Some have passed away, some have moved on
+Hm G
+But I'm still here today (I'm here today)
+D A Hm G
+D F#m Gm D
+[zwr]
+D A Hm
+These years pass by and I'm growin' older
+G
+And I think of you, and all we've made it through
+D A
+Some have passed away, there's no words to say
+Hm G D A Hm
+No second tries, is this my life?
+G
+And I think of you
+[^ref]

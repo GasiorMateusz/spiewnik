@@ -1,0 +1,77 @@
+---
+title: Nie ma ciebie
+artist: muz. trad. (Ederlezi), aranż. Goran Bregović, tekst Kayah
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am G C
+Zima na ramiona moje spadła
+Dm Am
+Niewinnością białym śniegiem
+Dm Am
+Pierwsza gwiazda już na niebie
+F G Am
+Nie ma nie ma ciebie
+[zwr]
+@repeat verse
+Ogień tańczyć zaczął już w kominie
+A choinka się zieleni
+Serca ludziom opromieni
+Moje w kamień zmieni
+@end
+[zwr]
+@repeat verse
+Śnieg zasypał dzisiaj wszystkie drogi
+Niewinnością białym płaszczem
+Twoich śladów nie wypatrzę
+Nie mam cię na zawsze
+@end
+[ref]
+@pattern chorus
+C Dm C Dm
+Hej moje góry i doliny
+Am Dm
+Widziałyście może dziś
+Am Dm
+Dokąd odszedł mój jedyny
+F
+Hej Bóg się rodzi
+Dm Am
+Moc truchleje
+Em7 Am
+Nie ma nie ma ciebie
+[^ref]
+[zwr]
+@repeat verse
+Zima na ramiona moje spadła
+Niewinnością białym śniegiem
+Pierwsza gwiazda już na niebie
+Nie ma nie ma ciebie
+@end
+[zwr]
+@repeat verse
+Śnieg zasypał dzisiaj wszystkie drogi
+Niewinnością białym płaszczem
+Twoich śladów nie wypatrzę
+Nie mam cię na zawsze
+@end
+[^ref]
+[ref]
+@repeat chorus
+Hej moje góry i doliny
+Widziałyście może dziś
+Dokąd odszedł mój jedyny
+Hej Bóg się rodzi
+Moc truchleje
+Nie ma nie ma ciebie
+@end
+Dm Am
+Moc truchleje
+Em7 Am
+Nie ma nie ma ciebie
+Dm Am
+Moc truchleje
+Em7 Am
+Nie ma nie ma ciebie

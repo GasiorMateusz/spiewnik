@@ -1,0 +1,59 @@
+---
+title: Ballada majowa
+artist: sł. Józef Baran, muz. Krzysztof Myszkowski
+key: D
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+D A
+Brnąłem do ciebie maju
+A7 Hm
+Przez mrozy i biele
+G F#m
+Przez śnieżyce i zaspy
+G A
+I lute zawieje
+[zwr]
+D A
+Przez bezbarwne szpitalne
+A7 Hm
+Korytarze stycznia
+G F#m
+W tych korytarzach słońce
+G A D
+Gasło ustawicznie
+[ref]
+D A
+A teraz maj dokoła maj
+A7 Hm
+Wyświęca ogrody
+G D
+I cały ja i cały ja
+G A
+Zanurzony w Jordanie pogody
+D A
+A teraz maj i maj i maj
+A7 Hm
+Dokoła się święci
+G D
+Od wonnych bzów szalonych bzów
+G A D
+Wprost w głowie się kręci
+[zwr]
+@repeat verse
+I płyną przeze mnie dmuchawce
+Jak dzieciństwa echa
+I wielka jest majowa noc
+Kiedy niebo się do ziemi uśmiecha
+@end
+[zwr]
+D A
+Śpi w twoim wnętrzu chłopiec
+A7 Hm
+W chłopcu pierwszy zachwyt poznaję
+G F#m
+Z twoich ziaren wyrosną sady
+G A D
+Strudzonemu pielgrzymką ulżyj dodaj wiary
+[^ref]

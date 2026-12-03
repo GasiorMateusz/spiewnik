@@ -1,0 +1,51 @@
+---
+title: Niebieski cyrkiel
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: Am
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Am
+Na chwilę mi dałeś
+C F
+Miejsce na Twej Ziemi
+G
+Cienkie linie dróg
+Am
+Cyrklem wyznaczyłeś
+[zwr]
+Am
+I wodzisz mnie wciąż
+C
+Po ścieżkach krętych
+F
+Gdzie nawet trawy
+G Am
+Szepczą Twoje imię
+[ref]
+F C
+Wciąż uczę się żyć
+G
+Na własnej skórze
+F G
+I płacę jak umiem
+Am
+Ten dziwny rachunek
+[zwr]
+@repeat verse
+Czasem hymn śpiewam
+Na Twoją chwałę
+Czasem coś w złości
+Syczę przez zęby
+@end
+[zwr]
+Am
+Bo tyle skrajnych
+C
+Dawno już przekroczonych
+F
+I tyle decyzji
+G Am
+Tak do końca błędnych
+[^ref]

@@ -1,0 +1,60 @@
+---
+title: Scarborough Fair
+artist: Simon and Garfunkel
+key: Am
+tags: [Piosenki zagraniczne]
+---
+[zwr]
+Am D2 Cmaj7
+Am6 Am2 Am2 Am6
+[zwr]
+@pattern verse
+Am G Am
+Are you going to Scarborough Fair?
+C Am C D Am
+Parsley, sage, rosemary, and thyme
+Am C G Am G
+Remember me to one who lives there
+Am G Am
+She once was a true love of mine
+[zwr]
+@repeat verse
+Tell her to make me a cambric shirt
+Parsley, sage, rosemary, and thyme
+Without no seams nor needlework
+Then she'll be a true love of mine
+@end
+[ref]
+(On the side of a hill, in the deep forest green
+Tracing of sparrow on snow-crested ground
+Blankets and bedclothes, the child of the mountain
+Sleeps unaware of the clarion call)
+[zwr]
+@repeat verse
+Tell her to find me an acre of land
+Parsley, sage, rosemary, and thyme
+Between the saltwater and the sea strands
+Then she'll be a true love of mine
+@end
+[ref]
+(On the side of a hill, a sprinkling of leaves
+Washes the grave with silvery tears
+A soldier cleans and polishes a gun)
+[zwr]
+@repeat verse
+Tell her to reap it with a sickle of leather
+Parsley, sage, rosemary, and thyme
+And gather it all in a bunch of heather
+Then she'll be a true love of mine
+@end
+[ref]
+(War bellows, blazing in scarlet battalions
+Generals order their soldiers to kill
+And to fight for a cause they've long ago forgotten)
+[zwr]
+@repeat verse
+Are you going to Scarborough Fair?
+Parsley, sage, rosemary, and thyme
+Remember me to one who lives there
+She once was a true love of mine
+@end

@@ -1,0 +1,54 @@
+---
+title: Z nim będziesz szczęśliwsza
+artist: sł. Edward Stachura, muz. Krzysztof Myszkowski
+key: Em
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Em H7
+Zrozum to, co powiem,
+G D
+Spróbuj to zrozumieć dobrze,
+C G
+Jak życzenia najlepsze, te urodzinowe
+Am H7
+Albo noworoczne, jeszcze lepsze może
+C G
+O północy, gdy składane
+H7
+Drżącym głosem, niekłamane
+[ref]
+C G
+Z nim będziesz szczęśliwsza,
+Am H7
+dużo szczęśliwsza będziesz z nim
+C G
+Ja, cóż - włóczęga, niespokojny duch,
+Am D7
+Ze mną można tylko pójść na wrzosowisko
+Em
+I zapomnieć wszystko.
+C G Am
+Jaka epoka, jaki wiek,
+G Am C G
+Jaki rok, jaki miesiąc, jaki dzień
+Am C
+I jaka godzina kończy się,
+Em
+A jaka zaczyna
+[zwr]
+@repeat verse
+Nie myśl, że nie kocham,
+Lub że tylko trochę,
+Jak cię kocham, nie powiem, no bo nie wypowiem -
+Tak ogromnie bardzo, jeszcze więcej może
+I dlatego właśnie żegnaj,
+Zrozum dobrze, żegnaj
+@end
+[^ref]
+[zwr]
+Am
+Ze mną można tylko
+C Em
+W dali znikać cicho.

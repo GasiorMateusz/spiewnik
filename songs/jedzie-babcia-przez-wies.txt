@@ -1,0 +1,41 @@
+---
+title: Jedzie babcia przez wieś
+artist: Agata Bocheńska
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em C H
+Był spokojny dzień, wszyscy we wsi jeszcze spali
+Em C H
+a tu nagle grzmot i zapach spalin
+Em C H
+W tą spokojną wieś wpada szara błyskawica
+Em C H
+i to nie rajdowiec urządza wyścig na ulicach!
+[ref]
+Em C H
+Jedzie babcia przez wieś, 80 lat na karku
+Em C H
+jedzie babcia przez wieś, 80 na liczniku
+Em C H
+Jedzie babcia przez wieś, 80 lat na karku
+Em C H
+Jedzie babcia przez wieś w swoim starym tico.
+[zwr]
+@repeat verse
+Pomarszczona, stara dłoń mocno trzyma kierownicę.
+Silnik głośno gra, bo uszy trochę nie dosłyszą
+Chore stawy i żołądek, na żylaki nic już nie pomoże
+a zaćmiony wzrok wciąż omiata wiejską drogę.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Wysłużony wóz, dwadzieścia pięć już liczy wiosen,
+mało widział miast, choć dużo takich widział wiosek.
+Wie, że zaraz się rozleci, trzęsie się jak galareta,
+ale ciągle gna, razem z babcią, jak rakieta.
+@end
+[^ref]

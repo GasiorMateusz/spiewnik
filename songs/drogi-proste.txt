@@ -1,0 +1,85 @@
+---
+title: Drogi proste
+artist: Kwiat Jabłoni
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am G F C
+Nikt mnie nie uprzedzał, nie ostrzegał jak będzie
+Am G F
+I nikt nie podał przyczyny
+Am G F Dm
+Nikt nie powiedział słowa lecz w ten dzień
+Am G F
+Wystawiono mnie pod drzwi
+[zwr]
+Am G Dm F
+Tobie niczego nie doradzę
+Am G F
+Nie znajdę podpowiedzi
+Am G Dm F
+Mogę na drogę poklepać cię w ramię
+Am G F
+Popatrz do góry i lecisz
+[ref]
+Am G C F
+Tylko raz powiedz tak,
+Am G F
+A zacznie się początek
+Am G C F
+Sam sobie dajesz znak,
+Am G Dm F
+Wybierasz drogi proste
+[zwr]
+@repeat verse
+Zdawało mi się, że miało być łatwiej
+Prościej i szybciej, zabawniej i ładniej
+Miałam wiedzieć, którą wybrać stronę
+Mówili skoczysz i nie utoniesz
+@end
+[zwr]
+Am G Dm F
+Będziesz wiedział gdzie góra, gdzie dół
+Am G F
+Poczujesz jak równo dzielić na pół
+Am G Dm F
+Od razu zrozumiesz, że lepszy
+Am G F
+To niekoniecznie i nie zawsze ten silniejszy
+[zwr]
+Am G C F
+I że uciekać przed czymś
+Am G F
+Oznaczać dać złapać się pierwszym
+Am G C F
+A wszystko co wiem to dzisiaj
+Am G Dm F
+Że na początku i na końcu jest cisza
+[ref]
+@pattern chorus
+Am G F C
+Tylko raz powiedz tak,
+Am G F
+A zacznie się początek
+Am G F Dm
+Sam sobie dajesz znak,
+Am G F
+Wybierasz drogi proste
+[zwr]
+Dm C F G
+Czasami nie mam tyle siły w sobie
+F Dm C G
+By można jej było dodać tobie
+Dm C F G
+I bywa, że mam miłości za mało, by
+F Dm C G
+Jeszcze kogoś kochać się udało	/ x2
+[ref]
+@repeat chorus
+Tylko raz powiedz tak,
+A zacznie się początek
+Sam sobie dajesz znak,
+Wybierasz drogi proste
+@end

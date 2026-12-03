@@ -1,0 +1,41 @@
+---
+title: Zwiewność
+artist: sł. Bolesław Leśmian, muz. Zbigniew Stefański
+key: Em
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+Em
+Brzęk muchy w pustym dzbanie co stoi na półce
+D
+Smuga w oczach po znikłej za oknem jaskółce
+C
+Cień ręki na murawie a wszystko niczyje
+H7
+Ledwo się zazieleni już ufa że żyje
+[ref]
+Em
+A jak dumnie się modrzy u ciszy podnóża
+D
+Jak buńczucznie do boju z mgłą się napurpurza
+C
+A jest go tak niewiele że mniej niż niebiesko
+H7
+Nic prócz tła biały obłok z liliową przekreską
+[zwr]
+@repeat verse
+Dal świata w ślepiach wróbla spotkanie trwa z ciałem
+Szmery w studni ja w lesie byłeś mgłą - bywałem
+Usta twoje w alei świt pod groblą w młynie
+Słońce w bramie na oścież zgon pszczół w koniczynie
+@end
+[^ref]
+[zwr]
+@repeat verse
+Chód po ziemi człowieka co na widnokresie
+Malejąc mało zwiewną gęstwę ciała niesie
+I w tej gęstwie się modli i gmatwa co chwila
+I wyziera z gęstwy w świat i na motyla
+@end
+[^ref]

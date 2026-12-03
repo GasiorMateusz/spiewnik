@@ -1,0 +1,57 @@
+---
+title: Winda VII
+artist: Robert Kasprzycki
+key: D
+tags: [Robert Kasprzycki]
+---
+[zwr]
+@pattern verse
+D A Hm G
+Idę przez opuszczony park tak gorzko pachnie świt
+D A Hm G
+Powiedz jak długo możesz trwać melodio która brzmisz
+D A Hm G
+O czym mam śpiewać kiedy nikt nie słyszy sensu słów
+D A Hm G
+Dokąd mam iść gdy sensu brak
+[ref]
+@pattern chorus
+F#m G D A
+Żegnam cię miasto twoje łzy na bruku lekko lśnią
+Hm G D A
+Nie mogłem odejść kiedy ty trzymałaś moją dłoń
+Hm G D A
+Zielone liście które czas zamienił w szary deszcz
+Hm G D A
+Krótkiego filmu pierwszy kadr tak nieskończony jest
+[zwr]
+@repeat verse
+Idę przez ciemność i już nikt nie rozpozna mnie
+Biegną po śniegu krótkie dni i noce ciągną się
+Pod moją skórą płynie czas jak rzeki ciemny nurt
+Melodia cicho wsiąka w brzask
+@end
+[ref]
+@repeat chorus
+Czemu tak cicho wołasz mnie stoję w świetle gwiazd
+I czemu oddech tak się rwie wolniej płynie czas
+Czarnym pociągiem w czarny las z chorągiewką snów
+Znowu pojadę jeszcze raz by znaleźć ciebie znów
+@end
+[ref]
+G D A Hm
+Miasto które mnie ocali piekło przyjdzie pod mój dom
+G D A Hm
+Las wygląda jeszcze czarniej czarne ognie znów się śnią
+G D A Hm
+Kiedy będę musiał odejść kiedy przyjdzie na mnie czas
+D G D A
+W dół pojadę windą w dół pojadę windą
+[zwr]
+@repeat verse
+Oni wiedzieli że to mnie zabrała cały świat
+Zimną pobudką gdzieś na dnie bo pierwszy śnieg już spadł
+Sekretna miłość której brak bo słów zabrakło nam
+Tak dawno tak daleko stąd.
+@end
+[^ref]

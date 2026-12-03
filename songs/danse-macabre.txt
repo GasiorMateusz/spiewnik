@@ -1,0 +1,45 @@
+---
+title: Danse Macabre
+artist: Na Poddaszu
+key: D
+tags: [Yapa 2024]
+---
+[zwr]
+@pattern verse
+D D5
+Świat się kończy proszę państwa,
+A2
+Polska jest od gór do Gdańska jeszcze
+E E\G
+Covid niby był i minął
+A
+ale ktoś kto z Chin przypłynął ma dreszcze
+D D5
+Jeden z drugim się powiesił,
+A2
+źle do tego wziął się trzeci, więc żyje
+E E\G
+A ja wciąż jestem samotna,
+A
+jem słodyczę, głaszczę kota i tyję
+[ref]
+D D5
+Tańczmy danse macabre,
+A2
+Niech czuję że żyję,
+E E\G
+Każda rączka w inną stronę, wszystkie pary pogubione,
+A
+Tańczmy danse macabre
+[zwr]
+@repeat verse
+Ona obejmuje czule,
+Chłop pod rękę tańczy z królem danse macabre,
+Nie zabawa to dla tchórzy
+Bo czyś mały jest czy duży, danse macabre
+Ona tańczy ze wszystkimi
+Ona tu jest gospodynią, danse macabre
+Ona tańczy ze wszystkimi
+Ten szczęśliwy kto ją minął, danse macabre
+@end
+[^ref]

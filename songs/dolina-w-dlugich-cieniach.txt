@@ -1,0 +1,48 @@
+---
+title: Dolina w długich cieniach
+artist: sł. Edward Stachura, muz. Jan Kondrak
+key: A
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+A E F#m
+Słońce na mojej stało wysokości
+A E F#m
+Na widnokręgu tam po drugiej stronie
+D E A D
+I można było jego blask łagodny
+A D A D
+Nareszcie znosić bez mrużenia powiek
+[ref]
+@pattern chorus
+E D A
+Dolina zaś leżała w długich cieniach
+E D A
+Między górami sinoniebieskimi
+D A D A
+Cicho i spokojnie tu było
+D E A
+Tu było dawno po wojnie.
+[zwr]
+@repeat verse
+Głowa mi ciążyła ku dołowi,
+Byłem zmęczony długą znojną drogą,
+Wszystkiego miałem dosyć już i w myślach
+Widziałem wreszcie tu gościnę błogą.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Długo myślałem: w dół nie poleciałem.
+Żalu do siebie jak na razie nie mam.
+Już słońce zaszło, a ja dalej stałem,
+I stamtąd właśnie tu zaszedłem śpiewać!
+@end
+[ref]
+@repeat chorus
+Dolina śmierci leży w długich cieniach
+Między górami sinoniebieskimi;
+Cicho i spokojnie -
+Tam jest już dawno po wojnie.
+@end

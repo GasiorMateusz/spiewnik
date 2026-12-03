@@ -1,0 +1,53 @@
+---
+title: Raz do roku
+artist: Słodki całus od Buby
+key: D
+tags: [Yapa 2023]
+---
+[ref]
+D
+Zakochajmy się w sobie
+G9
+Raz do roku
+D
+Postawmy świat na głowie
+G9
+Raz do roku
+[ref]
+D
+Bez konsekwencji, bez granic
+A
+Bez odpowiedzi na zasadnicze pytania
+G9 D
+Raz do roku
+[zwr]
+@pattern verse
+A G9 D
+Jak dla wędrownych ptaków wyspa na bezkresnym oceanie
+A G9
+Jak dla spragnionego pierwszy wody łyk
+Em7
+Tak ty bądź dla mnie
+G
+Bądź dla mnie
+[zwr]
+@repeat verse
+Tak, jak noc po ciężkim dniu, jak w ogrodzie świerszczy granie,
+Jak na serce wonny miód,
+Tak ty bądź dla mnie,
+Bądź dla mnie...
+@end
+[zwr]
+F#m Em
+A na co dzień - linia życia ukośna,
+F#m G
+A na co dzień - lekkość bytu nieznośna
+F#m G Em G
+Szczerzy kły i pajęczą snuje nić
+[zwr]
+@repeat verse
+Jak dla wędrownych ptaków wyspa na bezkresnym oceanie
+Tak jak noc po ciężkim dniu
+Tak ty bądź dla mnie
+Bądź dla mnie
+@end

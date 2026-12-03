@@ -1,0 +1,47 @@
+---
+title: Cykady na cykladach
+artist: Maanam
+key: "F#m"
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+F#m
+Jest bardzo bardzo, bardzo cicho,
+Em
+Słońce rozpala nagie ciała.
+Hm
+Morze i niebo ostro lśni,
+F#m
+Dobrze mi, ach jak dobrze mi.
+[zwr]
+@repeat verse
+Jem słodkie, słodkie winogrona,
+Ty śpisz w moich, moich ramionach.
+Morze i niebo ostro lśni,
+Dobrze mi, ach jak dobrze mi.
+@end
+[ref]
+A D E E
+Cykady na Cykladach,
+A D E E
+Cykady na Cykladach.
+A D E E D5 C#5 H5
+W nocy, gdy gwiazdy spadają,
+A D Hm E
+dyskoteka gra
+[zwr]
+@repeat verse
+Przez bardzo, bardzo krótką chwilę,
+Dookoła widzę rój motyli.
+Stopy mam takie gorące,
+Gorące w ustach słońce.
+@end
+[zwr]
+@repeat verse
+Jem słodkie, słodkie winogrona,
+Ty śpisz w moich, moich ramionach.
+Morze i niebo ostro lśni,
+Dobrze mi, ach jak dobrze mi.
+@end
+[^ref]

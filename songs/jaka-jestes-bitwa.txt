@@ -1,0 +1,41 @@
+---
+title: Jaka jesteś (Bitwa)
+artist: sł. Krzysztof Lebionko, muz. Tomasz Lewandowski
+key: G
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+G Am
+Jesteś bitwą moją nieskończoną,
+C D
+W której co dzień o przyczółek walczę,
+G Am
+Jesteś drzwiami, które otworzyłem,
+C D
+A potem przycięły mi palce
+[ref]
+G Am
+Jesteś kartką z kalendarza
+C D
+Zagubioną gdzieś pomiędzy szufladami
+G Am
+I ulicą, na której co dzień
+C D
+Uciekałem między latarniami
+[zwr]
+@repeat verse
+Jesteś mgłą ogromną niezmierzoną
+Ciszą w huku i łoskotem w ciszy
+Jesteś piórem i wyblakłą kartką
+Którym i na której dzisiaj piszę
+@end
+[^ref]
+[zwr]
+@repeat verse
+Przyszłaś do mnie, a ja nie spostrzegłem
+Dzisiaj tylko mogę mówić: "byłaś"
+Nie wiem, czy na jawie wzięłaś mnie za rękę,
+Czy jak wszystko tylko mi się śniłaś
+@end
+[^ref]

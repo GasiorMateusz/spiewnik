@@ -1,0 +1,73 @@
+---
+title: Niepokonani
+artist: Perfect
+key: Hm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Hm
+Gdy emocje już opadną
+F#m Hm
+Jak po wielkiej bitwie kurz
+Hm
+Gdy nie można mocą żadną
+F#m Hm
+Wykrzyczanych cofnąć słów
+[zwr]
+D Hm Em A
+Czy w milczeniu białych haniebnych flag
+G Em
+Zejść z barykady
+Gm E
+Czy podobnym być do skały
+G
+Posypując solą ból
+F# Hm
+Jak posąg pychy samotnie stać
+[zwr]
+@repeat verse
+Gdy ktoś, kto mi jest światełkiem
+Gaśnie nagle w biały dzień
+Gdy na drodze za zakrętem
+Przeznaczenie spotka mnie
+@end
+[zwr]
+D Hm Em A
+Czy w bezsilnej złości łykając żal
+G Em
+Dać się powalić
+Gm E
+Czy się każdą chwilą bawić
+G
+Aż do końca wierząc, że
+F# Hm
+Los inny mi pisany jest
+[ref]
+E B
+Płyniemy przez wielki Babilon
+E F#
+Dopoki miłość nie złowi nas
+D Hm Em A
+W korowodzie zmysłów możemy trwać
+G Em
+Niepokonani
+[ref]
+@pattern chorus
+Hm E
+Nim się ogień w nas wypali
+G
+Nim ocean naszych snów
+F# Hm
+Łyżeczką się odmierzyć da
+[ref]
+D Hm Em A
+Trzaba wiedzieć kiedy ze sceny zejść
+G Em
+Niepokonanym
+[ref]
+@repeat chorus
+Wśród tandety lśniąc jak diament
+Być zagadką, ktorej nikt
+Nie zdąży zgadnąć nim minie czas
+@end

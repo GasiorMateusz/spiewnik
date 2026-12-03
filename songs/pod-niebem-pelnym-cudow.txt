@@ -1,0 +1,62 @@
+---
+title: Pod niebem pełnym cudów
+artist: Raz Dwa Trzy
+key: D
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+D G
+Pod niebem pełnym cudów
+D G
+Nieruchomieję z nudów
+Hm Em
+Właśnie pod takim niebem
+F# G A A7
+Wciąż nie wiem czego nie wiem
+[zwr]
+@repeat verse
+Światło z kolejnym świtem
+Ciągle nazywam życiem
+Które spokojnie toczy
+Swą nieuchronność nocy
+@end
+[ref]
+G D
+Ten błękit snów i pragnień
+G D
+Niejeden z nas odnajdzie
+G D
+A niechby zaszedł za daleko
+F# G A A7
+Pewnie zostanie tam
+[zwr]
+@repeat verse
+Pod cudnym niebem jeszcze
+Każdy choć jedno miejsce
+Być może ma i chwilę
+Gdy godnie ją przeżyje
+@end
+[zwr]
+@repeat verse
+Bo nieba co w marzeniach
+Spełnia się albo zmienia
+Skłonni jesteśmy szukać
+Do bram jego ciężkich pukać
+@end
+[^ref]
+[zwr]
+@repeat verse
+Spójrz gwiazdy matowieją
+I niczym się nie mienią
+Zwykliśmy je zaklinać
+I szczęście swoje mijać
+@end
+[zwr]
+@repeat verse
+Bo w niebie z którego dotąd
+Nie wrócił nikt bo po co
+Wieczna sączy się struga
+Przyjemnej wiary w cuda
+@end
+[^ref]

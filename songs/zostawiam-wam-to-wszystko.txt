@@ -1,0 +1,42 @@
+---
+title: Zostawiam wam to wszystko
+artist: Słodki Całus od Buby
+key: D
+tags: [Piosenki różne]
+---
+[ref]
+D F#m G D
+Zostawiam wam to wszystko jak się zostawia list
+Hm F#m G A
+Albo jak zbędny bagaż, gdy miejsca nie ma w walizce.
+G A D G
+Znamy się zbyt długo, mech porósł nasze dni,
+D Hm G A D
+A jak będzie mi źle, wtedy może napiszę.
+[zwr]
+@pattern verse
+D F#m G D
+Zobacz, jak po ulicach w zawody z sobą gna wiatr,
+Hm F#m G A
+Wplata liście we włosy chichoczących licealistek.
+G D
+W górę podrywa spódniczki, a uda
+G A D
+Co ładniejsze obejrzy dokładnie.
+[^ref]
+[zwr]
+@repeat verse
+Kramarka za rogiem w zziębniętej dłoni trzyma
+Z resztek zimy utkany sweter,
+Z garścią pełną nadziei wciąż liczy
+Na grosz, czy na lepszy dzień...
+@end
+[^ref]
+[zwr]
+@repeat verse
+Portowi męczennicy, królowie pijaczkowie,
+Na czas ich zawsze przywiedzie niezawodny czerwony nos.
+Przycumowują przy schodkach baru,
+Którego okna nabiegły krwią...
+@end
+[^ref]

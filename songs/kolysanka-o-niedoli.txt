@@ -1,0 +1,51 @@
+---
+title: Kołysanka o niedoli
+artist: Marcin Przybyłowicz
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Em Am Em
+Wiatr kołysze w locie ćmy
+Am Em H7 Em
+Wilki śpią mocno że aż strach
+Em Am Em
+I tylko ty nie śpisz duszko ma
+Am Em H7 Em
+Boisz się nocnic, złych wietrzyc i zjaw
+[ref]
+@pattern chorus
+Em H7
+Twą laleczkę zmorzył już ten sen
+Em H7
+W którym w samotności zaczyna drżeć
+Em H7
+Przyjdzie Wiedźmin, mu serca brak
+Am Em
+Przez złotych monet smak
+Am Em
+Pojawi się, odejdzie wnet
+H7
+Zostawi tylko ból
+H7 Em
+Tylko ból
+[zwr]
+@repeat verse
+Ptaki cichną w nocy czerń
+Bydło zasypia, gdy zapada zmierzch
+I tylko ty nie śpisz duszko ma
+Boisz się nocnic złych wietrzyc i zjaw
+@end
+[ref]
+@repeat chorus
+Ma laleczko, zamknij oczka swe
+Cicho leż, gdy krzyki dosięgną cię
+Jako Wiedźmin
+Mężny tak
+Za złotych monet smak
+Posieka cię
+Już nie broń się
+@end
+Prócz truchła nie ma nic
+Nie ma nic

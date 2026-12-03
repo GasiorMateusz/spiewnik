@@ -1,0 +1,64 @@
+---
+title: Kometa
+artist: Kwiat Jabłoni
+key: Am
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Am Dm
+Obudził się, daleko gdzieś
+Dm
+Zaczyna biec przed siebie
+F G Am G
+A Słońce z nim rozpędza się
+Am Dm
+Dużo siły ma, leci niczym ptak
+Dm
+Czarnych myśli brak, bo przecież
+F G Am G
+Jeszcze długo nim się skończy dzień
+[ref]
+@pattern chorus
+Am G C
+Trudno zrozumieć to, lecz
+Dm Am
+Takie życie już jest
+Dm Am
+Dziś jesteś a jutro nie
+Dm Am
+To trochę dobrze i źle
+E Am
+Trochę dobrze i źle
+G C Dm Am
+Jak kometa na niebie miga nam świat
+Dm Am
+Żyjemy tak mało lat
+Dm Am
+I trochę Ciebie mi brak
+E Am G
+Trochę Ciebie mi brak
+[zwr]
+@repeat verse
+Zwiedził cały świat
+Dżwięków, kształtów, barw
+I tyle wspomnień ma dla siebie
+Gubi myśli, Słońce kończy bieg
+Już nie starcza tchu
+I potrzebuje snu
+@end
+Chyba położę się tu, obok Ciebie
+Gwiazdy widać, księżyc podniósł się
+[^ref]
+[ref]
+@repeat chorus
+Na, na, na, na, na
+Na, na, na, na, na
+Na, na, na, na, na
+Na, na, na, na, na
+Na, na, na, na, na
+Jak kometa na niebie miga nam świat
+Żyjemy tak mało lat
+I trochę Ciebie mi brak
+Trochę Ciebie mi
+@end

@@ -1,0 +1,41 @@
+---
+title: Czarne oczy
+artist: Wyk. Krzysztof Krawczyk
+key: Am
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+Am
+Gdybym miał gitarę
+E Am
+To bym na niej grał
+Dm Am
+Opowiedział bym o swej miłości,
+E Am
+Którą przeżyłem sam.
+[ref]
+Am
+A wszystko te czarne oczy
+E Am
+Gdybym ja je miał
+Dm Am
+Za te czarne, cudne oczęta
+E Am
+Serce, duszę bym dał
+[zwr]
+@repeat verse
+Fajki ja nie palę
+Wódki nie piję
+Ale sam z żalu, z żalu wielkiego
+Ledwo co żyję.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Ludzie mówią – głupi
+Po coś ty ją brał
+Po coś to dziewczę czarne, figlarne
+Po coś pokochał
+@end
+[^ref]

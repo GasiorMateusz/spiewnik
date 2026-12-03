@@ -1,0 +1,48 @@
+---
+title: Rzewna ballada o pewnej porze roku
+artist: Potok Słów
+key: Am
+tags: [Piosenki nieobciążające intelektualnie]
+---
+[zwr]
+@pattern verse
+Am C G D
+Lokator Krzyś mnie spytał dziś niewinnym całkiem głosem
+Am C G D
+Czy na ten weekend może się gdzieś w góry nie wynoszę
+Am C G D
+A zwłaszcza czy zamierzam być piątkową szczodrą nocą
+Am C G G D D
+Mieszkanie wolne chciałby mieć no sami wiecie po co
+[ref]
+Am C G D
+Wkurwia mnie wiosna, chyba cały świat
+Am C G D
+Ma z kim mieć orgazm, tylko nie ja
+Am C G D
+Wkurwia mnie wiosna, chyba cały świat
+Am C G G D D
+Ma z kim mieć orgazm, tylko nie ja
+[zwr]
+@repeat verse
+Nie mogę psuć gdy taka chuć rozpiera mi kolegę
+Obmyślam plan co robić mam lecz kurwa ciągle nie wiem
+Hej mamo może zjadę w dom ten pomysł mnie zachwyca
+A musisz synku? Mamo co? No wiesz, bo dziś rocznica
+@end
+[^ref]
+[zwr]
+@repeat verse
+Nie mogę tak gdy mama smak ma jeszcze i ochotę
+Lecz co ze sobą zrobić mam by skończyć trzecią zwrotkę
+Więc ciężko myślę, dymi mózg, coś nagle w głowie błyska
+By znaleźć spokój duszy swej wyruszam do schroniska
+@end
+[^ref]
+[zwr]
+@repeat verse
+Po trasie Mariusz wita mnie - "Hej co u ciebie stary
+No nie uwierzysz w chacie dziś śpią chyba same pary"
+Pocieszam go my trójkąt dziś, choć rzecz to trochę przykra
+Siedzimy bowiem Mariusz, ja, a trzecie jest pół litra
+@end

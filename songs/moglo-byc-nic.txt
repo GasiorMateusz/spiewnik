@@ -1,0 +1,75 @@
+---
+title: Mogło być nic
+artist: Kwiat Jabłoni
+key: Em
+tags: [Polski rock]
+---
+[zwr]
+Em
+Jestem tu zupełnie sam
+D
+Choć przed chwilą stałem w tłumie
+C
+Leżę pośród czterech ścian
+A
+Czuje jakbym w środku topił się
+[zwr]
+Em
+Szary sufit nie chce spaść
+D
+Moje ciało nie podniesie mnie
+C
+Przecież ty masz tak jak ja
+D Em
+Że wszystkiego coraz więcej chcesz
+D
+Więcej chcesz
+[ref]
+Em
+I to zapiera dech
+C
+Że jest coś a nie nic
+G
+Gdy budzisz się
+D
+To nadal jesteś ty
+Em
+I to zapiera dech
+C
+Że obok Ciebie jest ktoś
+G D
+I  że mogło być nic
+D Em
+A jest wszystko
+C G
+A jest wszystko
+D Em C G D
+Jest wszystko
+[zwr]
+@pattern verse
+Em
+Jesteś tu zupełnie sam
+Hm
+Najzwyczajniej w świecie jesteś
+Am
+Nikt nie czeka na twój znak
+Hm
+Nikt nie patrzy jak potykasz się
+[zwr]
+@repeat verse
+Nie ma fanfar złotych bram
+Barwnych świateł ciepła tłumu
+Piękno da się znaleźć tam
+Nawet w ciszy i bezruchu
+@end
+[^ref]
+[zwr]
+A
+A skoro szarość nie zachwyca
+Em
+To ilu potrzebujesz barw
+C
+Bo chociaż wczoraj zaszło słońce
+D
+To nie musi jutro wstać
+[^ref]

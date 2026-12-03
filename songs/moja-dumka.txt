@@ -1,0 +1,75 @@
+---
+title: Moja dumka
+artist: Marek Tranda
+key: "F#m"
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+F#m E A A
+Stało się tak jak chciałem,
+Hm A E E
+taka noc raz w życiu zdarza się.
+F#m E A A
+Dałaś mi swoje ciało,
+Hm A E E
+razem z nim dostałem serce twe.
+[zwr]
+@repeat verse
+Mówią, że królowie mają złota cały stos.
+Wielki zamek pośród gór każdy ma,
+Jedzą kawior i w jedwabiach chodzą spać co noc,
+Białe wino co dzień piją aż do dna.
+@end
+[ref]
+F#m E A A
+A ja się śmieję kiedy ludzie mówią
+Hm A E E
+mi o tych królach zza dalekich mórz
+F#m E A A
+A ja się śmieję, wtedy odpowiadam im:
+Hm A E E
+Nie mam nic prócz paru pięknych snów!
+[ref]
+F#m E
+A to ja, ja, ja, ja,
+A A
+prawdziwym jestem królem,
+Hm A E E
+Bo ty wybrałaś właśnie mnie...
+F#m E
+Właśnie ja, ja, ja, ja,
+A A
+dla ciebie ten jedyny
+Hm A E E
+Niech cała ziemia o tym wie...
+[zwr]
+@repeat verse
+Tak to jest, zawsze było, że
+za złotem goni cały świat
+A ja wiem, twoja miłość to
+jest skarb jedyny jaki znam...
+@end
+[ref]
+F#m E A A
+A to ja, ja, ja, ja...
+[zwr]
+F#m E
+Jak się bawię to się
+A A
+bawi ze mną cały świat,
+Hm A
+Bo ja wiem jak wino
+E E
+zmienić w śpiew od tak
+F#m E
+Ten jest panem co się
+A A
+umie bawić tak jak pan.
+Hm A
+Kiedy noc w kieliszkach
+E E
+błyszczy się to znasz.
+[ref]
+F#m E A A
+A ja się śmieję kiedy ludzie mówią mi...

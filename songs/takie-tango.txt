@@ -1,0 +1,63 @@
+---
+title: Takie tango
+artist: Budka Suflera
+key: Dm
+tags: [Polski rock]
+---
+[zwr]
+@pattern verse
+Dm C Dm C
+Na sali wielkiej i błyszczącej tak jak nocne Buenos Aires
+B A Dm
+Które nie chce spać
+Dm C Dm C
+Orkiestra stroi instrumenty, daje znak i zaraz zacznie
+B A Dm
+Nowe tango grać
+[zwr]
+@repeat verse
+Siedzimy obok obojętni wobec siebie jak turyści
+Wystukując rytm
+Nie będzie tanga miedzy nami choćby nawet cud sie ziścił
+Nie pomoże nic
+@end
+[zwr]
+Gm
+Chociaż płyną ostre nuty
+Gm F C
+W żyłach płonie krew
+Gm
+Nigdy żadne z nas do tańca
+Gm F C
+Nie poderwie się
+[ref]
+Dm C Dm C
+Bo do tanga trzeba dwojga
+Dm C Dm C
+Zgodnych ciał i chętnych serc
+Dm C Dm C
+Bo do tanga trzeba dwojga
+Dm C Dm C
+Tak ten świat złożony jest
+[ref]
+Dm C
+Tadadada, tadadada,
+B A Dm
+Tatadadadada
+[zwr]
+@repeat verse
+Zaleje w końcu Buenos Aires noc tak gęsta jak atrament
+A gdy przyjdzie brzask
+Coś co było w naszych sercach kiedyś, kiedyś jak świecący diament
+Cały straci blask
+@end
+[zwr]
+Gm
+I choć znowu będą grali
+Gm F C
+Bóg to jeden wie
+Gm
+Nigdy razem na tej sali
+Gm F C
+Nie spotkamy się
+[^ref]

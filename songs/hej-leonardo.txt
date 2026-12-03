@@ -1,0 +1,44 @@
+---
+title: "Hej Leonardo!"
+artist: Jacek Kleyff
+key: C
+tags: [Piosenki różne]
+---
+[zwr]
+@pattern verse
+C G
+Ja nie wesoła, ale z kokardą
+Am F G
+Lecę do słońca, Hej Leonardo!
+@end
+A ja się kręcę, bo stać nie warto
+Naprzód planeto, Hej Leonardo!
+[ref]
+C G
+Dość jest wszystkiego
+Am F G
+Dojść można wszędzie | x4
+[zwr]
+@repeat verse
+Diabeł mnie szarpie, trzyma za uszy
+Dokąd wariatko, chcesz z nim wyruszyć?
+@end
+A ja gotowa, ja z halabardą
+Hej! droga wolna, Hej Leonardo!
+[^ref]
+[zwr]
+@repeat verse
+Panie w koronie, panie z liczydłem
+Nie chcę być mrówką, ja chcę być skrzydłem
+@end
+A moja głowa, droga i muzyka
+Do brązowego życia umyka
+[^ref]
+[zwr]
+@repeat verse
+Wyszłam z bylekąd, ale co z tego
+Zmierzam daleko, hej, hej kolego!
+@end
+Odłóżmy sprawy, kochany synku
+Na jakieś dziewięć miejsc po przecinku
+[^ref]

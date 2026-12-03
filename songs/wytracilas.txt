@@ -1,0 +1,54 @@
+---
+title: Wytrąciłaś
+artist: Elektryczne Gitary
+key: C
+tags: [Piosenki różne]
+---
+[ref]
+@pattern chorus
+C G Am F
+Ta-ta-tam, ta-ta-tam, ta, ta-ta-ta-ta-tam
+C G C
+Ta-ra-ra-ra-ram, ta-ra-ram
+[zwr]
+@pattern verse
+C G C G
+Byłem jeden, okrągły, miałem wszystko na twarzy
+C G C G
+Byłem chętny i czuły, miałem o czym pomarzyć
+C G Am F
+Byłem pełen równości, byłem górą powagi
+C G C
+Wytrąciłaś mnie z równowagi
+[ref]
+@repeat chorus
+Ra-ta-tam. ta-ta-tam, ta, ta-ta-ta-ta-tam
+Wytrąciłaś mnie z równowagi
+@end
+[zwr]
+@repeat verse
+Świat był piękny i pusty a ja w porównaniu
+Byłem prosty, gotowy na każde spotkanie
+Świat był drzwiami słabości i ścianą odwagi
+Wytrąciłaś mnie z równowagi
+@end
+[ref]
+Ra-ta-tam...
+[zwr]
+@repeat verse
+Lampa stała na stole, włosy rosły na głowie
+Buty stały na szafie, młodzi pili na zdrowie
+Jedni mieli pretensje, drudzy mieli uwagi
+Wytrąciłaś mnie z równowagi
+@end
+[ref]
+Ra-ta-tam...
+[zwr]
+@repeat verse
+Jedno życie w pamięci, drugie życie na zdjęciach
+Czasem kropla na głowę, byle nigdy nie cegła
+Z jednej strony coś głaszcze, z drugiej strony coś wali
+A Ty mnie wytrąciłaś z równowagi
+@end
+[ref]
+Ra-ta-tam...

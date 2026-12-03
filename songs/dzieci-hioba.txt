@@ -1,0 +1,76 @@
+---
+title: Dzieci Hioba
+artist: Jacek Kaczmarski, Zbigniew Łapiński
+key: Am
+tags: [Jacek Kaczmarski]
+---
+[zwr]
+@pattern verse
+Am Dm Am
+Żyły przecież dzieci Hioba bogobojnie i dostatnio
+Dm Am E7
+Siedmiu synów jak te sosny siedem córek jak te brzozy
+Am Dm Am
+Szanowały swego ojca i kochały swoją matkę
+Dm E
+Żyły w zgodzie z każdym przykazaniem bożym
+Am Dm
+A tej nocy błysk i grom
+Am Dm
+Runął ich bezpieczny dom
+Am Dm C Dm Am
+I na głowy spadł lawiną głazów grad
+Am Dm
+Dnia nie ujrzy więcej już
+Am Dm
+Siedem sosen siedem brzóz
+Am Dm C Dm Am G
+Jednej nocy cały las utracił świat
+[ref]
+@pattern chorus
+C G
+Za tę ojców nadgorliwość
+C G
+W wierze w wyższą sprawiedliwość
+F E
+Która każe ufać w dobra tryumf nad złem
+C G
+Za lojalność i pokorę
+C G
+I za łask minioną porę
+Am F E
+Za niewiarę w świat za progiem który jest
+F E
+Za ten zakład diabła z Bogiem
+F E
+Czyj silniejszy będzie ogień
+Am C
+Dzieci Hioba, dzieci Hioba
+G Am
+Idzie kres
+[zwr]
+@repeat verse
+Żyły przecież dzieci Hioba na nadzieję w przyszłość rodu
+Siedmiu synów jak te miecze siedem córek jak te róże
+Nie zaznały w swoim życiu smaku krwi ni smaku głodu
+I kto tylko żył szczęśliwy los im wróżył
+A tej nocy grom i błysk
+Śpiących pozamieniał w nic
+Boży świt oglądał już dymiący gruz
+Patrzył nieomylny kat
+Jak litością zdjęty wiatr
+Bogobojny lament Hioba w niebo niósł
+@end
+[ref]
+@repeat chorus
+Za ten zakład Boga z biesem
+W zgodzie z waszym interesem
+Choć ostrzega was jak może zmysłów pięć
+Za ten zakład Boga z czartem
+O kolejną dziejów kartę
+I za kija końce oba za zwykłego życia chęć
+Za to czego nie ujrzycie
+Bo się wam odbierze życie
+Dzieci Hioba, dzieci Hioba
+Idzie śmierć
+@end

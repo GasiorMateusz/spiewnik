@@ -1,0 +1,49 @@
+---
+title: Przechyły
+artist: Paweł Orkisz
+key: Em
+tags: [Szanty]
+---
+[zwr]
+@pattern verse
+Em D Em
+Pierwszy raz przy pełnym takielunku
+Em D Em
+Biorę ster i trzymam kurs na wiatr
+Am H7 Em
+I jest jak przy pierwszym pocałunku
+Am H7 Em
+W ustach sól, gorącej wody smak
+[ref]
+Am H7 Em
+O-ho-ho, przechyły i przechyły
+Am H7 Em
+O-ho-ho, za falą fala mknie
+Am H7 Em
+O-ho-ho, trzymajcie się dziewczyny - za liny!
+Am H7 Em
+Ale wiatr, ósemka chyba dmie!
+[zwr]
+@repeat verse
+Zwrot przez sztag - OK, zaraz zrobię,
+Słyszę jak kapitan cicho klnie.
+Gubię wiatr i zamiast w niego dziobem,
+To on mnie od tyłu - kumple w śmiech.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Hej, Ty tam, za burtę wychylony,
+Tu naprawdę się nie ma z czego śmiać.
+Cicho siedź i lepiej proś Neptuna,
+Żeby coś nie spadło Ci na kark.
+@end
+[^ref]
+[zwr]
+@repeat verse
+Krople mgły, w tęczowych kropel pyle
+Tańczy jacht, po deskach spływa dzień.
+Jutro znów wypłynę, bo odkryłem,
+Że wciąż brzmi żeglarska stara pieśń
+@end
+[^ref]

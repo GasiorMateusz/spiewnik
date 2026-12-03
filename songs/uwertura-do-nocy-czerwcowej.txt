@@ -1,0 +1,47 @@
+---
+title: Uwertura do nocy czerwcowej
+artist: sł. Konstanty Ildefons Gałczyński, muz. Maryla Ochimowska
+key: D
+tags: [Piosenki turystyczne]
+---
+[zwr]
+@pattern verse
+D Em
+Kiedy noc się w powietrzu zaczyna,
+G D
+Wtedy noc jest jak młoda dziewczyna.
+D Em
+Wszystko cieszy ją i wszystko śmieszy,
+G D
+Wszystko chciałaby w ręce swe brać.
+[zwr]
+@repeat verse
+Diabeł dużo jej daje w podarku
+Gwiazd fałszywych z gwiezdnego jarmarku.
+Noc te gwiazdy do uszu przymierza
+I z gwiazdami chciałaby spać.
+@end
+[ref]
+D Em
+Ja jestem noc czerwcowa
+G D
+Królowa, jaśminowa.
+D Em
+Zapatrzcie się w moje ręce,
+G D
+Wsłuchajcie się w śpiewny chór
+[zwr]
+@repeat verse
+Ale zanim mur gwiezdny ją oplótł
+Idzie krokiem tanecznym przez ogród.
+Do ogrodu przez senną ulicę
+Dzwonią nocy ciężkie zausznice.
+@end
+[zwr]
+@repeat verse
+I przy każdym tanecznym obrocie
+Szmaragdami błyszczą kołki w płocie.
+Wreszcie do nas pod same okna
+I tak tańczy i śpiewa tak.
+@end
+[^ref]

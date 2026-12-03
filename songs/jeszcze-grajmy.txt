@@ -1,0 +1,48 @@
+---
+title: Jeszcze grajmy
+artist: Aleksandra Kiełb-Szawuła
+key: Am
+tags: [Yapa 2023]
+---
+[zwr]
+@pattern verse
+Am
+Pieśni szkatuła otwarta
+Fmaj7
+W niej skarby są nieprzebrane
+F
+A każda śpiewka jest warta
+Em
+I winna zmęczenia nad ranem
+[zwr]
+@repeat verse
+Klucze przyjaźni otworzą
+Furtkę szalonej przygody
+A w wyobraźni zakwitną
+Tajne poezji ogrody
+@end
+[ref]
+C G C G
+Jeszcze grajmy, grajmy jeszcze
+F Em Am
+Chociaż blisko koniec drogi
+C G C G
+Jeszcze nas otulą deszcze
+F Em Am
+Jeszcze nas zabolą nogi
+[zwr]
+@repeat verse
+Gotowe do podróży
+Tom wierszy mocna herbata
+Nad nami jaskółka wróży
+Pierwszy pogodny dzień lata
+@end
+[^ref]
+[zwr]
+@repeat verse
+Zanurzmy się kolorach
+We mgle majaczy już wieczność
+To na śpiewanie pora
+Na zwykłą ciepłą serdeczność
+@end
+[^ref]

@@ -1,0 +1,70 @@
+---
+title: Modlitwa końca mojego wieku
+artist: sł. Adam Ziemianin, muz. Krzysztof Myszkowski
+key: Hm
+tags: [Stare Dobre Małżeństwo]
+---
+[zwr]
+@pattern verse
+Hm
+Ty który śmieszne kawki
+A
+Nauczyłeś latać
+G
+Ty który jesteś z tego
+F#m
+I nie z tego świata
+[ref]
+@pattern chorus
+G F#m D A
+Uchowaj dzisiaj od nienawiści
+Hm A Hm
+Moje serce moje oczy moje myśli
+[zwr]
+@repeat verse
+Ty który stworzyłeś
+Jaśminu gałązkę
+Ty który orzech włoski
+Zawiązujesz w piąstkę
+@end
+[ref]
+@repeat chorus
+Zachowaj dzisiaj od nienawiści
+Moje serce moje oczy moje myśli
+@end
+[zwr]
+@repeat verse
+Ty który ciepłym słońcem
+Napełniasz mieszkania
+Ty który dałeś nam
+Trudne przykazania
+@end
+[ref]
+@repeat chorus
+Zachowaj dzisiaj od nienawiści
+Moje serce moje oczy moje myśli
+@end
+[zwr]
+@repeat verse
+Ty który kaczeńce
+Wymyśliłeś dla nas
+A żaby nauczyłeś
+Nocnego kumkania
+@end
+[ref]
+@repeat chorus
+Uratuj dzisiaj od nienawiści
+Moje serce moje oczy moje myśli
+@end
+[zwr]
+@repeat verse
+Ty który do morza
+Prowadzisz swe rzeki
+Ty który zmęczonym
+Zamykasz powieki
+@end
+[ref]
+@repeat chorus
+Nachyl dziś proszę w stronę miłości
+Moje serce moje myśli moje oczy
+@end

@@ -1,0 +1,71 @@
+---
+title: Sielanka o domu
+artist: Wolna Grupa Bukowina
+key: A
+tags: [Wolna Grupa Bukowina]
+---
+[zwr]
+A A4 A A4
+[zwr]
+@pattern verse
+A Hm7 C#m7 A7
+A jeśli dom będę miał
+D E9 A Amaj7
+to będzie bukowy koniecznie
+Hm7 E9 C#m7 A7/4
+Pachnący i słoneczny
+D E4 E
+wieczorem usiądę wiatr gra
+A A7 D E
+A zegar na ścianie gwarzy
+A Hm7 C#m7 Am0
+Dobrze się idzie panie zegarze
+Hm7 E7 C#m7 A7/4
+Tik tak tik tak tik tak
+D E7/4 E7
+Świeca skwierczy i mruga przewrotnie
+A Hm7 C#m7 Am0
+Więc puszczam oko do niej
+Hm7 E7 C#m7 Am0
+Dobry humor dziś pani ma
+Hm7 E7 A A4
+Dobry humor dziś pani ma
+[ref]
+A E
+Szukam szukania mi trzeba
+G D A
+Domu gitarą i piórem
+A E
+A góry nade mną jak niebo
+G D Dm A A4 A
+A niebo nade mną jak góry
+[zwr]
+@repeat verse
+Gdy głosy usłyszę u drzwi
+czyjekolwiek wejdźcie poproszę
+Jestem zbieraczem głosów
+a dom mój bardzo lubi gdy
+Śmiech ściany mu rozjaśnia
+I gędźby lubi, pieśni
+Wpadnijcie na parę chwil
+Kiedy los was zawiedzie w te strony
+Bo dom mój otworem stoi
+Dla takich jak wy
+Dla takich jak wy
+@end
+[^ref]
+[zwr]
+@repeat verse
+Zaproszę dzień i noc
+zaproszę cztery wiatry
+Dla wszystkich drzwi otwarte,
+ktoś poda pierwszy ton
+Zagramy na góry koncert
+Buków porą pachnącą
+Nasiąkną ściany grą
+A zmęczonym wędrownikom
+Odpocząć pozwolą muzyką
+Bo taki będzie mój dom
+Bo taki będzie mój dom
+@end
+[^ref]

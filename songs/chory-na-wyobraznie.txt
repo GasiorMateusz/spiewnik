@@ -1,0 +1,53 @@
+---
+title: Chory na wyobraźnię
+artist: Mariusz Zadura
+key: Em
+tags: [Piosenki różne]
+---
+[zwr]
+Em Hm C D
+Em Hm C D
+[zwr]
+@pattern verse
+Em Am
+Dawno już w mieście drwił z niego każdy
+Em Am
+Pośmiewiskiem był ludziom na co dzień
+C G C G
+Ot wariat – chory na wyobraźnię
+Am H7
+Wiecznie w drodze, spóźniony przechodzień
+Em Am
+„Dokąd idziesz?” – pytali go bliscy -
+Em Am
+„Z tego, bracie, to trzeba się leczyć”
+C G C G
+A on brał tekturową walizkę
+Am H7
+I wychodził swym obrazom naprzeciw
+@end
+Mówiąc
+[ref]
+G D Am Em
+Idę tam, gdzie bezmiar błękitu
+G D Am Em
+Światłocienie cyprysów przy drodze
+C G C G
+Feerią barw każdy ranek rozkwita
+Am H7
+Chociaż wiem, że do celu nie dojdę
+[zwr]
+Em Hm C D
+Em Hm C D
+[zwr]
+@repeat verse
+Gdy malował świat milkł jak zaklęty
+Kurczył się w skrawek płótna na ramach
+A on pieścił je jak pierś kobiety
+W siedmiobarwnych tęcz kreskach i plamach
+Kiedy skończył wpatrywał się w ciszę
+By natchnieniem nasycić znów duszę
+A gdy już dał się marszandom wykpić
+Pił noc całą by z brzaskiem wyruszyć mówiąc
+@end
+[^ref]

@@ -1,0 +1,66 @@
+---
+title: Uśmieszek
+artist: Jagoda Ciszewska
+key: G
+tags: [Autorskie]
+---
+[zwr]
+@pattern verse
+G C
+Uczesał mnie dziś wiatr
+D G
+Słońce dodało rumieńce
+G C
+We włosy ktoś wplątaaał mi kwiat
+D G
+Na bukiet nie miałam miejsca w ręce
+[ref]
+G
+Dość mam kompleksów
+D
+Smutnych wyrzeczeń
+D
+Nie wstydzę się,
+G
+Wiatr mnie nie targa tylko czesze
+G
+I bez pretekstu
+D
+Puszczam uśmieszek
+D
+W nadziei, że
+G
+Choć raz nim kogoś pocieszę
+[zwr]
+@repeat verse
+Na trawie poloneza tańczę solo
+Brak muzyki i partnera nie zawadza
+W lesie na głos prowadzę monolog
+Na czyjś krzyk przed echem odpowiadam
+@end
+(Echo, echo)
+[^ref]
+[zwr]
+@repeat verse
+Literom alfabetu się buntuję
+Po rękach muszę pisać, bo zapomnę
+Wskazówki zegara ignoruję
+W życiu najczęściej, to gubię wątek
+@end
+(o czym to ja...)
+[^ref]
+[zwr]
+G
+Na przykład Ciebie
+C
+I Ciebie
+D
+Ciebie też
+G
+Mogę pocieszyć uśmiechem
+G C
+Nie musisz się przejmować tym
+D G
+że nie jest idealnie
+Ale fajnie!
+[^ref]
