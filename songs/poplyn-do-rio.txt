@@ -22,6 +22,7 @@ Gdzie dziewczyn bez liku nie nosi staników,
 G7                       C
 Gdzie bimber trzcinowy piją.                 
 [Zwr]
+@pattern verse
 C      G
 Daleka jest droga
 C      G
@@ -34,61 +35,76 @@ G7
 Nocami i dniami,
 G7
 I na zakrętach uważaj.
+@end
 G7        C
 [^Ref]
 [Zwr]
+@repeat verse
 Rzuciwszy kotwicę
 Idź najpierw w ulicę
 Dzielnicy, co zwie się Urca.
 I broń się przed grzechem,
 Gdy wabi uśmiechem
 Niejedna Koryntu córka.
+@end
 [^Ref]
 [Zwr]
+@repeat verse
 Gdy zjesz avocado,
 To zwiedź Corcowado
 I popatrz na miasto zaraz.
 Zobaczysz z wysoka,
 Jak błyszczy zatoka,
 Co zwie się Guanabara.
+@end
 [^Ref]
 [Zwr]
+@repeat verse
 W dzielnicy Flamengo
 Zatańczysz z panienką
 Ognistą, jak sam karnawał.
 Lecz bacz, by o zmroku
 I podczas podskoków
 Nie trafił Cię, bracie, zawał.
+@end
 [^Ref]
 [Zwr]
+@repeat verse
 Gdy skwar pali ciało,
 Kąpieli masz mało -
 Jest plaża Copacabana,
 Co piasek ma świeży,
 Lecz patrz, obok leży
 Dziewczyna skąpo odziana.
+@end
 [^Ref]
 [Zwr]
+@repeat verse
 Wieczorem wzdłuż plaży
 Sto barów się jarzy
 I kusi, i wabi, i nęci.
 Ty sprawdzasz w kieszeni,
 Lecz nic to nie zmieni,
 Bo mniej masz cruzeiros niż chęci.
+@end
 [^Ref]
 [Zwr]
+@repeat verse
 Kto wie - w takim barze,
 Co może się zdarzyć
 I wydać przypadkiem nad ranem:
 Poznałeś Mulatkę,
 Przytulasz ją kapkę
 I czujesz, że tańczysz z... panem.
+@end
 [^Ref]
 [Zwr]
+@repeat verse
 Nie będę już dłużej
 Piosenką Cię nużył,
 Piosenki wszak krótko żyją;
 Gdy smutek Cię ściśnie,
 Gdy łza z oczu tryśnie -
 Po prostu - POPŁYŃ DO RIO!
+@end
 [^Ref]

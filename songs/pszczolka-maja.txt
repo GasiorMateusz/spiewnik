@@ -1,11 +1,14 @@
-﻿---
+---
 title: Pszczółka Maja
 artist: Piosenki Harcerskie
 key: C
 tags: []
 ---
-GeCDG
-Pszcz&oacute;łka maja sobie lata
+[zwr]
+@pattern verse
+G e C D G
+Pszczółka maja sobie lata
+@repeat verse
 zbiera nektar w leśnych kwiatach
 a tam Gucio w tulipanie
 czeka sobie na śniadanie
@@ -21,3 +24,4 @@ Ciotka Tekla ze swej sieci
 woła gdzie są moje dzieci
 opuściła się troszeczkę
 a tam Gucio z Maja ... tańczą
+@end

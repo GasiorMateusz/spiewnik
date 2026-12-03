@@ -6,25 +6,44 @@ tags: []
 ---
 D   C   D   C
 Em   D
+[zwr]
+@pattern verse
        Em              D   Em D
 Przeczytałem ogłoszenie        
        Em               D    Em D
 Że sprzedaje ktoś lokomotywę     
+@repeat verse
 Wydrukowano ogłoszenie
 Że sprzedaje ktoś lokomotywę
+@end
+[ref]
+@pattern chorus
 D C D  C           D
       Kupię sobie ją
   C D  C           Em D  EmD
       Kupię sobie ją        
+@end
+[zwr]
+@repeat verse
 Dzisiaj benzyna w takiej cenie
 Że samochód nie na moją kieszeń
 W lokomotywę wodę wleję
 I taka jazda taniej mnie wyniesie
+@end
+[ref]
+@repeat chorus
 Będę zbierał chrust
 Będę zbierał chrust
+@end
+[zwr]
+@repeat verse
 Odkupię trochę starych szyn
 Takich jak ma prawdziwa kolej
 I będę pędził tak jak w dym
 Do domu ukochanej mojej
+@end
+[ref]
+@repeat chorus
 Będę żył jak król
 Będę żył jak król
+@end

@@ -4,6 +4,8 @@ artist: Kazik Na Żywo
 key: D
 tags: []
 ---
+[zwr]
+@pattern verse
 D               A
 Maciek ja tylko żartowałem
 Hm               F#m
@@ -12,10 +14,12 @@ G            F#m
 Tam nie było żadnych pieniędzy
 E           A
 Była nędza i nic więcej.
+@repeat verse
 Tyle razy o tym myślałem
 Maciek ja tylko żartowałem
 Nie, nie, nie zwariowałem
 Ani tym bardziej nie oszalałem
+@end
 [Refren]
  D               A
  Maciek ja tylko żartowałem
@@ -25,6 +29,8 @@ Ani tym bardziej nie oszalałem
      Maciek ja tylko żartowałem
      E               A
      Maciek ja tylko żartowałem
+[zwr]
+@repeat verse
 Maciek ja tylko żartowałem
 Nigdy ciebie nie kochałem
 Kochałem setki innych facetów
@@ -33,7 +39,10 @@ Kręci się ziemia wokół słońca
 Dostać można szału z gorąca
 Maciek ja tylko żartowałem
 Nigdy z nikim jeszcze nie spałem
+@end
 [Refren]
+[zwr]
+@repeat verse
 Maciek ja tylko żartowałem
 Gdy o tym opowiadałem
 To wszystko nie ma sensu
@@ -42,5 +51,6 @@ Ciągle słucham głosu twojego
 Mają Cię za mojego narzeczonego
 Maciek ja tylko żartowałem
 gdy tobie z sobą iść kazałem
+@end
 [Refren]
 La, la, la, la ...
