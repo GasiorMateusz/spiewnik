@@ -5,7 +5,7 @@ import { transposeChord } from '../lib/chordNotation';
 import { ArrowLeftIcon, TrashIcon, StarIcon, EyeIcon } from './Icons';
 import { ChordModal } from './ChordModal';
 import { useWakeLock } from '../hooks/useWakeLock';
-import { useLookingAtScreen } from '../hooks/useLookingAtScreen';
+import { useLookingAtScreen, isFaceDetectorSupported } from '../hooks/useLookingAtScreen';
 import { AutoScroll } from './AutoScroll';
 
 /**
@@ -73,7 +73,7 @@ export function SongViewer({
   // Screen Wake Lock automatically acquired in viewer (REQ-SCR-3)
   useWakeLock(true);
 
-  const [lookDetectEnabled, setLookDetectEnabled] = useState<boolean>(false);
+  const [lookDetectEnabled, setLookDetectEnabled] = useState<boolean>(() => isFaceDetectorSupported());
   const {
     isSupported: isLookSupported,
     isActive: isLookActive,
@@ -453,7 +453,7 @@ export function SongViewer({
             <EyeIcon className="w-3.5 h-3.5 shrink-0" />
             {lookDetectEnabled && isLookActive && !lookError && (
               <span
-                className={`w-1.5 h-1.5 rounded-full ${isLooking ? 'bg-emerald-400' : 'bg-amber-400'}`}
+                className={`w-2 h-2 rounded-full ${isLooking ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'}`}
               />
             )}
             <span>
@@ -542,9 +542,33 @@ export function SongViewer({
       {/* Song Lines (Atomic chord-syllable flex wrapping - REQ-VIEW-1) */}
       <div
         className={`${
-          isDark ? 'bg-neutral-900 border-neutral-800' : 'bg-white border-neutral-200'
-        } border rounded-lg p-3 sm:p-4 font-mono leading-relaxed space-y-2 overflow-x-hidden min-w-0 pb-28 sm:pb-32`}
+          isDark ? 'bg-neutral-900' : 'bg-white'
+        } ${
+          lookDetectEnabled && isLookActive && !lookError
+            ? isLooking
+              ? 'border-emerald-500/60 ring-2 ring-emerald-500/25'
+              : 'border-amber-500/50 ring-1 ring-amber-500/20'
+            : isDark
+              ? 'border-neutral-800'
+              : 'border-neutral-200'
+        } border rounded-lg p-3 sm:p-4 font-mono leading-relaxed space-y-2 overflow-x-hidden min-w-0 pb-28 sm:pb-32 transition-colors`}
       >
+        {lookDetectEnabled && isLookActive && !lookError && (
+          <div className="flex justify-end font-sans">
+            <span
+              className={`inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${
+                isLooking
+                  ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30'
+                  : 'bg-amber-500/15 text-amber-400 border-amber-500/30'
+              }`}
+            >
+              <span
+                className={`w-1.5 h-1.5 rounded-full ${isLooking ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'}`}
+              />
+              {isLooking ? 'Twarz wykryta — patrzysz na ekran' : 'Brak twarzy w kadrze'}
+            </span>
+          </div>
+        )}
         {sections.map((sec, secIdx) => {
           if (sec.isChorus) {
             return (
