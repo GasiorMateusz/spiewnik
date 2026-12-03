@@ -2,9 +2,10 @@ import { useState, useEffect } from 'react';
 import type { SongViewerProps } from '../types';
 import type { ChordNotation } from '../lib/chordNotation';
 import { transposeChord } from '../lib/chordNotation';
-import { ArrowLeftIcon, TrashIcon, StarIcon } from './Icons';
+import { ArrowLeftIcon, TrashIcon, StarIcon, EyeIcon } from './Icons';
 import { ChordModal } from './ChordModal';
 import { useWakeLock } from '../hooks/useWakeLock';
+import { useLookingAtScreen } from '../hooks/useLookingAtScreen';
 import { AutoScroll } from './AutoScroll';
 
 /**
@@ -71,6 +72,14 @@ export function SongViewer({
 
   // Screen Wake Lock automatically acquired in viewer (REQ-SCR-3)
   useWakeLock(true);
+
+  const [lookDetectEnabled, setLookDetectEnabled] = useState<boolean>(false);
+  const {
+    isSupported: isLookSupported,
+    isActive: isLookActive,
+    isLooking,
+    error: lookError,
+  } = useLookingAtScreen(lookDetectEnabled);
 
   const isDark = theme === 'dark';
 
@@ -407,8 +416,61 @@ export function SongViewer({
           </div>
         </div>
 
-        {/* Notation Mode & Font Scaling (REQ-NOT-4, REQ-VIEW-2) */}
-        <div className="flex items-center gap-2">
+        {/* Notation Mode, Screen-Looking Indicator & Font Scaling (REQ-NOT-4, REQ-VIEW-2) */}
+        <div className="flex items-center gap-2 flex-wrap">
+          <button
+            type="button"
+            disabled={!isLookSupported}
+            onClick={() => setLookDetectEnabled((prev) => !prev)}
+            aria-pressed={lookDetectEnabled}
+            title={
+              !isLookSupported
+                ? 'Twoja przeglądarka nie obsługuje FaceDetector API'
+                : lookError
+                  ? lookError
+                  : lookDetectEnabled
+                    ? isLooking
+                      ? 'Wykryto osobę patrzącą na ekran (kliknij, aby wyłączyć)'
+                      : 'Nie wykryto osoby przed ekranem (kliknij, aby wyłączyć)'
+                    : 'Włącz wykrywanie patrzenia na ekran (kamera)'
+            }
+            className={`px-2.5 py-1 text-xs rounded border transition flex items-center gap-1.5 font-medium ${
+              !isLookSupported
+                ? isDark
+                  ? 'bg-neutral-800/50 text-neutral-500 border-neutral-800 cursor-not-allowed'
+                  : 'bg-neutral-100 text-neutral-400 border-neutral-200 cursor-not-allowed'
+                : lookDetectEnabled && lookError
+                  ? 'bg-red-500/10 text-red-400 border-red-500/40 cursor-pointer'
+                  : lookDetectEnabled && isLookActive
+                    ? isLooking
+                      ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/40 cursor-pointer'
+                      : 'bg-amber-500/15 text-amber-400 border-amber-500/40 cursor-pointer'
+                    : isDark
+                      ? 'bg-neutral-800 hover:bg-neutral-700 text-neutral-200 border-neutral-700 cursor-pointer'
+                      : 'bg-neutral-100 hover:bg-neutral-200 text-neutral-800 border-neutral-300 cursor-pointer'
+            }`}
+          >
+            <EyeIcon className="w-3.5 h-3.5 shrink-0" />
+            {lookDetectEnabled && isLookActive && !lookError && (
+              <span
+                className={`w-1.5 h-1.5 rounded-full ${isLooking ? 'bg-emerald-400' : 'bg-amber-400'}`}
+              />
+            )}
+            <span>
+              {!isLookSupported
+                ? 'Wzrok: brak'
+                : lookDetectEnabled
+                  ? lookError
+                    ? 'Wzrok: błąd'
+                    : isLookActive
+                      ? isLooking
+                        ? 'Patrzy'
+                        : 'Nie patrzy'
+                      : 'Wzrok: ...'
+                  : 'Wzrok: wył.'}
+            </span>
+          </button>
+
           <button
             type="button"
             onClick={handleTogglePolishNotation}
