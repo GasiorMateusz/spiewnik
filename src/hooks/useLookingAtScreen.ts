@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 interface FaceDetectorInstance {
-  detect: (image: HTMLVideoElement) => Promise<Array<{ boundingBox: DOMRectReadOnly }>>;
+  detect: (image: CanvasImageSource) => Promise<Array<{ boundingBox: DOMRectReadOnly }>>;
 }
 
 interface FaceDetectorConstructor {
@@ -58,6 +58,7 @@ export function useLookingAtScreen(enabled: boolean): UseLookingAtScreenResult {
     let cancelled = false;
     let stream: MediaStream | null = null;
     let video: HTMLVideoElement | null = null;
+    let canvas: HTMLCanvasElement | null = null;
     let timerId: ReturnType<typeof setInterval> | null = null;
     let detecting = false;
 
@@ -70,8 +71,10 @@ export function useLookingAtScreen(enabled: boolean): UseLookingAtScreenResult {
       if (video) {
         video.pause();
         video.srcObject = null;
+        video.remove();
         video = null;
       }
+      canvas = null;
       if (stream) {
         stream.getTracks().forEach((track) => track.stop());
         stream = null;
@@ -84,10 +87,10 @@ export function useLookingAtScreen(enabled: boolean): UseLookingAtScreenResult {
     const start = async () => {
       try {
         const FaceDetectorCtor = (window as unknown as { FaceDetector: FaceDetectorConstructor }).FaceDetector;
-        const detector = new FaceDetectorCtor({ fastMode: true, maxDetectedFaces: 1 });
+        const detector = new FaceDetectorCtor({ fastMode: false, maxDetectedFaces: 1 });
 
         const mediaStream = await navigator.mediaDevices.getUserMedia({
-          video: { facingMode: 'user', width: { ideal: 320 }, height: { ideal: 240 } },
+          video: { facingMode: 'user', width: { ideal: 640 }, height: { ideal: 480 } },
           audio: false,
         });
 
@@ -100,6 +103,10 @@ export function useLookingAtScreen(enabled: boolean): UseLookingAtScreenResult {
         video = document.createElement('video');
         video.muted = true;
         video.playsInline = true;
+        video.autoplay = true;
+        // Attach off-screen to DOM so mobile browsers keep decoding frames
+        video.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;left:-9999px;';
+        document.body.appendChild(video);
         video.srcObject = mediaStream;
         await video.play();
 
@@ -108,14 +115,24 @@ export function useLookingAtScreen(enabled: boolean): UseLookingAtScreenResult {
           return;
         }
 
+        canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+
         setError(null);
         setIsActive(true);
 
         timerId = setInterval(async () => {
-          if (cancelled || detecting || !video || video.readyState < 2) return;
+          if (cancelled || detecting || !video || !canvas || !ctx || video.readyState < 2 || video.videoWidth === 0) {
+            return;
+          }
           detecting = true;
           try {
-            const faces = await detector.detect(video);
+            if (canvas.width !== video.videoWidth || canvas.height !== video.videoHeight) {
+              canvas.width = video.videoWidth;
+              canvas.height = video.videoHeight;
+            }
+            ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+            const faces = await detector.detect(canvas);
             if (cancelled) return;
             if (faces.length > 0) {
               missCountRef.current = 0;
