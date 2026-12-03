@@ -114,6 +114,71 @@ export function trimEmptyLines(text: string): string {
 }
 
 /**
+ * Expands `@pattern <name>` / `@repeat <name>` / `@end` directives into explicit chord+lyric lines.
+ */
+function expandChordPatterns(rawLines: string[]): string[] {
+  const patterns = new Map<string, string[]>();
+  const out: string[] = [];
+
+  let activePatternName: string | null = null;
+  let activeRepeatChords: string[] | null = null;
+  let repeatIdx = 0;
+
+  for (const line of rawLines) {
+    const trimmed = line.trim();
+
+    const patternMatch = trimmed.match(/^@pattern\s+(\S+)$/i);
+    if (patternMatch) {
+      activeRepeatChords = null;
+      activePatternName = patternMatch[1].toLowerCase();
+      patterns.set(activePatternName, []);
+      continue;
+    }
+
+    const repeatMatch = trimmed.match(/^@repeat\s+(\S+)$/i);
+    if (repeatMatch) {
+      activePatternName = null;
+      const name = repeatMatch[1].toLowerCase();
+      activeRepeatChords = patterns.get(name) ?? null;
+      repeatIdx = 0;
+      continue;
+    }
+
+    if (/^@end$/i.test(trimmed)) {
+      activePatternName = null;
+      activeRepeatChords = null;
+      continue;
+    }
+
+    if (!trimmed || (trimmed.startsWith('[') && trimmed.endsWith(']'))) {
+      activePatternName = null;
+      if (trimmed.startsWith('[')) {
+        activeRepeatChords = null;
+      }
+      out.push(line);
+      continue;
+    }
+
+    if (activePatternName !== null) {
+      if (isChordLine(line)) {
+        patterns.get(activePatternName)!.push(line);
+      }
+      out.push(line);
+      continue;
+    }
+
+    if (activeRepeatChords && activeRepeatChords.length > 0 && !isChordLine(line)) {
+      out.push(activeRepeatChords[repeatIdx % activeRepeatChords.length]);
+      repeatIdx++;
+    }
+
+    out.push(line);
+  }
+
+  return out;
+}
+
+/**
  * Parses raw song text into a structured ParsedSong object (replacing chordsheetjs).
  */
 export function parseSong(rawText: string, slug: string, filePath = ''): ParsedSong {
@@ -124,7 +189,7 @@ export function parseSong(rawText: string, slug: string, filePath = ''): ParsedS
   const key = (metadata.key as string) || 'C';
   const tags = Array.isArray(metadata.tags) ? metadata.tags : [];
 
-  const rawLines = body.split(/\r?\n/);
+  const rawLines = expandChordPatterns(body.split(/\r?\n/));
   const songLines: SongLine[] = [];
   const uniqueChordsSet = new Set<string>();
 

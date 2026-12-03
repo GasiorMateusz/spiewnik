@@ -1,31 +1,44 @@
-﻿---
+---
 title: List
 artist: Hey
 key: Em
 tags: []
 ---
+@pattern verse
 Em               H
 Jedyny mój, to zaledwie kilka dni
 G                            A
 A ja nie mieszczę łez, zagryzam wargi
+@repeat verse
 Dotykam się,jak to zwykłeś robić Ty
 Wyczuwam, wyczuwam Cię w zapachu ubrań
 A niebo znów na głowę spada mi
 I nadziei coraz mniej na słońce
 Tak trudno jest zasypiać, budzić się
 Gdy imię Twoje echem odbija się od ścian
+@end
+[ref]
+@pattern chorus
 Em       H      G      A     H      Em
-A te dni ciszy, które, które dziel± nas
+A te dni ciszy, które, które dzielą nas
         H    C  H    G
-Podpowiadaj± mi złe obrazy
+Podpowiadają mi złe obrazy
+@repeat chorus
 Muszę to przespać, przeczekać, przeczekać trzeba mi
 A jutro znowu pójdziemy nad rzekę
+@end
+[zwr]
+@repeat verse
 Jedyny mój, pora kończyć już
 Pielęgnuj obraz mój w swym sercu
 Jestem wodą, do której raz włożywszy dłoń
+@end
 G                      A       C  H
-Nigdy nie zdołasz jej zapomnieć    
-A te dni ciszy, które, które dziel± nas
-Podpowiadaj± mi złe obrazy
+Nigdy nie zdołasz jej zapomnieć
+[ref]    
+@repeat chorus
+A te dni ciszy, które, które dzielą nas
+Podpowiadają mi złe obrazy
 Muszę to przespać, przeczekać, przeczekać trzeba mi
 A jutro znowu pójdziemy nad rzekę
+@end
