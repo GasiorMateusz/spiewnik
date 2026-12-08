@@ -373,7 +373,6 @@ export default function App() {
               alt="Śpiewnik logo"
               className="w-7 h-7 rounded-lg object-contain"
             />
-            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-amber-500">Śpiewnik</h1>
           </a>
           <div className="flex items-center gap-1.5 sm:gap-2">
             {!isOnline && (
