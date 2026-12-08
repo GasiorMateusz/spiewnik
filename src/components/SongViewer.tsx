@@ -2,10 +2,9 @@ import { useState, useEffect } from 'react';
 import type { SongViewerProps } from '../types';
 import type { ChordNotation } from '../lib/chordNotation';
 import { transposeChord } from '../lib/chordNotation';
-import { ArrowLeftIcon, TrashIcon, StarIcon, EyeIcon } from './Icons';
+import { ArrowLeftIcon, TrashIcon, StarIcon } from './Icons';
 import { ChordModal } from './ChordModal';
 import { useWakeLock } from '../hooks/useWakeLock';
-import { useLookingAtScreen, isFaceDetectorSupported } from '../hooks/useLookingAtScreen';
 import { AutoScroll } from './AutoScroll';
 
 /**
@@ -72,14 +71,6 @@ export function SongViewer({
 
   // Screen Wake Lock automatically acquired in viewer (REQ-SCR-3)
   useWakeLock(true);
-
-  const [lookDetectEnabled, setLookDetectEnabled] = useState<boolean>(() => isFaceDetectorSupported());
-  const {
-    isSupported: isLookSupported,
-    isActive: isLookActive,
-    isLooking,
-    error: lookError,
-  } = useLookingAtScreen(lookDetectEnabled);
 
   const isDark = theme === 'dark';
 
@@ -416,61 +407,8 @@ export function SongViewer({
           </div>
         </div>
 
-        {/* Notation Mode, Screen-Looking Indicator & Font Scaling (REQ-NOT-4, REQ-VIEW-2) */}
-        <div className="flex items-center gap-2 flex-wrap">
-          <button
-            type="button"
-            disabled={!isLookSupported}
-            onClick={() => setLookDetectEnabled((prev) => !prev)}
-            aria-pressed={lookDetectEnabled}
-            title={
-              !isLookSupported
-                ? 'Twoja przeglądarka nie obsługuje FaceDetector API'
-                : lookError
-                  ? lookError
-                  : lookDetectEnabled
-                    ? isLooking
-                      ? 'Wykryto osobę patrzącą na ekran (kliknij, aby wyłączyć)'
-                      : 'Nie wykryto osoby przed ekranem (kliknij, aby wyłączyć)'
-                    : 'Włącz wykrywanie patrzenia na ekran (kamera)'
-            }
-            className={`px-2.5 py-1 text-xs rounded border transition flex items-center gap-1.5 font-medium ${
-              !isLookSupported
-                ? isDark
-                  ? 'bg-neutral-800/50 text-neutral-500 border-neutral-800 cursor-not-allowed'
-                  : 'bg-neutral-100 text-neutral-400 border-neutral-200 cursor-not-allowed'
-                : lookDetectEnabled && lookError
-                  ? 'bg-red-500/10 text-red-400 border-red-500/40 cursor-pointer'
-                  : lookDetectEnabled && isLookActive
-                    ? isLooking
-                      ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/40 cursor-pointer'
-                      : 'bg-amber-500/15 text-amber-400 border-amber-500/40 cursor-pointer'
-                    : isDark
-                      ? 'bg-neutral-800 hover:bg-neutral-700 text-neutral-200 border-neutral-700 cursor-pointer'
-                      : 'bg-neutral-100 hover:bg-neutral-200 text-neutral-800 border-neutral-300 cursor-pointer'
-            }`}
-          >
-            <EyeIcon className="w-3.5 h-3.5 shrink-0" />
-            {lookDetectEnabled && isLookActive && !lookError && (
-              <span
-                className={`w-2 h-2 rounded-full ${isLooking ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'}`}
-              />
-            )}
-            <span>
-              {!isLookSupported
-                ? 'Wzrok: brak'
-                : lookDetectEnabled
-                  ? lookError
-                    ? 'Wzrok: błąd'
-                    : isLookActive
-                      ? isLooking
-                        ? 'Patrzy'
-                        : 'Nie patrzy'
-                      : 'Wzrok: ...'
-                  : 'Wzrok: wył.'}
-            </span>
-          </button>
-
+        {/* Notation Mode & Font Scaling (REQ-NOT-4, REQ-VIEW-2) */}
+        <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={handleTogglePolishNotation}
@@ -542,33 +480,9 @@ export function SongViewer({
       {/* Song Lines (Atomic chord-syllable flex wrapping - REQ-VIEW-1) */}
       <div
         className={`${
-          isDark ? 'bg-neutral-900' : 'bg-white'
-        } ${
-          lookDetectEnabled && isLookActive && !lookError
-            ? isLooking
-              ? 'border-emerald-500/60 ring-2 ring-emerald-500/25'
-              : 'border-amber-500/50 ring-1 ring-amber-500/20'
-            : isDark
-              ? 'border-neutral-800'
-              : 'border-neutral-200'
-        } border rounded-lg p-3 sm:p-4 font-mono leading-relaxed space-y-2 overflow-x-hidden min-w-0 pb-28 sm:pb-32 transition-colors`}
+          isDark ? 'bg-neutral-900 border-neutral-800' : 'bg-white border-neutral-200'
+        } border rounded-lg p-3 sm:p-4 font-mono leading-relaxed space-y-2 overflow-x-hidden min-w-0 pb-28 sm:pb-32`}
       >
-        {lookDetectEnabled && isLookActive && !lookError && (
-          <div className="flex justify-end font-sans">
-            <span
-              className={`inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${
-                isLooking
-                  ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30'
-                  : 'bg-amber-500/15 text-amber-400 border-amber-500/30'
-              }`}
-            >
-              <span
-                className={`w-1.5 h-1.5 rounded-full ${isLooking ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'}`}
-              />
-              {isLooking ? 'Twarz wykryta — patrzysz na ekran' : 'Brak twarzy w kadrze'}
-            </span>
-          </div>
-        )}
         {sections.map((sec, secIdx) => {
           if (sec.isChorus) {
             return (
