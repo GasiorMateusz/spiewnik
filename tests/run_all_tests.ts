@@ -70,6 +70,9 @@ async function main() {
 
     // SNG Parser (matiusz/songbook .sng importer)
     { name: 'SNG Parser Unit Tests', entry: 'tests/sng_parser.test.ts', fnName: 'runSngParserTests' },
+
+    // Mic-based Guitar & Ukulele Tuner
+    { name: 'Tuner Pitch Detection Unit Tests', entry: 'tests/tuner.test.ts', fnName: 'runTunerTests' },
   ];
 
   const inlineJsonPlugin = {

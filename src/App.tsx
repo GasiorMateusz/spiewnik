@@ -3,9 +3,10 @@ import type { Instrument, SongPreferences, ParsedSong } from './types';
 import { loadAllSongs, parseSong } from './lib/songParser';
 import { SongViewer } from './components/SongViewer';
 import { SongList } from './components/SongList';
-import { MusicIcon, SunIcon, MoonIcon, ArrowLeftIcon, StarIcon, SearchIcon, XIcon, WifiOffIcon, PlusIcon } from './components/Icons';
+import { MusicIcon, SunIcon, MoonIcon, ArrowLeftIcon, StarIcon, SearchIcon, XIcon, WifiOffIcon, PlusIcon, TuningForkIcon } from './components/Icons';
 import { Toast } from './components/Toast';
 import { UploadModal } from './components/UploadModal';
+import { TunerModal } from './components/TunerModal';
 import { artistToSlug, normalizeSearchText, matchSong, extractCatalogTags } from './lib/search';
 import { useHashRoute } from './hooks/useHashRoute';
 import {
@@ -232,6 +233,7 @@ export default function App() {
   }, []);
 
   const [isUploadOpen, setIsUploadOpen] = useState(false);
+  const [isTunerOpen, setIsTunerOpen] = useState(false);
 
   const handleSaveCustomSong = (input: {
     title: string;
@@ -371,9 +373,9 @@ export default function App() {
               alt="Śpiewnik logo"
               className="w-7 h-7 rounded-lg object-contain"
             />
-            <h1 className="text-2xl font-bold tracking-tight text-amber-500">Śpiewnik</h1>
+            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-amber-500">Śpiewnik</h1>
           </a>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
             {!isOnline && (
               <span
                 role="status"
@@ -417,6 +419,19 @@ export default function App() {
                 Ukulele
               </button>
             </div>
+            <button
+              type="button"
+              onClick={() => setIsTunerOpen(true)}
+              className={`p-2 rounded ${
+                isDark
+                  ? 'bg-neutral-800 hover:bg-neutral-700 text-amber-500'
+                  : 'bg-neutral-200 hover:bg-neutral-300 text-amber-600'
+              } transition cursor-pointer flex items-center justify-center`}
+              title="Stroik gitarowy (mikrofon)"
+              aria-label="Stroik gitarowy"
+            >
+              <TuningForkIcon className="w-4 h-4" />
+            </button>
             <button
               type="button"
               onClick={() => setIsUploadOpen(true)}
@@ -834,6 +849,15 @@ export default function App() {
           isOpen={isUploadOpen}
           onClose={() => setIsUploadOpen(false)}
           onSave={handleSaveCustomSong}
+          theme={theme}
+        />
+
+        {/* 7. Microphone-based Guitar & Ukulele Tuner Modal */}
+        <TunerModal
+          isOpen={isTunerOpen}
+          onClose={() => setIsTunerOpen(false)}
+          instrument={instrument}
+          onInstrumentChange={setInstrument}
           theme={theme}
         />
       </div>
