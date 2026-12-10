@@ -439,8 +439,8 @@ export default function App() {
                   ? 'bg-neutral-800 hover:bg-neutral-700 text-amber-500'
                   : 'bg-neutral-200 hover:bg-neutral-300 text-amber-600'
               } transition cursor-pointer flex items-center justify-center`}
-              title="Dodaj własny utwór"
-              aria-label="Dodaj własny utwór"
+              title="Dodaj własny utwór lub importuj JSON"
+              aria-label="Dodaj własny utwór lub importuj JSON"
             >
               <PlusIcon className="w-4 h-4" />
             </button>

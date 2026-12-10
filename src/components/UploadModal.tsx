@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { XIcon } from './Icons';
-import { parseFrontmatter, trimEmptyLines } from '../lib/songParser';
+import { trimEmptyLines } from '../lib/songParser';
+import { AI_SONG_PROMPT, parsePastedSongJson } from '../lib/songImport';
 
 export interface UploadModalProps {
   isOpen: boolean;
@@ -16,8 +17,7 @@ export interface UploadModalProps {
 }
 
 /**
- * Native <dialog> Modal for uploading / creating custom songs (REQ-UPL).
- * Supports reading .txt files with frontmatter or manual entry with instant preview.
+ * Native <dialog> Modal for creating custom songs from pasted JSON or manual entry.
  */
 export function UploadModal({
   isOpen,
@@ -26,13 +26,15 @@ export function UploadModal({
   theme = 'dark',
 }: UploadModalProps): React.JSX.Element {
   const dialogRef = useRef<HTMLDialogElement>(null);
-  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [title, setTitle] = useState('');
   const [artist, setArtist] = useState('');
   const [key, setKey] = useState('');
   const [tagsInput, setTagsInput] = useState('');
   const [rawLyrics, setRawLyrics] = useState('');
+  const [pasteInput, setPasteInput] = useState('');
+  const [promptCopied, setPromptCopied] = useState(false);
+  const [importMessage, setImportMessage] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const isDark = theme === 'dark';
@@ -59,6 +61,9 @@ export function UploadModal({
     setKey('');
     setTagsInput('');
     setRawLyrics('');
+    setPasteInput('');
+    setPromptCopied(false);
+    setImportMessage(null);
     setError(null);
   };
 
@@ -73,38 +78,39 @@ export function UploadModal({
     }
   };
 
-  const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-
+  const handleImportFromPaste = () => {
     try {
-      const text = await file.text();
-      const { metadata, body } = parseFrontmatter(text);
-
-      const parsedTitle =
-        (typeof metadata.title === 'string' ? metadata.title : '') ||
-        file.name.replace(/\.txt$/i, '').replace(/[-_]/g, ' ');
-      const parsedArtist =
-        (typeof metadata.artist === 'string'
-          ? metadata.artist
-          : typeof metadata.author === 'string'
-          ? metadata.author
-          : '') || '';
-      const parsedKey = typeof metadata.key === 'string' ? metadata.key : '';
-      const parsedTags = Array.isArray(metadata.tags)
-        ? metadata.tags.join(', ')
-        : typeof metadata.tags === 'string'
-        ? metadata.tags
-        : '';
-
-      setTitle(parsedTitle);
-      setArtist(parsedArtist || 'Nieznany wykonawca');
-      setKey(parsedKey);
-      setTagsInput(parsedTags);
-      setRawLyrics(trimEmptyLines(body || text));
+      const song = parsePastedSongJson(pasteInput);
+      setTitle(song.title);
+      setArtist(song.artist);
+      setKey(song.key);
+      setTagsInput(song.tags.join(', '));
+      setRawLyrics(song.rawLyrics);
       setError(null);
+      setImportMessage(
+        song.rawLyrics
+          ? 'Wczytano dane utworu. Sprawdź formularz i zapisz.'
+          : 'Wczytano dane. Uzupełnij tekst i chwyty przed zapisaniem.'
+      );
+    } catch (importError) {
+      setImportMessage(null);
+      setError(
+        importError instanceof Error
+          ? importError.message
+          : 'Nie udało się wczytać JSON utworu.'
+      );
+    }
+  };
+
+  const handleCopyPrompt = async () => {
+    try {
+      await navigator.clipboard.writeText(AI_SONG_PROMPT);
+      setPromptCopied(true);
+      setError(null);
+      window.setTimeout(() => setPromptCopied(false), 2500);
     } catch {
-      setError('Błąd podczas odczytu pliku. Upewnij się, że to poprawny plik tekstowy.');
+      setPromptCopied(false);
+      setError('Nie udało się skopiować prompta. Sprawdź uprawnienia schowka przeglądarki.');
     }
   };
 
@@ -174,26 +180,55 @@ export function UploadModal({
           </button>
         </div>
 
-        {/* Upload file button shortcut */}
-        <div>
-          <input
-            type="file"
-            ref={fileInputRef}
-            accept=".txt,text/plain"
-            onChange={handleFileChange}
-            className="hidden"
-          />
-          <button
-            type="button"
-            onClick={() => fileInputRef.current?.click()}
-            className={`w-full py-2.5 px-4 rounded-xl border border-dashed text-xs font-semibold flex items-center justify-center gap-2 transition cursor-pointer ${
+        <div className="space-y-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className={`text-xs ${isDark ? 'text-neutral-400' : 'text-neutral-600'}`}>
+              Skopiuj prompt, dodaj link do AI, a wygenerowany JSON wklej poniżej.
+            </p>
+            <button
+              type="button"
+              onClick={handleCopyPrompt}
+              className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${
+                promptCopied
+                  ? 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border-emerald-500/40'
+                  : isDark
+                    ? 'bg-neutral-950 border-neutral-800 text-amber-400 hover:border-amber-500/50'
+                    : 'bg-amber-50 border-amber-200 text-amber-800 hover:border-amber-400'
+              }`}
+            >
+              {promptCopied ? 'Prompt skopiowany!' : 'Kopiuj prompt dla AI'}
+            </button>
+          </div>
+          <textarea
+            rows={5}
+            value={pasteInput}
+            onChange={(e) => {
+              setPasteInput(e.target.value);
+              setError(null);
+              setImportMessage(null);
+            }}
+            aria-label="JSON utworu wygenerowany przez AI"
+            placeholder={`{\n  "title": "Tytuł utworu",\n  "artist": "Wykonawca",\n  "key": "G",\n  "tags": ["ognisko"],\n  "rawLyrics": "[Zwrotka 1]\\nG        D\\nTekst utworu"\n}`}
+            className={`w-full px-3 py-2 text-xs font-mono rounded-lg border outline-none leading-relaxed transition ${
               isDark
-                ? 'border-neutral-700 bg-neutral-800/50 hover:bg-neutral-800 text-neutral-200'
-                : 'border-neutral-300 bg-neutral-50 hover:bg-neutral-100 text-neutral-700'
+                ? 'bg-neutral-800 border-neutral-700 text-neutral-100 focus:border-amber-500'
+                : 'bg-neutral-50 border-neutral-300 text-neutral-900 focus:border-amber-500'
             }`}
-          >
-            <span>📁 Wgraj plik tekstowy (.txt)</span>
-          </button>
+          />
+          <div className="flex justify-end">
+            <button
+              type="button"
+              onClick={handleImportFromPaste}
+              className="px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-neutral-950 hover:bg-amber-400 transition-colors cursor-pointer"
+            >
+              Wczytaj JSON do formularza
+            </button>
+          </div>
+          {importMessage && (
+            <p role="status" className="text-xs text-emerald-600 dark:text-emerald-400">
+              {importMessage}
+            </p>
+          )}
         </div>
 
         {error && (

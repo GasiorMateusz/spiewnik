@@ -7,6 +7,7 @@ import { validateCustomSongs, type CustomSongRecord } from '../src/hooks/useLoca
 import { parseSong } from '../src/lib/songParser';
 import { UploadModal } from '../src/components/UploadModal';
 import { TrashIcon } from '../src/components/Icons';
+import { AI_SONG_PROMPT, parsePastedSongJson } from '../src/lib/songImport';
 
 export async function runStage7Tests(runner: TestRunner) {
   runner.setTier('Stage 7 — Upload, Performance & Maintenance');
@@ -48,7 +49,7 @@ export async function runStage7Tests(runner: TestRunner) {
   // =========================================================================
   // Test 2: UploadModal component structure
   // =========================================================================
-  await runner.test('U02: UploadModal renders native <dialog>, file input, and form fields', () => {
+  await runner.test('U02: UploadModal renders prompt import and manual song form', () => {
     const html = renderToStaticMarkup(
       React.createElement(UploadModal, {
         isOpen: true,
@@ -60,12 +61,50 @@ export async function runStage7Tests(runner: TestRunner) {
 
     assert(html.includes('<dialog'), 'UploadModal must render native <dialog> tag');
     assert(html.includes('Dodaj własny utwór'), 'UploadModal must have Polish title');
-    assert(html.includes('Wgraj plik tekstowy (.txt)'), 'UploadModal must have file upload button');
+    assert(!html.includes('Wgraj plik tekstowy (.txt)'), 'UploadModal must not offer text file upload');
+    assert(!html.includes('type="file"'), 'UploadModal must not render a file input');
+    assert(html.includes('Kopiuj prompt dla AI'), 'UploadModal must provide a copyable AI prompt');
+    assert(html.includes('Wczytaj JSON do formularza'), 'UploadModal must import pasted song JSON');
     assert(html.includes('Tytuł utworu'), 'UploadModal must contain Title label');
     assert(html.includes('Wykonawca'), 'UploadModal must contain Artist label');
     assert(html.includes('Tekst i chwyty'), 'UploadModal must contain Lyrics/Chords label');
     assert(html.includes('Zapisz utwór'), 'UploadModal must contain submit button');
     assert(html.includes('Anuluj'), 'UploadModal must contain cancel button');
+  });
+
+  await runner.test('U07: pasted song JSON is validated and mapped to upload fields', () => {
+    const song = parsePastedSongJson(`\`\`\`json
+{
+  "title": "Moja piosenka",
+  "artist": "Autor",
+  "key": "G",
+  "tags": ["rock", "ognisko"],
+  "rawLyrics": "[Zwrotka 1]\\nG        D\\nTekst"
+}
+\`\`\``);
+
+    assert.strictEqual(song.title, 'Moja piosenka');
+    assert.strictEqual(song.artist, 'Autor');
+    assert.strictEqual(song.key, 'G');
+    assert.deepStrictEqual(song.tags, ['rock', 'ognisko']);
+    assert.strictEqual(song.rawLyrics, '[Zwrotka 1]\nG        D\nTekst');
+    assert(AI_SONG_PROMPT.includes('"rawLyrics"'), 'AI prompt must request the upload JSON schema');
+    assert(AI_SONG_PROMPT.includes('Nie kopiuj ani nie transkrybuj'), 'AI prompt must guard copyrighted lyrics');
+  });
+
+  await runner.test('U08: pasted song JSON rejects invalid shapes and accepts missing lyrics for manual entry', () => {
+    assert.throws(
+      () => parsePastedSongJson('{"artist":"Autor"}'),
+      /niepuste pole "title"/
+    );
+    assert.throws(
+      () => parsePastedSongJson('{"title":"T","tags":[1]}'),
+      /tablicą tekstów/
+    );
+
+    const song = parsePastedSongJson('{"title":"Instrumental"}');
+    assert.strictEqual(song.rawLyrics, '');
+    assert.deepStrictEqual(song.tags, []);
   });
 
   // =========================================================================

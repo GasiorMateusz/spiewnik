@@ -48,7 +48,7 @@ Aplikację można zainstalować bezpośrednio na ekranie głównym smartfona lub
   - Przycisk szybkiego powrotu na samą górę.
 - 💡 **Screen Wake Lock API**: Ekran telefonu nie wygasza się i nie przechodzi w uśpienie podczas wyświetlania piosenki. Blokada zwalnia się automatycznie po wyjściu z utworu lub zminimalizowaniu karty.
 - ➕ **Wgrywanie i tworzenie własnych piosenek**:
-  - Wgrywanie plików `.txt` z automatycznym odczytem metadanych frontmatter lub wprowadzanie ręczne.
+  - Import z AI: skopiuj prompt w oknie dodawania utworu, wklej link do AI, a wygenerowany JSON wczytaj do formularza lub wprowadź dane ręcznie.
   - Bezpieczne przechowywanie utworów w pamięci `localStorage` urządzenia.
   - Możliwość edycji i usuwania utworów własnych jednym kliknięciem.
 - 🔍 **Katalog z błyskawicznym wyszukiwaniem**:
