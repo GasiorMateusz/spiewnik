@@ -485,10 +485,24 @@ export function SongViewer({
         } border rounded-lg p-3`}
       >
         {/* Semitone Transposition & Reset (REQ-NOT-1, REQ-NOT-2) */}
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <span className={`text-xs ${isDark ? 'text-neutral-400' : 'text-neutral-500'} font-semibold uppercase tracking-wider`}>
             Tonacja:
           </span>
+          {song.key && (
+            <span
+              data-testid="current-key"
+              className={`text-xs font-mono font-bold px-2 py-0.5 rounded ${
+                isDark
+                  ? 'bg-neutral-800 text-amber-400 border border-neutral-700'
+                  : 'bg-neutral-100 text-amber-600 border border-neutral-300'
+              }`}
+            >
+              {transpose === 0
+                ? song.key
+                : `${song.key} → ${transposeChord(song.key, transpose, chordNotation)}`}
+            </span>
+          )}
           <div className="flex items-center gap-1.5">
             <button
               type="button"
