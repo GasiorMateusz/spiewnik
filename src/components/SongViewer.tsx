@@ -1,5 +1,5 @@
-import { useState, useEffect } from 'react';
-import type { SongViewerProps } from '../types';
+import { useState, useEffect, useRef, useCallback } from 'react';
+import type { SongViewerProps, AutoScrollState } from '../types';
 import type { ChordNotation } from '../lib/chordNotation';
 import { transposeChord } from '../lib/chordNotation';
 import { ArrowLeftIcon, TrashIcon, StarIcon } from './Icons';
@@ -45,6 +45,93 @@ export function SongViewer({
 
   const [fontSizeOffset, setFontSizeOffset] = useState<number>(initialFontSizeOffset);
   const [selectedChord, setSelectedChord] = useState<string | null>(null);
+  const [scrollState, setScrollState] = useState<AutoScrollState>('idle');
+  const [focusLineEnabled, setFocusLineEnabled] = useState<boolean>(true);
+  const [activeLineIndex, setActiveLineIndex] = useState<number>(0);
+
+  const lineRefs = useRef<Map<number, HTMLDivElement>>(new Map());
+  const activeLineIndexRef = useRef<number>(0);
+  const scrollRafRef = useRef<number | null>(null);
+
+  const isFocusActive = focusLineEnabled && scrollState !== 'idle';
+
+  const setLineRef = useCallback((idx: number) => (el: HTMLDivElement | null) => {
+    if (el) {
+      lineRefs.current.set(idx, el);
+    } else {
+      lineRefs.current.delete(idx);
+    }
+  }, []);
+
+  const updateActiveLineFromScroll = useCallback(() => {
+    if (typeof window === 'undefined' || lineRefs.current.size === 0) return;
+    const vh = window.innerHeight || 800;
+    const doc = document.documentElement;
+    const maxScroll = Math.max(0, (doc?.scrollHeight ?? 0) - vh);
+    const remaining = Math.max(0, maxScroll - window.scrollY);
+    const bottomThreshold = vh * 0.4;
+    const bottomProgress = remaining < bottomThreshold ? 1 - remaining / bottomThreshold : 0;
+    const anchorY = vh * (0.35 + 0.5 * bottomProgress);
+
+    let bestIdx = 0;
+    let bestDist = Infinity;
+    let foundReached = false;
+
+    const entries = Array.from(lineRefs.current.entries()).sort((a, b) => a[0] - b[0]);
+    for (const [idx, el] of entries) {
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= anchorY && rect.bottom >= anchorY) {
+        bestIdx = idx;
+        foundReached = true;
+        break;
+      }
+      if (rect.top <= anchorY) {
+        bestIdx = idx;
+        foundReached = true;
+      } else if (!foundReached) {
+        const dist = rect.top - anchorY;
+        if (dist < bestDist) {
+          bestDist = dist;
+          bestIdx = idx;
+        }
+      }
+    }
+
+    if (bestIdx !== activeLineIndexRef.current) {
+      activeLineIndexRef.current = bestIdx;
+      setActiveLineIndex(bestIdx);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!isFocusActive) return;
+
+    updateActiveLineFromScroll();
+
+    const handleScroll = () => {
+      if (scrollRafRef.current !== null) return;
+      scrollRafRef.current = requestAnimationFrame(() => {
+        scrollRafRef.current = null;
+        updateActiveLineFromScroll();
+      });
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('resize', handleScroll);
+      if (scrollRafRef.current !== null) {
+        cancelAnimationFrame(scrollRafRef.current);
+        scrollRafRef.current = null;
+      }
+    };
+  }, [isFocusActive, updateActiveLineFromScroll]);
+
+  useEffect(() => {
+    activeLineIndexRef.current = 0;
+    setActiveLineIndex(0);
+  }, [song.slug]);
 
   // Sync internal state when props update externally (e.g. storage sync or song navigation)
   useEffect(() => {
@@ -188,19 +275,53 @@ export function SongViewer({
     }
   }
 
-  const renderLine = (line: (typeof song.lines)[number], lIdx: number) => {
+  const renderLine = (line: (typeof song.lines)[number], lIdx: number, playableIdx?: number) => {
     if (line.type === 'empty') {
       return <div key={lIdx} className="h-4" />;
     }
     if (line.type === 'section-header') {
       return (
-        <div key={lIdx} className="text-amber-500/80 font-bold font-sans text-xs pt-2 break-words">
+        <div
+          key={lIdx}
+          className={`text-amber-500/80 font-bold font-sans text-xs pt-2 break-words transition-opacity duration-200 ${
+            isFocusActive ? 'opacity-65' : ''
+          }`}
+        >
           [{line.header}]
         </div>
       );
     }
+
+    const isHighlighted = isFocusActive && playableIdx !== undefined && playableIdx === activeLineIndex;
+    const isDimmed = isFocusActive && playableIdx !== undefined && playableIdx !== activeLineIndex;
+
+    const handleLineClick = (e: React.MouseEvent<HTMLDivElement>) => {
+      if (!isFocusActive || playableIdx === undefined) return;
+      if ((e.target as HTMLElement).closest('button')) return;
+      const el = lineRefs.current.get(playableIdx);
+      if (!el || typeof window === 'undefined') return;
+      const rect = el.getBoundingClientRect();
+      const targetY = window.scrollY + rect.top - window.innerHeight * 0.35;
+      window.scrollTo({ top: Math.max(0, targetY), behavior: 'smooth' });
+    };
+
     return (
-      <div key={lIdx} className="flex flex-wrap items-end w-full">
+      <div
+        key={lIdx}
+        ref={playableIdx !== undefined ? setLineRef(playableIdx) : undefined}
+        onClick={handleLineClick}
+        data-active-line={isHighlighted ? 'true' : undefined}
+        className={`rounded-lg px-2 -mx-2 py-1 border-l-4 transition-all duration-200 ${
+          isHighlighted
+            ? isDark
+              ? 'border-amber-400 bg-amber-500/15 shadow-sm'
+              : 'border-amber-500 bg-amber-500/15 shadow-sm'
+            : isDimmed
+              ? 'border-transparent opacity-55 cursor-pointer'
+              : 'border-transparent'
+        }`}
+      >
+        <div className="flex flex-wrap items-end w-full">
         {line.segments?.map((seg, sIdx) => {
           const displayChord = seg.chord
             ? transposeChord(seg.chord, transpose, chordNotation)
@@ -278,6 +399,7 @@ export function SongViewer({
             </span>
           );
         })}
+        </div>
       </div>
     );
   };
@@ -422,6 +544,22 @@ export function SongViewer({
             Notacja: {chordNotation === 'european' ? 'EUR (h)' : (polishNotation ? 'PL (H)' : 'INT (B)')}
           </button>
 
+          <button
+            type="button"
+            onClick={() => setFocusLineEnabled((prev) => !prev)}
+            aria-pressed={focusLineEnabled}
+            className={`px-2.5 py-1 text-xs rounded border transition cursor-pointer font-medium ${
+              focusLineEnabled
+                ? 'bg-amber-500/20 text-amber-400 border-amber-500/40 hover:bg-amber-500/30'
+                : isDark
+                  ? 'bg-neutral-800 hover:bg-neutral-700 text-neutral-400 border-neutral-700'
+                  : 'bg-neutral-100 hover:bg-neutral-200 text-neutral-600 border-neutral-300'
+            }`}
+            title="Podświetlaj bieżącą linię podczas przewijania"
+          >
+            Linia: {focusLineEnabled ? 'Wł' : 'Wył'}
+          </button>
+
           {/* Font Scaler Pill */}
           <div
             className={`flex items-center rounded border ${
@@ -483,31 +621,40 @@ export function SongViewer({
           isDark ? 'bg-neutral-900 border-neutral-800' : 'bg-white border-neutral-200'
         } border rounded-lg p-3 sm:p-4 font-mono leading-relaxed space-y-2 overflow-x-hidden min-w-0 pb-28 sm:pb-32`}
       >
-        {sections.map((sec, secIdx) => {
-          if (sec.isChorus) {
-            return (
-              <div key={`sec-${secIdx}`} className="space-y-2">
-                <div
-                  className={`rounded-lg p-3 sm:p-4 my-2 border-l-4 border-amber-500 bg-amber-500/10 ${
-                    isDark
-                      ? 'border-y border-r border-amber-500/20'
-                      : 'border-y border-r border-amber-500/30'
-                  } space-y-2`}
-                >
-                  {sec.lines.map(({ line, originalIndex }) => renderLine(line, originalIndex))}
+        {(() => {
+          let playableCounter = 0;
+          return sections.map((sec, secIdx) => {
+            if (sec.isChorus) {
+              return (
+                <div key={`sec-${secIdx}`} className="space-y-2">
+                  <div
+                    className={`rounded-lg px-3 sm:px-4 border-l-4 border-amber-500 bg-amber-500/10 ${
+                      isDark
+                        ? 'border-y border-r border-amber-500/20'
+                        : 'border-y border-r border-amber-500/30'
+                    } space-y-2`}
+                  >
+                    {sec.lines.map(({ line, originalIndex }) => {
+                      const pIdx = line.type === 'chords-and-lyrics' ? playableCounter++ : undefined;
+                      return renderLine(line, originalIndex, pIdx);
+                    })}
+                  </div>
+                  {sec.trailingEmptyLines.map(({ line, originalIndex }) =>
+                    renderLine(line, originalIndex)
+                  )}
                 </div>
-                {sec.trailingEmptyLines.map(({ line, originalIndex }) =>
-                  renderLine(line, originalIndex)
-                )}
+              );
+            }
+            return (
+              <div key={`sec-${secIdx}`} className="contents">
+                {sec.lines.map(({ line, originalIndex }) => {
+                  const pIdx = line.type === 'chords-and-lyrics' ? playableCounter++ : undefined;
+                  return renderLine(line, originalIndex, pIdx);
+                })}
               </div>
             );
-          }
-          return (
-            <div key={`sec-${secIdx}`} className="contents">
-              {sec.lines.map(({ line, originalIndex }) => renderLine(line, originalIndex))}
-            </div>
-          );
-        })}
+          });
+        })()}
       </div>
 
       {/* Interactive Chord Modal */}
@@ -525,6 +672,7 @@ export function SongViewer({
         theme={theme}
         initialSpeed={initialScrollSpeed}
         onSpeedChange={onScrollSpeedChange}
+        onStateChange={setScrollState}
       />
     </div>
   );
