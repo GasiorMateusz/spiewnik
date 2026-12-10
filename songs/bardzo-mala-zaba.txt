@@ -1,0 +1,86 @@
+---
+title: Bardzo mała żaba
+artist: Mako
+key: C
+tags: []
+---
+[Uwagi]
+Bicie podstawowe (4/4): ↓ ↓ ↑ ↑ ↓ ↑ (dół, dół, góra, góra, dół, góra)
+Bicie w refrenie (szybkie zmiany): ↓ - ↓ ↑ na akord, przy "Ej, ej, ej" / "Nie, nie, nie" mocne akcenty w dół (↓ ↓ ↓).
+Wskazówka: zamiast barowego F można zagrać prostsze Fmaj7 (x33210 lub xx3210).
+[Intro]
+e|-----0-------0---|-----3-------3---|-----0-------0---|
+B|---1---1---1---1-|---0---0---0---0-|---1---1---1---1-|
+G|-0-------0-------|-0-------0-------|-0-------0-------|
+D|-----------------|-----------------|-----------------|
+A|-3---------------|-----------------|-3---------------|
+E|-----------------|-3---------------|-----------------|
+[Zwr 1]
+C
+Przychodzę do domu
+G
+A tam czeka na mnie
+C                G        C
+Dziwny nieproszony gość
+[Ref]
+F             G
+Bardzo mała żaba
+C
+Je sobie kebaba
+a
+Przez telefon gada
+F
+Ej, ej, ej
+G
+Żaba na kanapie
+C
+Muchy sobie łapie
+a
+Po pupie się drapie
+F
+Ej, ej, ej
+G
+Żaba w moim domu
+C
+Mieszka po kryjomu
+a
+Nie powiem nikomu
+F
+Nie, nie, nie
+G
+Żaba na balkonie
+C
+Żaba w mym salonie
+F                  G       C
+Muszę jakoś przyzwyczaić się
+[Zwr 2]
+F                          G
+Dałbym jej na imię Krystyna
+C
+Ale nie wiem, czy to chłopak czy dziewczyna
+F                          G
+Od rana do nocy robaki wcina
+C
+I tańczy salsę jak istna maszyna
+F                                G
+Nie wiem do końca, co mam z nią zrobić
+C
+Do kina ją zabierać, na spacery z nią chodzić?
+F                                   G
+Czy mam ją nauczyć korzystać z toalety?
+C
+Jak ona sika jak faceci czy kobiety?
+[Pre-chorus]
+F                      G        C     a
+Żaba jak każdy inny człowiek musi spać
+F                                           G       C
+Więc kładę ją do łóżka, jest bezpieczna, nie musi się bać
+[^Ref]
+[Outro]
+F      G      C
+Bardzo bardzo mała żaba
+F       G       C
+Krzesło na niej siada
+F             G    C
+Bardzo bardzo mała żaba
+Woo
